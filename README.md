@@ -1,115 +1,64 @@
 # CXLeak
 
-This artifact accompanies [CXLeak: Characterizing and Exploiting Contention in Compute Express Link (CXL) Memory](paper/CXLeak.pdf).
-It includes benchmarks, archived measurements, and trained models for reproducing the paper's figures and tables.
+Artifact for the paper [CXLeak: Characterizing and Exploiting Contention in Compute Express Link (CXL) Memory](paper/CXLeak.pdf).
+It contains the benchmarks, the authors' archived measurements, and the scripts that reproduce the paper's figures and tables.
 
-## Repository structure
+## Requirements
 
-- [paper/](paper/) contains the paper PDF.
-- [experiments/](experiments/) contains the benchmarks, data, plotting scripts and a README for each experiment.
+Live measurements need CXL memory devices, so reviewers get remote access to the authors' server during the review period. Login details are in the AE PDF on HotCRP. The server is ready to use: the artifact is checked out in `~/CXLeak_Artifact`, and nothing needs to be installed or built.
 
-## Artifact access
-
-We provide reviewers with remote access to selected CXL memory devices during artifact evaluation. Connection instructions are in the AE PDF submitted through HotCRP, not the paper PDF in this repository. Access is limited to the review period.
-
-Pool-CXL is a prototype owned by a third-party company, so we cannot provide access to it. SPEC CPU2017, including its workloads and executables, is not distributed with this artifact. Archived measurements are provided for these experiments.
-
-## Evaluation platform
-
-This is the AE server's configuration. It is already set up; reviewers do not need to install anything.
-
-| Component | Configuration |
+| Component | AE server |
 |---|---|
 | CPU | 2 × Intel Xeon Gold 6530, 32 cores per socket |
 | Memory | DIMM, 2 × ASIC-CXL-1, 1 × ASIC-CXL-2 |
-| OS | Ubuntu 24.04 LTS with a locally built Linux 6.12.19 kernel (`uname -r`: `6.12.19cxleak`) |
-| System tools | GCC, make, libnuma development headers, msr-tools |
-| Python | Python 3, NumPy, Matplotlib |
+| OS | Ubuntu 24.04 LTS, Linux 6.12.19 |
+| Software | GCC, make, libnuma development headers, msr-tools, Python 3, NumPy, Matplotlib |
 
-The READMEs refer to NUMA nodes and CPUs by number. With SNC2 off, the layout is:
-
-| NUMA node | Memory | Attached to | Local CPUs |
-|---|---|---|---|
-| 0 | DIMM, 64 GB | Socket 0 | 0–31 |
-| 1 | DIMM, 64 GB | Socket 1 | 32–63 |
-| 2 | First ASIC-CXL-1, 256 GB | Socket 0 | 0–31 |
-| 3 | Second ASIC-CXL-1, 256 GB | Socket 0 | 0–31 |
-| 4 | ASIC-CXL-2, 256 GB | Socket 1 | 32–63 |
-
-"Local" means a CPU on the socket the memory is attached to; "remote" means a CPU on the other socket. CPUs 64–127 are the hyperthread siblings, which the runners take offline while measuring.
-
-## Getting started
-
-**On the AE server**, the artifact is already checked out for the reviewer account. System tools, Python packages and the Table IV VM image are preinstalled; nothing needs to be cloned or built.
-
-**Elsewhere**, clone with the Ramulator submodule (about 1.4 GB download) and install the two Python packages used for plotting:
+On any other machine, every figure can still be redrawn from the archived measurements. That needs only Python 3, NumPy and Matplotlib:
 
 ```sh
-git clone --recurse-submodules https://github.com/owenlly/CXLeak_Artifact.git
+git clone --recurse-submodules https://github.com/owenlly/CXLeak_Artifact.git   # About 1.4 GB
 cd CXLeak_Artifact
 sudo apt install python3-numpy python3-matplotlib
 ```
 
-NumPy and Matplotlib are also what the experiments' `requirements.txt` files list, for use with pip in a virtual environment. Table V creates its own pinned environment. A fresh clone can redraw every figure from archived data; live measurements need the hardware above, and Table IV's cross-VM test needs a VM image that its README explains how to download.
+## Quick check
 
-### Quick check
-
-About one minute, no sudo, and no change to machine settings:
+About one minute. No sudo, and nothing on the machine is changed:
 
 ```sh
 python3 experiments/quick_check.py
 ```
 
-This runs every experiment's `--check` and redraws every figure and table from archived data, printing one line per command. On the AE server with SNC2 off, the three checks that need SNC2 are reported as `SNC2`, and Table V's checks as `ENV` until its Python environment has been created; everything else should be `OK`. Away from the AE server, add `--plots-only` to skip the hardware checks.
+It runs every experiment's hardware check and redraws every figure from archived data, printing one line per command. On the AE server, every line should be `OK` except three `SNC2` lines (experiments that need a BIOS setting, see below) and Table V's `ENV` lines (until its Python environment is created). On another machine, add `--plots-only`.
 
-Then choose an experiment below and follow its README. Each README lists additional dependencies, commands, expected runtimes, expected results, and outputs.
+## Running an experiment
 
-## Common workflow
-
-Every experiment directory uses the same commands and layout:
-
-| Item | Purpose |
-|---|---|
-| `python3 run.py --check` | Verifies the hardware layout and required tools. No sudo; changes nothing. Continue only if it passes. |
-| `sudo python3 run.py …` | Builds the bundled `benchmark/` sources, measures, and writes logs, CSV summaries, machine-state records and the figure to a new `results/<run>-<timestamp>/`. |
-| `python3 plot.py …` | Redraws the latest completed matching run in `results/` into a new `plots/<run>-<timestamp>/`. No sudo. |
-| `python3 plot.py … --results reference_data` | Redraws the authors' archived measurements instead. Needs no hardware. |
-| `reference_data/`, `reference_plots/` | The archived measurements and the figures drawn from them, for comparison. |
-
-Nothing is overwritten: each run and each redraw gets its own directory, named after what was run and when it started. For example, `sudo python3 run.py --device dimm` writes to `results/dimm-20261203-221847-652990/`, and `python3 plot.py --device dimm --results reference_data` writes to `plots/dimm-reference_data-20261203-222105-104233/`. In each plot directory, `plot-inputs.json` records the data the redraw used.
-
-**Comparing results.** Each README has an *Expected results* section that states the trend supporting the paper's claim. Live latency and bandwidth values vary between runs, so compare trends and relative differences with `reference_plots/` rather than exact values. Figures are PDFs; copy them to your own machine (for example with `scp`) to view them.
-
-**System settings.** Hardware runners need `sudo` because, while measuring, they select the performance governor and turn off SMT and the hardware prefetchers; several also turn off automatic NUMA balancing. Table IV reserves 2 MiB hugepages, and Fig. 18 uses resctrl and a temporary cgroup. The previous state is saved in `results/<run>-<timestamp>/system-state-before.json` and restored when the run completes, fails, or is stopped with Ctrl-C.
-
-**One run at a time.** Run measurements one after another on an otherwise idle server. The sudo runners share a lock, so a second run started while another is active exits immediately with `BlockingIOError` instead of disturbing it. Use `tmux` or `screen` for long runs: a dropped SSH session can kill the runner before it restores settings.
-
-**After a hard interruption.** If a runner dies without Ctrl-C (`kill -9`, a dropped SSH session), benchmark processes can keep running and settings stay changed. In the interrupted experiment's directory:
+Each experiment has its own directory under [experiments/](experiments/), with a README that gives its commands, runtime and expected results. All of them follow the same pattern, shown here for Fig. 3:
 
 ```sh
-pgrep -af '/tmp[^ ]*/benchmark/'       # List leftover benchmark processes
-sudo pkill -f '/tmp[^ ]*/benchmark/'   # Stop them
-sudo python3 run.py --restore latest   # Restore the saved settings
+cd experiments/fig3_bandwidth-latency
+sudo modprobe msr
+python3 run.py --check                                  # Is the hardware as expected? No sudo
+sudo python3 run.py --device dimm                       # Measure; writes results/<run>-<timestamp>/
+python3 plot.py --device dimm                           # Draw that run; writes plots/<run>-<timestamp>/
+python3 plot.py --device all --results reference_data   # Or draw the authors' archived data
 ```
 
-`--restore latest` uses the state saved by that experiment's most recently started run.
+Compare each figure with the one in the experiment's `reference_plots/` and with the *Expected results* section of its README. Live latency and bandwidth values vary between runs, so compare trends, not exact numbers.
 
-**Archived data.** Paths recorded in archived logs are relative to the artifact root. Paths that begin with `cxl_contention_security/` refer to the authors' original working repository, which is not part of this artifact.
+For live runs:
 
-## SNC2 experiments
+- Run one experiment at a time, inside `tmux` or `screen`.
+- The `sudo` runners change system settings while measuring and restore them when they finish or are stopped with Ctrl-C. If a runner is killed instead (for example, the SSH session drops), the settings stay changed. That experiment's README has a section named "After a hard interruption" with the two commands that restore them.
 
-Fig. 5 (cross-SNC latency and the SNC2 half of the cache-capacity test) and Fig. 9(a) need Sub-NUMA Clustering, which splits each socket into two NUMA nodes (CPUs 0–15 and 16–31 on socket 0). On this server, that requires physically removing ASIC-CXL-1, enabling SNC2 in the BIOS and rebooting, which cannot be done remotely.
-
-- To run them live, contact the authors through HotCRP to schedule the reconfiguration.
-- Otherwise, redraw them from the archived data with the commands in their READMEs.
-
-All other experiments use the default SNC2-off configuration.
+[experiments/README.md](experiments/README.md) has the details: the server's NUMA layout, the settings the runners change, and how output directories are named.
 
 ## Experiments
 
-Times include all devices and modes unless noted. Entries without a figure number are labelled with the paper section or table they support.
+All live runs together take 7–8 hours. Entries that take only seconds redraw archived measurements. These include the Pool-CXL and SPEC CPU2017 experiments: Pool-CXL is a third-party prototype that we cannot give access to, and SPEC CPU2017 cannot be redistributed.
 
-**Total: 7–8 hours with SNC2 off.** SNC2 live tests add 20–25 min, excluding hardware changes and reboots.
+Fig. 5 and Fig. 9(a) need SNC2, a BIOS setting that cannot be changed remotely. To run them live (20–25 min more), contact the authors through HotCRP; otherwise redraw them from the archived data.
 
 ### Characterization
 
