@@ -1,4 +1,5 @@
 """Check device isolation, restoration and original Table IV statistics."""
+import csv
 import json
 from pathlib import Path
 import tempfile
@@ -58,6 +59,42 @@ class Devices(unittest.TestCase):
             (data / 'environment.json').write_text(json.dumps({'devices': ['asic-cxl-1']}))
             with self.assertRaisesRegex(ValueError, 'selected device'):
                 rows_from(data, ['cross-process'], 'asic-cxl-2')
+
+
+class ReferenceLayout(unittest.TestCase):
+    def test_each_device_and_scenario_reproduces_its_saved_summary(self):
+        reference = ROOT / 'reference_data'
+        for device in ('asic-cxl-1', 'asic-cxl-2', 'pool-cxl'):
+            with (reference / device / 'summary.csv').open() as stream:
+                saved = list(csv.DictReader(stream))
+            requested = 'asic-cxl-1' if device == 'pool-cxl' else device
+            scopes = [row['scope'] for row in saved]
+            for source in (reference, reference / device):
+                with self.subTest(device=device, source=source):
+                    actual = rows_from(source, scopes, requested)
+                    self.assertEqual(len(actual), len(saved))
+                    for row, expected in zip(actual, saved):
+                        self.assertEqual(row.keys(), expected.keys())
+                        for key, value in row.items():
+                            if isinstance(value, (float, int)):
+                                self.assertAlmostEqual(value, float(expected[key]))
+                            else:
+                                self.assertEqual(value, expected[key])
+
+    def test_archive_device_directories_cannot_be_mislabeled(self):
+        for stored, requested in (('asic-cxl-1', 'asic-cxl-2'),
+                                  ('asic-cxl-2', 'asic-cxl-1')):
+            with self.subTest(stored=stored, requested=requested):
+                with self.assertRaisesRegex(ValueError, 'selected device'):
+                    rows_from(ROOT / 'reference_data' / stored,
+                              ['cross-process'], requested)
+
+    def test_combined_archive_keeps_pool_and_asic_rows_separate(self):
+        rows = rows_from(ROOT / 'reference_data',
+                         ['cross-process', 'cross-vm', 'cross-machine'])
+        self.assertEqual([(r['device'], r['scope']) for r in rows],
+                         [('ASIC-CXL-1', 'cross-process'), ('ASIC-CXL-1', 'cross-vm'),
+                          ('Pool-CXL', 'cross-machine')])
 
 
 if __name__ == '__main__':

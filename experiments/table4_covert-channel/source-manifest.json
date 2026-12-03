@@ -22,7 +22,7 @@
       "source_sha256": "1a0b7dbea5ba100b76f83a0dae42efede21b7fa63d38fe01ab50b6345185e813",
       "sha256": "1a0b7dbea5ba100b76f83a0dae42efede21b7fa63d38fe01ab50b6345185e813"
     },
-    "reference_data/original-cross-process-interpreter.py": {
+    "reference_data/asic-cxl-1/cross-process/original-interpreter.py": {
       "source": "covert_channel/titan/single_bit_rep_1/interpreter.py",
       "source_sha256": "81dde5bd9603b3f750eeb059e938df5921de004b8450da2cc25df8c5343d976a",
       "sha256": "81dde5bd9603b3f750eeb059e938df5921de004b8450da2cc25df8c5343d976a"
@@ -47,27 +47,27 @@
       "source_sha256": "1a0b7dbea5ba100b76f83a0dae42efede21b7fa63d38fe01ab50b6345185e813",
       "sha256": "1a0b7dbea5ba100b76f83a0dae42efede21b7fa63d38fe01ab50b6345185e813"
     },
-    "reference_data/original-cross-vm-interpreter.py": {
+    "reference_data/asic-cxl-1/cross-vm/original-interpreter.py": {
       "source": "covert_channel/titan/cross-vm/interpreter.py",
       "source_sha256": "3ca0aeb1aba9cf2e395bbcd7650072764373706f475bd2981840744b88234083",
       "sha256": "3ca0aeb1aba9cf2e395bbcd7650072764373706f475bd2981840744b88234083"
     },
-    "reference_data/cross-process.log": {
+    "reference_data/asic-cxl-1/cross-process/results.log": {
       "source": "covert_channel/titan/demo/sender_buffer_size/rep_1.log",
       "source_sha256": "0cd6d4b1c1cb3d6a982a5840db98ca6086e9cec461c3944090d65ef37b9d4af1",
       "sha256": "0cd6d4b1c1cb3d6a982a5840db98ca6086e9cec461c3944090d65ef37b9d4af1"
     },
-    "reference_data/cross-vm.log": {
+    "reference_data/asic-cxl-1/cross-vm/results.log": {
       "source": "covert_channel/titan/demo/cross_vm/rep_4.log",
       "source_sha256": "7997104d3fb918004f643b653d5a53f63a43a8357a48d4ba9b52c827bc42c8c1",
       "sha256": "7997104d3fb918004f643b653d5a53f63a43a8357a48d4ba9b52c827bc42c8c1"
     },
-    "reference_data/original-cross-process-run.py": {
+    "reference_data/asic-cxl-1/cross-process/original-run.py": {
       "source": "covert_channel/titan/single_bit_rep_1/run.py",
       "source_sha256": "12d134ee1818d78ceffb57b577d44d1d38c14410db3b3b3f324b496a4972c125",
       "sha256": "12d134ee1818d78ceffb57b577d44d1d38c14410db3b3b3f324b496a4972c125"
     },
-    "reference_data/original-cross-vm-run.py": {
+    "reference_data/asic-cxl-1/cross-vm/original-run.py": {
       "source": "covert_channel/titan/cross-vm/run.py",
       "source_sha256": "d53364baa667708ed4816eb4e9c73529d45b2f4ef746e54b1fed62e13b76a7c7",
       "sha256": "d53364baa667708ed4816eb4e9c73529d45b2f4ef746e54b1fed62e13b76a7c7"
@@ -92,19 +92,19 @@
       "source_sha256": "1a0b7dbea5ba100b76f83a0dae42efede21b7fa63d38fe01ab50b6345185e813",
       "sha256": "1a0b7dbea5ba100b76f83a0dae42efede21b7fa63d38fe01ab50b6345185e813"
     },
-    "reference_data/asic-cxl-2/cross-process.log": {
+    "reference_data/asic-cxl-2/cross-process/results.log": {
       "source_repository": "CXLeak_results_collection",
       "source": "covert_channel/agamotto/demo/sender_buffer_size/rep_2.log",
       "source_sha256": "56a07b7d8d8b5a0aceabff30c479ed5cf6970b750cf9c7df36b88a81168f41ab",
       "sha256": "56a07b7d8d8b5a0aceabff30c479ed5cf6970b750cf9c7df36b88a81168f41ab"
     },
-    "reference_data/asic-cxl-2/original-cross-process-run.py": {
+    "reference_data/asic-cxl-2/cross-process/original-run.py": {
       "source_repository": "cxl_contention_security",
       "source": "covert_channel/agamotto/single_bit_rep_2/run.py",
       "source_sha256": "c6c39c404bf2c661fb9f4179463b2f888c3eae364c7c0c45d7bf464a09bf9ed3",
       "sha256": "c6c39c404bf2c661fb9f4179463b2f888c3eae364c7c0c45d7bf464a09bf9ed3"
     },
-    "reference_data/asic-cxl-2/original-cross-process-interpreter.py": {
+    "reference_data/asic-cxl-2/cross-process/original-interpreter.py": {
       "source_repository": "cxl_contention_security",
       "source": "covert_channel/agamotto/single_bit_rep_2/interpreter.py",
       "source_sha256": "81dde5bd9603b3f750eeb059e938df5921de004b8450da2cc25df8c5343d976a",
@@ -130,19 +130,19 @@
       "source_sha256": "1a0b7dbea5ba100b76f83a0dae42efede21b7fa63d38fe01ab50b6345185e813",
       "sha256": "1a0b7dbea5ba100b76f83a0dae42efede21b7fa63d38fe01ab50b6345185e813"
     },
-    "reference_data/asic-cxl-2/cross-vm.log": {
+    "reference_data/asic-cxl-2/cross-vm/results.log": {
       "source_repository": "CXLeak_results_collection",
       "source": "covert_channel/agamotto/demo/cross_vm/rep_2.log",
       "source_sha256": "d00504172fd17e4f03a9c78db788d50e19093b52bb52cd350c53d43376d3589d",
       "sha256": "d00504172fd17e4f03a9c78db788d50e19093b52bb52cd350c53d43376d3589d"
     },
-    "reference_data/asic-cxl-2/original-cross-vm-run.py": {
+    "reference_data/asic-cxl-2/cross-vm/original-run.py": {
       "source_repository": "cxl_contention_security",
       "source": "covert_channel/agamotto/cross-vm/run.py",
       "source_sha256": "f0441ec4b000ddf697a772e844a9f762625c6a88260b021c7b4bc2ee45d5def9",
       "sha256": "f0441ec4b000ddf697a772e844a9f762625c6a88260b021c7b4bc2ee45d5def9"
     },
-    "reference_data/asic-cxl-2/original-cross-vm-interpreter.py": {
+    "reference_data/asic-cxl-2/cross-vm/original-interpreter.py": {
       "source_repository": "cxl_contention_security",
       "source": "covert_channel/agamotto/cross-vm/interpreter.py",
       "source_sha256": "0d6ed2eb146d92aceaf7c49f29d1673d6f7185dfed7a84fcfb44bb234a8b4bc7",

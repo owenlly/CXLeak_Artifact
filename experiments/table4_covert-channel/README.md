@@ -149,6 +149,28 @@ python3 plot.py --device asic-cxl-2 --scope all
 
 ### Reference data
 
+Archived inputs are grouped by device and scenario:
+
+```text
+reference_data/
+├── asic-cxl-1/
+│   ├── summary.csv
+│   ├── cross-process/
+│   └── cross-vm/
+├── asic-cxl-2/
+│   ├── summary.csv
+│   ├── cross-process/
+│   └── cross-vm/
+└── pool-cxl/
+    ├── summary.csv
+    └── cross-machine/
+```
+
+Each scenario contains its original `results.log` and collection/analysis
+scripts. Pool-CXL also includes `cross-machine/trials.csv`. Each device's
+`summary.csv` contains its archived table rows; the commands below recalculate
+them from the logs.
+
 Regenerate the ASIC-CXL-2 rows from its original logs (about 1–3 seconds):
 
 ```sh
@@ -169,7 +191,8 @@ python3 plot.py --scope cross-machine --results reference_data
 
 The Pool-CXL device is a prototype owned by a third-party company, so we cannot
 provide reviewers with access to it. This command averages the five decoded
-trials; all 21 attempts are retained in `reference_data/cross-machine.log`.
+trials; all 21 attempts are retained in
+`reference_data/pool-cxl/cross-machine/results.log`.
 It generates `table4-pool-cxl.csv`, `.pdf` and `.png`, plus
 `cross-machine-trials.csv`. The averages reproduce 4.49 kbps bandwidth and
 8.12% error rate in Table IV(b).

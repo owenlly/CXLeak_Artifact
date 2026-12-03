@@ -16,10 +16,30 @@ from reviewer_common import plot_output, select_results
 from archive_common import verify_archive
 
 
+def is_archive(data):
+    roots = [data, *(data / device for device in (*DEVICES, 'pool-cxl'))]
+    return any((root / scope / 'results.log').is_file()
+               for root in roots for scope in ARCHIVED_SCOPES)
+
+
+def archive_device_root(data, scope, device):
+    selected = 'pool-cxl' if scope == 'cross-machine' else device
+    if data.name in (*DEVICES, 'pool-cxl'):
+        if data.name != selected:
+            raise ValueError('Archived results do not match the selected device')
+        return data
+    return data / selected
+
+
 def rows_from(data, scopes, device='asic-cxl-1'):
-    if (data / 'cross-process.log').exists():
+    if is_archive(data):
         verify_archive(ROOT)
-        return [summarize(scope, archived_trials(data, scope), archived_attempts(data, scope), device) for scope in scopes]
+        rows = []
+        for scope in scopes:
+            source = archive_device_root(data, scope, device)
+            rows.append(summarize(scope, archived_trials(source, scope),
+                                  archived_attempts(source, scope), device))
+        return rows
     info = json.loads((data / 'environment.json').read_text())
     if device not in info['devices']:
         raise ValueError('Saved run does not match the selected device')
@@ -66,11 +86,10 @@ def main():
     parser.add_argument('--results', type=Path)
     parser.add_argument('--output', type=Path)
     args = parser.parse_args()
-    if args.results is not None and args.device == 'asic-cxl-2':
-        if args.results.resolve() == (ROOT / 'reference_data').resolve():
-            args.results = args.results / 'asic-cxl-2'
-    archive = args.results is not None and (args.results / 'cross-process.log').is_file()
-    scopes = list(ARCHIVED_SCOPES if archive and args.device == 'asic-cxl-1' else SCOPES) if args.scope == 'all' else [args.scope]
+    archive = args.results is not None and is_archive(args.results)
+    include_pool = (archive and args.device == 'asic-cxl-1'
+                    and (args.results / 'pool-cxl/cross-machine/results.log').is_file())
+    scopes = list(ARCHIVED_SCOPES if include_pool else SCOPES) if args.scope == 'all' else [args.scope]
     if 'cross-machine' in scopes and args.device != 'asic-cxl-1':
         parser.error('The cross-machine scope is the Pool-CXL archived case')
     if 'cross-machine' in scopes and not archive:
@@ -83,18 +102,24 @@ def main():
             rows.extend(rows_from(data, [scope], args.device))
     else:
         data = select_results(ROOT, args.results, devices=[args.device], scope=args.scope)
-        inputs['table4'] = data
+        if archive:
+            for scope in scopes:
+                source = archive_device_root(data, scope, args.device)
+                inputs[f'{source.name}/{scope}'] = source / scope
+        else:
+            inputs['table4'] = data
         rows = rows_from(data, scopes, args.device)
     out = plot_output(ROOT, args.output, inputs)
     record = json.loads((out / 'plot-inputs.json').read_text())
-    record['live_measurement'] = all(not (data / 'cross-process.log').exists() for data in inputs.values())
+    record['live_measurement'] = not archive
     record['input_sha256'] = {}
     for name, data in inputs.items():
         for path in [*data.glob('*.log'), *data.glob('*/trials.json'), *data.glob('*/summary.json')]:
             record['input_sha256'][f'{name}/{path.relative_to(data)}'] = hashlib.sha256(path.read_bytes()).hexdigest()
     (out / 'plot-inputs.json').write_text(json.dumps(record, indent=2) + '\n')
     if 'cross-machine' in scopes:
-        write_csv(out / 'cross-machine-trials.csv', archived_trials(data, 'cross-machine'))
+        source = archive_device_root(args.results, 'cross-machine', args.device)
+        write_csv(out / 'cross-machine-trials.csv', archived_trials(source, 'cross-machine'))
     draw(rows, out)
 
 

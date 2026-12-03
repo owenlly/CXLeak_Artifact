@@ -96,7 +96,7 @@ def decode(path, payload, scope, *, device='asic-cxl-1', lengths=None, offsets=N
 
 
 def archived_trials(root, scope):
-    sections = (root / f'{scope}.log').read_text().split('===== Covert Channel Single Bit Interpreter =====')[1:]
+    sections = (root / scope / 'results.log').read_text().split('===== Covert Channel Single Bit Interpreter =====')[1:]
     trials = []
     for attempt, section in enumerate(sections, 1):
         matches = SUCCESS.findall(section)
@@ -112,7 +112,7 @@ def archived_trials(root, scope):
 
 
 def archived_attempts(root, scope):
-    return (root / f'{scope}.log').read_text().count('===== Covert Channel Single Bit Interpreter =====')
+    return (root / scope / 'results.log').read_text().count('===== Covert Channel Single Bit Interpreter =====')
 
 
 def summarize(scope, trials, attempts, device='asic-cxl-1'):
