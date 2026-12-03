@@ -3,7 +3,7 @@
   "origin": "Completed author measurements on Titan",
   "runs": [
     {
-      "path": "runs/20261202-003309-058135",
+      "path": "runs/asic-cxl-1",
       "source": "fig9_channel-interference/results/20261202-003309-058135",
       "sha256": {
         "asic-cxl-1/logs/batch2_threads_0.log": "ebd5b3387afb9ac5c0acfef3171bd06182532fe3115ed07b311524efeddcc876",
@@ -36,7 +36,7 @@
       }
     },
     {
-      "path": "runs/20261202-221847-652990",
+      "path": "runs/dimm",
       "source": "fig9_channel-interference/results/20261202-221847-652990",
       "sha256": {
         "build.log": "ca3c28e3ab91a97bac5c0ed53383e6157395ec64a271ad7101d6f27423bc1ece",

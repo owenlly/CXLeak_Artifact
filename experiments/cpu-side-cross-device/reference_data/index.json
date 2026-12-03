@@ -3,7 +3,7 @@
   "origin": "Completed author measurements on Titan",
   "runs": [
     {
-      "path": "runs/initial-run1",
+      "path": "runs/write",
       "source": "cpu-side-cross-device/results/initial-run1",
       "sha256": {
         "build.log": "f9c66c2ed5ced4a4f1b96633166d251158af8932e718373138e1d97814faea57",
@@ -76,7 +76,7 @@
       }
     },
     {
-      "path": "runs/read-run1",
+      "path": "runs/read",
       "source": "cpu-side-cross-device/results/read-run1",
       "sha256": {
         "build.log": "4c60671e094c23dd425d3565882cec7e5b2d161b90074489ff21d3f4f31d43da",

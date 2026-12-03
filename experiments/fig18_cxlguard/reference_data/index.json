@@ -3,7 +3,7 @@
   "origin": "Completed author measurements on Titan",
   "runs": [
     {
-      "path": "runs/20261202-033710-250141",
+      "path": "runs/all-policies",
       "source": "fig18_cxlguard/results/20261202-033710-250141",
       "sha256": {
         "build/bandwidth/Makefile": "9dad477574869f868ca092a3af0c973615124ef973b14efbdf4d42d933598ddd",

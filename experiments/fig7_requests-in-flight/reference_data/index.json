@@ -3,7 +3,7 @@
   "origin": "Completed author measurements on Titan",
   "runs": [
     {
-      "path": "runs/20261201-194531-834473",
+      "path": "runs/channel",
       "source": "fig7_requests-in-flight/results/20261201-194531-834473",
       "sha256": {
         "build.log": "ba1e494938e24ceb86ff73ca2507a45abc7dc4a4d30fc37c8ce33804a476979b",
@@ -88,7 +88,7 @@
       }
     },
     {
-      "path": "runs/20261201-201033-360873",
+      "path": "runs/cpu",
       "source": "fig7_requests-in-flight/results/20261201-201033-360873",
       "sha256": {
         "build.log": "a4ff3fd727bcbcdfeb6b4c9acbdc9c723505edee477294eb33c46b4805657f8e",
@@ -137,7 +137,7 @@
       }
     },
     {
-      "path": "runs/fig3-dimm-run1",
+      "path": "runs/device/dimm",
       "source": "fig3_bandwidth-latency/results/dimm-run1",
       "derived_scopes": [
         "device"
@@ -188,7 +188,7 @@
       }
     },
     {
-      "path": "runs/fig3-asic-cxl-1-run1",
+      "path": "runs/device/asic-cxl-1",
       "source": "fig3_bandwidth-latency/results/asic-cxl-1-run1",
       "derived_scopes": [
         "device"
@@ -239,7 +239,7 @@
       }
     },
     {
-      "path": "runs/fig3-asic-cxl-2-run1",
+      "path": "runs/device/asic-cxl-2",
       "source": "fig3_bandwidth-latency/results/asic-cxl-2-run1",
       "derived_scopes": [
         "device"

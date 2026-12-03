@@ -3,7 +3,7 @@
   "origin": "Completed author measurements on Titan",
   "runs": [
     {
-      "path": "runs/20261202-015137-062607",
+      "path": "runs/mixed",
       "source": "backend-dram/ramulator/results/20261202-015137-062607",
       "sha256": {
         "completed.json": "c5fa8f7c842414e4797e3f8dab6123633db81aea5eeb0722c0a60852124476a4",
@@ -21,7 +21,7 @@
       }
     },
     {
-      "path": "runs/20261202-015159-159851",
+      "path": "runs/page-migration",
       "source": "backend-dram/ramulator/results/20261202-015159-159851",
       "sha256": {
         "completed.json": "a653fe0c775a068a8f03b3f321d419ab023b1650200fdfd1b4cfde13a5310cfc",

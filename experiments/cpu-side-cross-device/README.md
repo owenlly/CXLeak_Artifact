@@ -94,8 +94,8 @@ python3 plot.py --bw-mode read
 
 ### Reference data
 
-Bundled measurements are in `reference_data/`; their plots are in
-`reference_plots/`. Redraw them without hardware access or sudo (a few
+Bundled measurements use fixed names under `reference_data/runs/`: `write/`, `read/`.
+Their plots are in `reference_plots/`. Redraw them without hardware access or sudo (a few
 seconds), using the commands below. New output goes to `plots/`.
 
 ```sh

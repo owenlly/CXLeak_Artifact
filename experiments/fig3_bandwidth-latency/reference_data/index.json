@@ -3,7 +3,7 @@
   "origin": "Completed author measurements on Titan",
   "runs": [
     {
-      "path": "runs/dimm-run1",
+      "path": "runs/dimm",
       "source": "fig3_bandwidth-latency/results/dimm-run1",
       "sha256": {
         "build.log": "4acafcfc163b692b36b9f7070e0822e0e1f10eb270895e4dc05913317ee6d4e6",
@@ -51,7 +51,7 @@
       }
     },
     {
-      "path": "runs/asic-cxl-1-run1",
+      "path": "runs/asic-cxl-1",
       "source": "fig3_bandwidth-latency/results/asic-cxl-1-run1",
       "sha256": {
         "asic-cxl-1/logs/bw_0.log": "c2b33ff6dae25b2042335a70a15d693e0d31e7f3ea8637c9c4c684b562c5f605",
@@ -99,7 +99,7 @@
       }
     },
     {
-      "path": "runs/asic-cxl-2-run1",
+      "path": "runs/asic-cxl-2",
       "source": "fig3_bandwidth-latency/results/asic-cxl-2-run1",
       "sha256": {
         "asic-cxl-2/logs/bw_0.log": "02c662e7b2aa3bb0809e7a7f42c388c9e0af2f55a37917f58940bdfb69a6f93e",
