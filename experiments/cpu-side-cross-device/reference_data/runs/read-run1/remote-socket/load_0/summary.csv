@@ -1,0 +1,2 @@
+bw_threads,summary_line,latency_ns,latency_p90_ns,latency_p95_ns,latency_p99_ns,bandwidth_MBps,log_file
+0,"SUMMARY: bw_threads=0, latency=214.71 ns, bandwidth=0.00 MB/s",214.71,226.68,246.68,363.84,0.00,"/home/luyi/research/CXLeak_Artifact/experiments/cpu-side-cross-device/results/read-run1/remote-socket/load_0/logs/bw_0.log"

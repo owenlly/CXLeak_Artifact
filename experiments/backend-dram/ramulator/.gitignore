@@ -1,0 +1,5 @@
+/build/
+/results/
+/plots/
+/.run.lock
+/__pycache__/

@@ -1,0 +1,18 @@
+{
+  "kind": "author-evaluation-of-original-checkpoint",
+  "device": "asic-cxl-2",
+  "scope": "cnn-bigru",
+  "training": false,
+  "test_samples": 2000,
+  "source_checkpoint_sha256": "8f30ad72e97b935a60d91c77c0f4eb16658b1c264418b21fea7bbf537eb3c71c",
+  "metrics": {
+    "device": "ASIC-CXL-2",
+    "model": "CNN+BiGRU",
+    "test_samples": 2000,
+    "top1_accuracy_pct": 92.30000000000001,
+    "top3_accuracy_pct": 98.9,
+    "f1_weighted_pct": 92.2568001178464,
+    "f1_macro_pct": 92.25680011784638,
+    "elapsed_seconds": 245.34004777299924
+  }
+}

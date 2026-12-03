@@ -1,0 +1,36 @@
+### Bandwidth Thread Sweep
+
+- Parameters: `-b {0..31} -l 32 -n 0 -N 0 -s 64 -S 64 -c 0 -C 0 -p seq -P seq -r read -R read --bw-seq-unroll 16  -t 20 -m 256`
+
+- bw_threads 0: SUMMARY: bw_threads=0, latency=216.29 ns, bandwidth=0.00 MB/s
+- bw_threads 1: SUMMARY: bw_threads=1, latency=215.79 ns, bandwidth=12697.60 MB/s
+- bw_threads 2: SUMMARY: bw_threads=2, latency=223.90 ns, bandwidth=21273.60 MB/s
+- bw_threads 3: SUMMARY: bw_threads=3, latency=225.31 ns, bandwidth=30707.20 MB/s
+- bw_threads 4: SUMMARY: bw_threads=4, latency=229.05 ns, bandwidth=39206.40 MB/s
+- bw_threads 5: SUMMARY: bw_threads=5, latency=237.98 ns, bandwidth=46361.60 MB/s
+- bw_threads 6: SUMMARY: bw_threads=6, latency=244.82 ns, bandwidth=52185.60 MB/s
+- bw_threads 7: SUMMARY: bw_threads=7, latency=254.71 ns, bandwidth=57574.40 MB/s
+- bw_threads 8: SUMMARY: bw_threads=8, latency=264.11 ns, bandwidth=62208.00 MB/s
+- bw_threads 9: SUMMARY: bw_threads=9, latency=293.60 ns, bandwidth=65548.80 MB/s
+- bw_threads 10: SUMMARY: bw_threads=10, latency=312.31 ns, bandwidth=67481.60 MB/s
+- bw_threads 11: SUMMARY: bw_threads=11, latency=332.01 ns, bandwidth=68454.40 MB/s
+- bw_threads 12: SUMMARY: bw_threads=12, latency=372.81 ns, bandwidth=68364.80 MB/s
+- bw_threads 13: SUMMARY: bw_threads=13, latency=416.40 ns, bandwidth=68313.60 MB/s
+- bw_threads 14: SUMMARY: bw_threads=14, latency=461.56 ns, bandwidth=67929.60 MB/s
+- bw_threads 15: SUMMARY: bw_threads=15, latency=489.22 ns, bandwidth=67737.60 MB/s
+- bw_threads 16: SUMMARY: bw_threads=16, latency=518.69 ns, bandwidth=67353.60 MB/s
+- bw_threads 17: SUMMARY: bw_threads=17, latency=535.07 ns, bandwidth=67059.20 MB/s
+- bw_threads 18: SUMMARY: bw_threads=18, latency=547.28 ns, bandwidth=66841.60 MB/s
+- bw_threads 19: SUMMARY: bw_threads=19, latency=548.96 ns, bandwidth=66547.20 MB/s
+- bw_threads 20: SUMMARY: bw_threads=20, latency=552.47 ns, bandwidth=66432.00 MB/s
+- bw_threads 21: SUMMARY: bw_threads=21, latency=556.91 ns, bandwidth=66316.80 MB/s
+- bw_threads 22: SUMMARY: bw_threads=22, latency=570.79 ns, bandwidth=66240.00 MB/s
+- bw_threads 23: SUMMARY: bw_threads=23, latency=565.09 ns, bandwidth=66099.20 MB/s
+- bw_threads 24: SUMMARY: bw_threads=24, latency=562.32 ns, bandwidth=65868.80 MB/s
+- bw_threads 25: SUMMARY: bw_threads=25, latency=563.20 ns, bandwidth=65779.20 MB/s
+- bw_threads 26: SUMMARY: bw_threads=26, latency=566.80 ns, bandwidth=65561.60 MB/s
+- bw_threads 27: SUMMARY: bw_threads=27, latency=564.77 ns, bandwidth=65318.40 MB/s
+- bw_threads 28: SUMMARY: bw_threads=28, latency=582.85 ns, bandwidth=65408.00 MB/s
+- bw_threads 29: SUMMARY: bw_threads=29, latency=591.87 ns, bandwidth=65318.40 MB/s
+- bw_threads 30: SUMMARY: bw_threads=30, latency=601.05 ns, bandwidth=65292.80 MB/s
+- bw_threads 31: SUMMARY: bw_threads=31, latency=619.01 ns, bandwidth=65177.60 MB/s

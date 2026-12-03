@@ -1,0 +1,73 @@
+{
+  "format": "cxleak-reference-runs-v1",
+  "origin": "Completed author measurements on Titan",
+  "runs": [
+    {
+      "path": "runs/20261202-003309-058135",
+      "source": "fig9_channel-interference/results/20261202-003309-058135",
+      "sha256": {
+        "asic-cxl-1/logs/batch2_threads_0.log": "ebd5b3387afb9ac5c0acfef3171bd06182532fe3115ed07b311524efeddcc876",
+        "asic-cxl-1/logs/batch2_threads_1.log": "10e658e4b4b205687398f17bf4f58a5b8a6e4d3bf6fd12dd4240d4f60fff70ed",
+        "asic-cxl-1/logs/batch2_threads_10.log": "021abf13c5ac1d33d25c484f764794fa3be676c59b222cc7104ed34d64c863ca",
+        "asic-cxl-1/logs/batch2_threads_11.log": "06ceadda5f679747257e7e0a8d52a0ab3a3c9f4994e849f57526e973bc8e0c6f",
+        "asic-cxl-1/logs/batch2_threads_12.log": "997d1b7a6514a5fc567c7b9e06c3df47f1835d27e2cbaa5e20742664c039b159",
+        "asic-cxl-1/logs/batch2_threads_13.log": "8775a7d26edbaed1c4e38a6afca6039cec94a04bbaa6741546fbf9debfe380cb",
+        "asic-cxl-1/logs/batch2_threads_14.log": "79293a920cc34c17d17c179b6dbe15af9e5f17c21a9b28637d3f9e60f64062bb",
+        "asic-cxl-1/logs/batch2_threads_15.log": "fb40e816a7293d5c65c6da064ad6928c4295ba0b51d22b0a53ef684814ab23a8",
+        "asic-cxl-1/logs/batch2_threads_16.log": "ca64e2a4472eb239eef0a59f0a5612de5c1c3105839ab3d682eea0721f3fe2f9",
+        "asic-cxl-1/logs/batch2_threads_2.log": "9024b0bad9011ccfbde7f5841a456e4ed077b49f24a1509bbf0ca6fc872f02c7",
+        "asic-cxl-1/logs/batch2_threads_3.log": "9400f54534426f5dd722d5a6f06ea4c3d677c41484d457cd942b134615e16fa8",
+        "asic-cxl-1/logs/batch2_threads_4.log": "ee6baf80d0dcac945516408964d0e65bedd1cb0dffd926b02907dbd3c581529a",
+        "asic-cxl-1/logs/batch2_threads_5.log": "e8f6c7ad71521eb934b8f7a50ef5b778de050a9d514ae725cc0a02a8ca0aaee1",
+        "asic-cxl-1/logs/batch2_threads_6.log": "4e5c941a293e8f16736b319322bfd7a3d8ddb8d9bfb7e39002cd51d3af8d7834",
+        "asic-cxl-1/logs/batch2_threads_7.log": "886f93346397266c1871eab7f7710648aefea0d33cd5da26d6657ff29fbd20e4",
+        "asic-cxl-1/logs/batch2_threads_8.log": "dd99cf733f1bfcc269ce07d75dc7e494046c6d60f6ef8d0d380faea42929bfd5",
+        "asic-cxl-1/logs/batch2_threads_9.log": "f56691d6700913fb94deb8030de29e7b4ff22148150b50a029339c449a4e8f19",
+        "asic-cxl-1/run.log": "9f98ca73672ef9873aaded376327281394edf26a5794b46748c75b12041b9618",
+        "asic-cxl-1/summary.csv": "a2566375d9017aaed72b01c585d2b3acc3657e9d0f7ffad106481354c75c7cd4",
+        "build.log": "af7acd730a259a4f7f74ed745d1e89d01dc30f8306c1cd3a89acf5adf5a9ff0e",
+        "command.json": "496f96981705f392dcaae36603e78a0797d4c8c86ef73088beae40bd562fbf13",
+        "completed.json": "204bcc10a18a7eb1291e7e241e9dd4d00aa2472af9065b956f5fc15af359b803",
+        "environment.json": "e6c493d3d05f53df71edb1609a7c70a03d31d1c3de0e42d9dec8fcd13a551445",
+        "sweep.log": "6d67613813555f5af681f388049d211c307c6e599434c3352650ed6ac84f0310",
+        "system-state-before.json": "7d970155a15158038e9da2b50a336f17793c3fa843953f645e165f3d29fda5c6",
+        "system-state-measuring.json": "e887e1ea8aa599e6228ed9611464d26700aa606dab12086a7693eb05b703c3f6",
+        "system-state-restored.json": "7d970155a15158038e9da2b50a336f17793c3fa843953f645e165f3d29fda5c6"
+      }
+    },
+    {
+      "path": "runs/20261202-221847-652990",
+      "source": "fig9_channel-interference/results/20261202-221847-652990",
+      "sha256": {
+        "build.log": "ca3c28e3ab91a97bac5c0ed53383e6157395ec64a271ad7101d6f27423bc1ece",
+        "command.json": "d5b19679f7e025de1408ab9b6c15fa283dfab368b3163f96f3356f5457be7bae",
+        "completed.json": "2559bf8ade4278a4ad80cdbda4bf46c461dd6c9ee52ae7279fda439a0863f28b",
+        "dimm/logs/batch2_threads_0.log": "55cc31666aa5aa617547437c074e45e906de3d1d60df230ea947d9ca2f0b4085",
+        "dimm/logs/batch2_threads_1.log": "30c200ff30dd7cbe51d512d0a7fe49d32d6d67167e5b8e6a0cf23f8f37f74d5f",
+        "dimm/logs/batch2_threads_10.log": "309f9a98bec7f22e70a1f31aab1e57b5a2c229d3de0d2787aca28dd19a8f8cbc",
+        "dimm/logs/batch2_threads_11.log": "8a560406d0292b2a236d0276a6c17f3a7f2b9277cae6de2fd2081f1adf8d0304",
+        "dimm/logs/batch2_threads_12.log": "92f6c27d75f438bb72805a0fc79dc9d518c905bd4213d79e6b8f68649d464226",
+        "dimm/logs/batch2_threads_13.log": "88aec8d306648da502c8e77504417335652429853e1e3de320f5aeaccf4629ad",
+        "dimm/logs/batch2_threads_14.log": "ad66bafeb15604202af8f8fa8237e8d6ba666d858e60c5060d01f566a267e892",
+        "dimm/logs/batch2_threads_15.log": "7d9e7754506c0e7a7d752113b0cb9b3cbddd25413de5f4efa385d76869e6194e",
+        "dimm/logs/batch2_threads_16.log": "71312d300d8943877a26ae12e4ac504db5d96f02555725952ba95d1562b156d1",
+        "dimm/logs/batch2_threads_2.log": "dac301e89a533df0cd856616272c5538d257c130dd2431cded88f5ba8319b5d8",
+        "dimm/logs/batch2_threads_3.log": "010de14bbae1f5ead04c69120e2c861f292f9fcb1a75de8c571e4977b1775ddc",
+        "dimm/logs/batch2_threads_4.log": "e5262de04f44b74cb4a5fc0b5b26b3047c831014f5fa20bb8a1386a97edf0348",
+        "dimm/logs/batch2_threads_5.log": "e54699d6ed5ef2145bb22e09acaa3ac4a7735d745c89fed7a34a34c8ba40ecac",
+        "dimm/logs/batch2_threads_6.log": "ebc0625c3a5716478ef404e5ab148e1d9ef5e7c977966e3588e1aaffa5a5d16d",
+        "dimm/logs/batch2_threads_7.log": "eabc28f41ca224ca098836de783cad2b9151d9546276188282f22b0789c146e9",
+        "dimm/logs/batch2_threads_8.log": "0dcb69fcf2e879714999bd919ea556e243c779270c4245b75d7a14f264f043d7",
+        "dimm/logs/batch2_threads_9.log": "e6d51cdd4ede8c4c74d12c5756414c7b224a78815a42789eeb72d0b691ca97f2",
+        "dimm/run.log": "da341a6787c91d120e8d5f5eea3a9a46b818ac98c09cc3d2127a1334a2ce55c0",
+        "dimm/summary.csv": "17038d6b90566964cb723422f3f86897464fc2fe7dfe8a3ec3fee1dfbc37fc4f",
+        "environment.json": "10f2311bbecd6175f1bb1f96ec48d503dce30810ac1eaf33178302b2a46f50ba",
+        "sweep-process.json": "0f4cefb6a953363239da0d99162c8b124dcdb8115c41df65619aa6726f0897d2",
+        "sweep.log": "04f6b7c945898c395b10d60ad066faafbb7c9aa32ce031ca9c9bdac55cbfe868",
+        "system-state-before.json": "7d970155a15158038e9da2b50a336f17793c3fa843953f645e165f3d29fda5c6",
+        "system-state-measuring.json": "e887e1ea8aa599e6228ed9611464d26700aa606dab12086a7693eb05b703c3f6",
+        "system-state-restored.json": "7d970155a15158038e9da2b50a336f17793c3fa843953f645e165f3d29fda5c6"
+      }
+    }
+  ]
+}

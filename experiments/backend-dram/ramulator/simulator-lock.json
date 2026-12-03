@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/owenlly/ramulator2.git",
+  "branch": "cxleak-ae",
+  "commit": "0a94bef953ba33f049c6eb15fd49064d0222a01b",
+  "dependencies": {
+    "yaml-cpp": "0579ae3d976091d7d664aa9d2527e0d0cff25763",
+    "spdlog": "ad0e89cbfb4d0c1ce4d097e134eb7be67baebb36",
+    "argparse": "997da9255618311d1fcb0135ce86022729d1f1cb"
+  }
+}

@@ -1,0 +1,12 @@
+Benchmark,"Base # Threads","Est. Base Run Time","Est. Base Ratio","Base Selected","Base Status","Peak # Threads","Est. Peak Run Time","Est. Peak Ratio","Peak Selected","Peak Status",Description
+600.perlbench_s,4,228.311714,7.774459,1,S,4,203.317133,8.730204,1,S,"SelectedIteration (base #1; peak #1)"
+602.gcc_s,4,553.579766,7.193182,1,S,4,537.719145,7.405353,1,S,"SelectedIteration (base #1; peak #1)"
+605.mcf_s,4,857.737063,5.504018,1,S,4,772.494648,6.111369,1,S,"SelectedIteration (base #1; peak #1)"
+620.omnetpp_s,4,253.893908,6.423943,1,S,4,222.63094,7.326026,1,S,"SelectedIteration (base #1; peak #1)"
+623.xalancbmk_s,4,200.607445,7.063546,1,S,4,198.354154,7.143788,1,S,"SelectedIteration (base #1; peak #1)"
+625.x264_s,,,,,NR,4,133.273303,13.235959,1,S,"SelectedIteration (base NR; peak #1)"
+631.deepsjeng_s,4,334.692735,4.281539,1,S,4,314.257977,4.559948,1,S,"SelectedIteration (base #1; peak #1)"
+641.leela_s,4,386.237888,4.416967,1,S,4,354.280812,4.815389,1,S,"SelectedIteration (base #1; peak #1)"
+648.exchange2_s,4,135.205878,21.744617,1,S,4,141.546551,20.770552,1,S,"SelectedIteration (base #1; peak #1)"
+657.xz_s,16,407.095914,15.185611,1,S,16,400.347225,15.441596,1,S,"SelectedIteration (base #1; peak #1)"
+

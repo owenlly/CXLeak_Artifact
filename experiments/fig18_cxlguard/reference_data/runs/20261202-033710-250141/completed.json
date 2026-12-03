@@ -1,0 +1,14 @@
+{
+  "completed_utc": "2026-12-02T05:40:59.816522+00:00",
+  "scopes": [
+    "mba-only",
+    "mba-cpu-cap",
+    "page-migration"
+  ],
+  "elapsed_seconds": 7429.566126010992,
+  "policy_seconds": {
+    "mba-only": 2462.120873163003,
+    "mba-cpu-cap": 2433.3226171079878,
+    "page-migration": 2506.941347499989
+  }
+}

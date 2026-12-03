@@ -1,0 +1,11 @@
+[INFO] Output directory: /home/luyi/research/CXLeak_Artifact/experiments/cpu-side-cross-device/results/read-run1/same-socket/load_16
+[INFO] lat_node=0, bw_node=2, lat_core=0, bw_threads=16-16, duration=20s, buf_size=256MB
+[INFO] lat_pattern=seq, bw_pattern=seq, lat_rw=read, bw_rw=read
+[INFO] bw_seq_unroll=64, bw_chase_lanes=1
+[INFO] lat_percentiles=1
+[INFO] lat_stride=64, bw_stride=128, lat_channel=0, bw_channel=0
+
+[RUN] bw_threads=16
+[bw 16] SUMMARY: bw_threads=16, latency=133.86 ns, bandwidth=21619.20 MB/s
+[bw 16] LATENCY_STATS: avg=133.86 ns, p90=148.58 ns, p95=189.54 ns, p99=251.45 ns, accesses=33554432
+

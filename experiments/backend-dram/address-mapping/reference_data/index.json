@@ -1,0 +1,32 @@
+{
+  "format": "cxleak-reference-runs-v1",
+  "origin": "Completed author measurements on Titan",
+  "runs": [
+    {
+      "path": "runs/20261201-234101-218294",
+      "source": "backend-dram/address-mapping/results/20261201-234101-218294",
+      "sha256": {
+        "asic-cxl-1/allocation.json": "55cbc744de4be82fdbb24834fdd0982bbc286eeada9ebae3d081fc4d7c5ba79e",
+        "asic-cxl-1/benchmark.log": "8045c8f43af49d8443f2826be58237d43197bcca3dbc19c857ad17abc4cb5a9e",
+        "asic-cxl-1/command.json": "ae3827ec5e759ad2d5eb0dec266afbc9c0bc5056f2b81347960c9c81ae78a7bd",
+        "asic-cxl-1/coverage.csv": "4f5fc454d8ddd66fd8092307d34f935ca4588eb71b5457711a91238f198f940c",
+        "asic-cxl-1/pairs.csv": "60302c3734980d211a38c55fef3505ac02bb50cdc4316afce77cf39c803aa5ea",
+        "asic-cxl-1-mapping.csv": "591fb5676f9807c602947e18f60691b734ed6b7bf315156c82ece0749e9cf2b4",
+        "asic-cxl-1-mapping.json": "940257dd9d09ca193a609bd394d79c2a24161035b893710816f7452176cbb811",
+        "asic-cxl-2/allocation.json": "77ed85584871f24e3271ac951f392ad80dbb755a904ca7c3679d8721066ba9fe",
+        "asic-cxl-2/benchmark.log": "6eac24a77d99d28b1611cef193847d7d9203c491dbed34f4c9244f8773239245",
+        "asic-cxl-2/command.json": "f0cdf0e86e4c4f30beb1bdc7ae7f2b7e414c4b22946cd9a271ed3b4ee9750733",
+        "asic-cxl-2/coverage.csv": "a660996fd02c09a43b99e351ef7ce06296cf7d18c2b0019be65749560758bf8b",
+        "asic-cxl-2/pairs.csv": "a8f8527cd925c3c132a7de2da0b594f1843958b770dc7b0da41889c7f332a9b9",
+        "asic-cxl-2-mapping.csv": "281c551ca698a209750b1ff75730d80da9a244ed696a7b8085fbf00a46453855",
+        "asic-cxl-2-mapping.json": "ea7f6d75a3b09cb7ba8c6ca2e459e88f6da4b8a8801531f25ba250b6a7525c14",
+        "build.log": "b7fbf4202986808b40b06b0ed3d39bbfca339e8cfc4c88e38a1af6e3f59fbdd0",
+        "completed.json": "a6d5479233e8f325f85e0a30289007e34eef668973e8ac713a330b98f03de849",
+        "environment.json": "e0799e422e97156b68d86c1a41c5baaceeedb46301beb8e93ae19fd00de2cfa1",
+        "system-state-before.json": "7d970155a15158038e9da2b50a336f17793c3fa843953f645e165f3d29fda5c6",
+        "system-state-measuring.json": "e887e1ea8aa599e6228ed9611464d26700aa606dab12086a7693eb05b703c3f6",
+        "system-state-restored.json": "7d970155a15158038e9da2b50a336f17793c3fa843953f645e165f3d29fda5c6"
+      }
+    }
+  ]
+}

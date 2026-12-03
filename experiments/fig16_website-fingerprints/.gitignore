@@ -1,0 +1,5 @@
+/results/
+/plots/
+__pycache__/
+/benchmark/user_reader
+/benchmark/user_amplifier

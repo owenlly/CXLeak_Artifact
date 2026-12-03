@@ -1,0 +1,12 @@
+{
+  "completed_utc": "2026-12-02T00:16:37.403132+00:00",
+  "devices": [
+    "asic-cxl-1",
+    "asic-cxl-2"
+  ],
+  "elapsed_seconds": 936.4211326649965,
+  "device_seconds": {
+    "asic-cxl-1": 444.52733422200254,
+    "asic-cxl-2": 464.0513956340001
+  }
+}

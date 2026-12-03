@@ -1,0 +1,22 @@
+{
+  "command": [
+    "/home/luyi/research/CXLeak_Artifact/experiments/backend-dram/ramulator/build/ramulator2",
+    "-f",
+    "/home/luyi/research/CXLeak_Artifact/experiments/backend-dram/ramulator/results/20261202-015137-062607/mixed/xor.yaml"
+  ],
+  "returncode": 0,
+  "elapsed_seconds": 11.348927458995604,
+  "stats_sha256": "784d867abb68afc6aea9bc7ba0c241a98ddec6d0107485b2283fbe657227b268",
+  "config_sha256": "f23f95824ea3d44626f0282544f06e1805faa6347f4dbbd9796bcfd0826a1ac0",
+  "trace_sha256": "8d924f976b3c31fcfac6b7b2644053a2179c409d6c0cca5ab3385eb505d5d69e",
+  "metrics": {
+    "scope": "mixed",
+    "mapping": "xor",
+    "latency_cycles": 438.6960946943796,
+    "latency_ns": 274.1850591839873,
+    "bandwidth_gbs": 12.848309426550921,
+    "memory_system_cycles": 7969426,
+    "scheduled_reads": 799963,
+    "scheduled_writes": 199975
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "/home/luyi/research/cxl_contention_security/cxl_node_monitor/evaluation/bandwidth/Makefile": "9dad477574869f868ca092a3af0c973615124ef973b14efbdf4d42d933598ddd",
+  "/home/luyi/research/cxl_contention_security/cxl_node_monitor/evaluation/bandwidth/bandwidth.h": "00ed47f8b5eb6d7c252708415e8a6a8989760da670b2e2fbbff731efb63dd008",
+  "/home/luyi/research/cxl_contention_security/cxl_node_monitor/evaluation/bandwidth/helpers.c": "33ecb9fbd8292b928f06fbfb2290e36cea357863e688d644e9f7d04b06ae46a6",
+  "/home/luyi/research/cxl_contention_security/cxl_node_monitor/evaluation/bandwidth/bandwidth.c": "45a717a5f9f012e83c6c01da5e88cca2d765b42a9e76fb6ebb9222efc4cefc24",
+  "/home/luyi/research/cxl_contention_security/cxl_node_monitor/evaluation/latency/Makefile": "297c04dbd9829293d07ff93f21daf7f11e509d096f1e2af91d157df63322818e",
+  "/home/luyi/research/cxl_contention_security/cxl_node_monitor/evaluation/latency/latency.c": "22934f19a9ab86eddbe8ee7580da205115eedf7c759f6332b071d576b6dab331",
+  "/home/luyi/research/cxl_contention_security/cxl_node_monitor/evaluation/latency/latency.h": "3503f131d2742d9f35ae1b5187461380b005d3f0e7549dbaba38c5719b5b35a3",
+  "/home/luyi/research/cxl_contention_security/cxl_node_monitor/evaluation/latency/helpers.c": "ac4871695b453585c4a9792b63131a1a188bad2c5501653c55367cce28d6db95",
+  "/home/luyi/research/cxl_contention_security/bandwidth-latency_inter_mixed/Makefile": "1cfde72712050d651c7edcdb733984797105e9790fc0655bb6ad1fd508ee9b33",
+  "/home/luyi/research/cxl_contention_security/bandwidth-latency_inter_mixed/bandwidth-latency.c": "69b2197e37136e2a9baa923236b6a89b998c0f09899379838b614ed62321bf50",
+  "/home/luyi/research/cxl_contention_security/bandwidth-latency_inter_mixed/bandwidth-latency.h": "7dca5c69c6e336782137aecbe3ad0b8bd11c0b9b5928e5d9ef3c0c3b8a412e47",
+  "/home/luyi/research/cxl_contention_security/bandwidth-latency_inter_mixed/helpers.c": "7be9570b41f673349f54a4ee678f4e2e4b7744c9809fa48f286c5abba4a64390",
+  "/home/luyi/research/cxl_contention_security/cxl_node_monitor/cxl_contention_detector.py": "248a9762e75430f3c65e0fa1f8f81e7cb51bbb67f8999c3d37f34f16b808ca4c",
+  "/home/luyi/research/cxl_contention_security/cxl_node_monitor/evaluation/run_sweep.sh": "70a43c57b92a3cc9352499dfe13780e1a59a271fe29046181d18c34984e281dd",
+  "/home/luyi/research/cxl_contention_security/cxl_node_monitor/evaluation/parse_results.py": "1b2e86c2a2ae91118a47465a9e61bd2a5e65d1b0f63b77015f2cd37f8f18fd35",
+  "/home/luyi/research/MICRO2026_CXLeak/figures/mitigation/cxlguard_bw_latency/plot_src/plot_cxlguard_bw_latency.py": "0d2e22ada4ed87ac74f78a6cfc3d20bd2701decf2226a074f9b90f0d0c687dec"
+}

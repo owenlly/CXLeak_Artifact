@@ -1,0 +1,39 @@
+=== CXL IO + MEM Test Configuration ===
+  Latency mode       : bar
+  Latency target     : bar0[0] (4B)
+  BDF                : 0000:16:00.0
+  Latency core       : 32
+  Latency duration   : 10 s
+  BW duration        : 20 s
+  Bandwidth cores    : 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16
+  Bandwidth node     : 2
+  Bandwidth stride   : 64 bytes
+  Bandwidth pattern  : sequential
+  Bandwidth R/W mode : read
+  Bandwidth msleep   : 0 ms
+  Bandwidth channel  : 0 (ignored, stride < 128)
+  Buffer size/thread : 256 MB
+========================================
+
+=== Results ===
+  Latency (avg)      : 45387 cycles  (accesses: 455591)
+  Latency (min)      : 34516 cycles
+  Latency (max)      : 8288074 cycles
+  BW thread  0 (core   1, mode read       ): 1452.21 MB/s  (29044.11 MB total)
+  BW thread  1 (core   2, mode read       ): 1453.68 MB/s  (29073.59 MB total)
+  BW thread  2 (core   3, mode read       ): 1456.07 MB/s  (29121.47 MB total)
+  BW thread  3 (core   4, mode read       ): 1455.67 MB/s  (29113.44 MB total)
+  BW thread  4 (core   5, mode read       ): 1457.27 MB/s  (29145.41 MB total)
+  BW thread  5 (core   6, mode read       ): 1456.21 MB/s  (29124.11 MB total)
+  BW thread  6 (core   7, mode read       ): 1458.93 MB/s  (29178.56 MB total)
+  BW thread  7 (core   8, mode read       ): 1452.38 MB/s  (29047.61 MB total)
+  BW thread  8 (core   9, mode read       ): 1451.97 MB/s  (29039.50 MB total)
+  BW thread  9 (core  10, mode read       ): 1453.83 MB/s  (29076.55 MB total)
+  BW thread 10 (core  11, mode read       ): 1458.32 MB/s  (29166.36 MB total)
+  BW thread 11 (core  12, mode read       ): 1457.60 MB/s  (29151.92 MB total)
+  BW thread 12 (core  13, mode read       ): 1455.83 MB/s  (29116.58 MB total)
+  BW thread 13 (core  14, mode read       ): 1458.42 MB/s  (29168.36 MB total)
+  BW thread 14 (core  15, mode read       ): 1456.49 MB/s  (29129.80 MB total)
+  BW thread 15 (core  16, mode read       ): 1456.17 MB/s  (29123.33 MB total)
+  BW total           : 23291.03 MB/s
+================

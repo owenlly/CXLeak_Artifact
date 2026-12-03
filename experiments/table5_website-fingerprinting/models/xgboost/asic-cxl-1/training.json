@@ -1,0 +1,55 @@
+{
+  "model_origin": "retrained-by-artifact-author",
+  "training_samples": 8000,
+  "test_samples": 2000,
+  "stratified": false,
+  "random_state": 42,
+  "parameters": {
+    "n_estimators": 100,
+    "learning_rate": 0.05,
+    "max_depth": 7,
+    "random_state": 42,
+    "n_jobs": 16
+  },
+  "versions": {
+    "xgboost": "3.1.2",
+    "numpy": "2.1.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.8.0"
+  },
+  "metrics": {
+    "top1_accuracy_pct": 55.400000000000006,
+    "top3_accuracy_pct": 78.5,
+    "f1_weighted_pct": 55.193625884112954,
+    "elapsed_seconds": 3.3832109789982496
+  },
+  "serialization": "XGBoost native Booster UBJSON",
+  "source_raw_data": "reference_data/asic-cxl-1/raw",
+  "feature_names": [
+    "mean",
+    "maximum",
+    "minimum",
+    "std",
+    "variance",
+    "range",
+    "sum",
+    "count_above_mean",
+    "count_below_mean",
+    "percentile_25",
+    "percentile_75",
+    "interquartile_range",
+    "skewness",
+    "kurtosis",
+    "mean_crossings",
+    "maximum_deviation_from_mean"
+  ],
+  "checkpoint_sha256": "ea938dd5f980139550d9395161bb4a03e4b13631958795b56a853d6a4f941841",
+  "input_sha256": {
+    "y_train.npy": "e2a6ffa1ff84a236ccda137d1335e4a53ebfde07872a75b547a4af309f9bf972",
+    "X_test.npy": "6c21f0481dafb272386fb84d0a4d01ffab774c681c9dd981fedefe08bbb6fd0c",
+    "indices_test.npy": "63ab45d5dd0b08dd1e19a835fff03bbceca1674a3c1dfb3257faa0af9bba1c2b",
+    "X_train.npy": "fa180eb0db9aad3397d4f35c33d2c209d980e8dc0b641c0248f8a7e36c0353d0",
+    "indices_train.npy": "eabace4ff243c3b60cf369067d92e29961ab37d798cd08923ada2df6df4da1e4",
+    "y_test.npy": "d366621ff9852b46fed1815bc83821ee2157dca6db9507304ef28c035a14059b"
+  }
+}

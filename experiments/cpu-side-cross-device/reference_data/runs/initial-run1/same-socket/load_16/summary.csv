@@ -1,0 +1,2 @@
+bw_threads,summary_line,latency_ns,latency_p90_ns,latency_p95_ns,latency_p99_ns,bandwidth_MBps,log_file
+16,"SUMMARY: bw_threads=16, latency=365.74 ns, bandwidth=5094.40 MB/s",365.74,633.36,1721.03,4560.22,5094.40,"/home/luyi/research/CXLeak_Artifact/experiments/cpu-side-cross-device/results/initial-run1/same-socket/load_16/logs/bw_16.log"

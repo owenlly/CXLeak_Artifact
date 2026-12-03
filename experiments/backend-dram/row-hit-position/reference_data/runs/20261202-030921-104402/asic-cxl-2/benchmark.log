@@ -1,0 +1,36 @@
+Allocated 2 GiB; 1024 contiguous 2 MiB blocks; 0 complete sequence bases
+Allocated 4 GiB; 2048 contiguous 2 MiB blocks; 0 complete sequence bases
+Allocated 6 GiB; 3072 contiguous 2 MiB blocks; 0 complete sequence bases
+Allocated 8 GiB; 4096 contiguous 2 MiB blocks; 0 complete sequence bases
+Allocated 10 GiB; 5120 contiguous 2 MiB blocks; 0 complete sequence bases
+Allocated 12 GiB; 6144 contiguous 2 MiB blocks; 0 complete sequence bases
+Allocated 14 GiB; 7168 contiguous 2 MiB blocks; 0 complete sequence bases
+Allocated 16 GiB; 8192 contiguous 2 MiB blocks; 0 complete sequence bases
+Allocated 18 GiB; 9216 contiguous 2 MiB blocks; 0 complete sequence bases
+Allocated 20 GiB; 10240 contiguous 2 MiB blocks; 0 complete sequence bases
+Allocated 22 GiB; 11264 contiguous 2 MiB blocks; 0 complete sequence bases
+Allocated 24 GiB; 12288 contiguous 2 MiB blocks; 0 complete sequence bases
+Allocated 26 GiB; 13312 contiguous 2 MiB blocks; 0 complete sequence bases
+Allocated 28 GiB; 14336 contiguous 2 MiB blocks; 0 complete sequence bases
+Allocated 30 GiB; 15360 contiguous 2 MiB blocks; 0 complete sequence bases
+Allocated 32 GiB; 16384 contiguous 2 MiB blocks; 0 complete sequence bases
+Allocated 34 GiB; 17408 contiguous 2 MiB blocks; 361 complete sequence bases
+Position 1/19: mixed=126, conflict-only=130 TSC cycles/access
+Position 2/19: mixed=125, conflict-only=130 TSC cycles/access
+Position 3/19: mixed=125, conflict-only=130 TSC cycles/access
+Position 4/19: mixed=125, conflict-only=130 TSC cycles/access
+Position 5/19: mixed=126, conflict-only=130 TSC cycles/access
+Position 6/19: mixed=125, conflict-only=130 TSC cycles/access
+Position 7/19: mixed=125, conflict-only=130 TSC cycles/access
+Position 8/19: mixed=125, conflict-only=130 TSC cycles/access
+Position 9/19: mixed=125, conflict-only=130 TSC cycles/access
+Position 10/19: mixed=126, conflict-only=130 TSC cycles/access
+Position 11/19: mixed=130, conflict-only=130 TSC cycles/access
+Position 12/19: mixed=126, conflict-only=130 TSC cycles/access
+Position 13/19: mixed=129, conflict-only=130 TSC cycles/access
+Position 14/19: mixed=131, conflict-only=130 TSC cycles/access
+Position 15/19: mixed=130, conflict-only=130 TSC cycles/access
+Position 16/19: mixed=130, conflict-only=130 TSC cycles/access
+Position 17/19: mixed=131, conflict-only=130 TSC cycles/access
+Position 18/19: mixed=130, conflict-only=130 TSC cycles/access
+Position 19/19: mixed=130, conflict-only=130 TSC cycles/access

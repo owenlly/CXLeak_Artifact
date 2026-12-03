@@ -1,0 +1,11 @@
+Benchmark,"Base # Threads","Est. Base Run Time","Est. Base Ratio","Base Selected","Base Status","Peak # Threads","Est. Peak Run Time","Est. Peak Ratio","Peak Selected","Peak Status",Description
+600.perlbench_s,,,,,NR,,,,,NR
+602.gcc_s,16,415.803281,9.576644,1,S,16,389.627315,10.220023,1,S,"refspeed(ref) iteration #1"
+605.mcf_s,16,673.862179,7.005884,1,S,16,615.960532,7.664452,1,S,"refspeed(ref) iteration #1"
+620.omnetpp_s,16,213.753503,7.630284,1,S,16,194.132778,8.401466,1,S,"refspeed(ref) iteration #1"
+623.xalancbmk_s,,,,,NR,,,,,NR
+625.x264_s,16,120.143058,14.682496,1,S,16,115.992787,15.207842,1,S,"refspeed(ref) iteration #1"
+631.deepsjeng_s,16,319.995938,4.478182,1,S,16,302.590636,4.735771,1,S,"refspeed(ref) iteration #1"
+641.leela_s,,,,,NR,,,,,NR
+648.exchange2_s,,,,,NR,,,,,NR
+657.xz_s,16,389.27921,15.880632,1,S,16,384.374573,16.08327,1,S,"refspeed(ref) iteration #1"

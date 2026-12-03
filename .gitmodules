@@ -1,0 +1,4 @@
+[submodule "experiments/backend-dram/ramulator/benchmark/ramulator2"]
+	path = experiments/backend-dram/ramulator/benchmark/ramulator2
+	url = https://github.com/owenlly/ramulator2.git
+	branch = cxleak-ae

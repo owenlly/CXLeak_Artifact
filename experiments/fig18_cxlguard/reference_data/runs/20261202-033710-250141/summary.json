@@ -1,0 +1,35 @@
+{
+  "mba-only": {
+    "source": "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141",
+    "points": 32,
+    "actions": {
+      "mba": 71,
+      "cpu-cap": 0,
+      "migration": 0
+    },
+    "latency_32_ns": 1905.98,
+    "bandwidth_32_MBps": 22813.26
+  },
+  "mba-cpu-cap": {
+    "source": "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141",
+    "points": 32,
+    "actions": {
+      "mba": 53,
+      "cpu-cap": 10,
+      "migration": 0
+    },
+    "latency_32_ns": 456.59818181818184,
+    "bandwidth_32_MBps": 19317.03
+  },
+  "page-migration": {
+    "source": "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141",
+    "points": 33,
+    "actions": {
+      "mba": 0,
+      "cpu-cap": 0,
+      "migration": 26
+    },
+    "latency_32_ns": 1025.2170967741936,
+    "bandwidth_32_MBps": 36059.43
+  }
+}

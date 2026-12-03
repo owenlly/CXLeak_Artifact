@@ -1,0 +1,73 @@
+=== Latency Test Configuration ===
+  Core             : 33
+  NUMA node        : 2
+  Stride           : 64 bytes
+  Buffer size      : 2 MB
+  Chain length     : 32768
+  Mem channel      : 0
+  Pattern          : sequential
+  R/W mode         : read
+  Duration         : 55 s
+  Log every        : 10 round(s)
+  Percentiles      : enabled
+==================================
+
+PLACEMENT: node=2 pages=512 verified=1
+[   0.1s] round   0: avg=1927.26 ns  (32768 accesses)
+[   1.2s] round  10: avg=1896.24 ns  (32768 accesses)
+[   2.3s] round  20: avg=1938.26 ns  (32768 accesses)
+[   3.5s] round  30: avg=1925.29 ns  (32768 accesses)
+[   4.6s] round  40: avg=1932.84 ns  (32768 accesses)
+[   5.7s] round  50: avg=1901.76 ns  (32768 accesses)
+[   6.8s] round  60: avg=1894.45 ns  (32768 accesses)
+[   7.8s] round  70: avg=1891.79 ns  (32768 accesses)
+[   9.0s] round  80: avg=1881.03 ns  (32768 accesses)
+[  10.1s] round  90: avg=1891.80 ns  (32768 accesses)
+[  11.1s] round 100: avg=1927.33 ns  (32768 accesses)
+[  12.3s] round 110: avg=1898.30 ns  (32768 accesses)
+[  13.4s] round 120: avg=1908.83 ns  (32768 accesses)
+[  14.5s] round 130: avg=1922.79 ns  (32768 accesses)
+[  15.6s] round 140: avg=1929.31 ns  (32768 accesses)
+[  16.7s] round 150: avg=1899.18 ns  (32768 accesses)
+[  17.8s] round 160: avg=1899.93 ns  (32768 accesses)
+[  18.9s] round 170: avg=1889.96 ns  (32768 accesses)
+[  20.0s] round 180: avg=1899.25 ns  (32768 accesses)
+[  21.1s] round 190: avg=1894.24 ns  (32768 accesses)
+[  22.1s] round 200: avg=1888.29 ns  (32768 accesses)
+[  23.3s] round 210: avg=1929.92 ns  (32768 accesses)
+[  24.4s] round 220: avg=1894.05 ns  (32768 accesses)
+[  25.5s] round 230: avg=1920.58 ns  (32768 accesses)
+[  26.6s] round 240: avg=1927.94 ns  (32768 accesses)
+[  27.7s] round 250: avg=1893.61 ns  (32768 accesses)
+[  28.8s] round 260: avg=1897.47 ns  (32768 accesses)
+[  29.9s] round 270: avg=1896.05 ns  (32768 accesses)
+[  31.0s] round 280: avg=1905.35 ns  (32768 accesses)
+[  32.1s] round 290: avg=1906.46 ns  (32768 accesses)
+[  33.2s] round 300: avg=1894.34 ns  (32768 accesses)
+[  34.3s] round 310: avg=1932.28 ns  (32768 accesses)
+[  35.4s] round 320: avg=1902.44 ns  (32768 accesses)
+[  36.5s] round 330: avg=1934.35 ns  (32768 accesses)
+[  37.7s] round 340: avg=1939.89 ns  (32768 accesses)
+[  38.8s] round 350: avg=1897.39 ns  (32768 accesses)
+[  39.9s] round 360: avg=1894.86 ns  (32768 accesses)
+[  41.0s] round 370: avg=1903.59 ns  (32768 accesses)
+[  42.0s] round 380: avg=1900.80 ns  (32768 accesses)
+[  43.1s] round 390: avg=1893.28 ns  (32768 accesses)
+[  44.2s] round 400: avg=1907.12 ns  (32768 accesses)
+[  45.3s] round 410: avg=1937.51 ns  (32768 accesses)
+[  46.5s] round 420: avg=1891.99 ns  (32768 accesses)
+[  47.6s] round 430: avg=1937.87 ns  (32768 accesses)
+[  48.7s] round 440: avg=1925.78 ns  (32768 accesses)
+[  49.9s] round 450: avg=1908.37 ns  (32768 accesses)
+[  50.9s] round 460: avg=1896.08 ns  (32768 accesses)
+[  52.0s] round 470: avg=1892.04 ns  (32768 accesses)
+[  53.1s] round 480: avg=1897.47 ns  (32768 accesses)
+[  54.2s] round 490: avg=1896.96 ns  (32768 accesses)
+=== Results ===
+  Latency (avg)  : 1907.66 ns  (accesses: 16351232)
+  Latency (p90)  : 2555.39 ns
+  Latency (p95)  : 2685.88 ns
+  Latency (p99)  : 2904.94 ns
+================
+
+SUMMARY: latency=1907.66 ns, accesses=16351232

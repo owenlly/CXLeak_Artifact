@@ -1,0 +1,176 @@
+{
+  "device": "asic-cxl-1",
+  "source": "reference_data/runs/20261202-031118-197741",
+  "parameters": {
+    "pairs": 100,
+    "repeats": 2000,
+    "sequence_length": 20,
+    "positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "seed": "0xc81ea2027",
+    "condition_order": [
+      "mixed",
+      "conflict-only"
+    ]
+  },
+  "positions": [
+    {
+      "rh_addr_location": 1,
+      "row_hit_seq_lat": 125,
+      "row_miss_seq_lat": 129,
+      "mixed_exact_cycles": 126.459704,
+      "conflict_exact_cycles": 129.83796
+    },
+    {
+      "rh_addr_location": 2,
+      "row_hit_seq_lat": 118,
+      "row_miss_seq_lat": 123,
+      "mixed_exact_cycles": 118.64642400000001,
+      "conflict_exact_cycles": 123.84746100000001
+    },
+    {
+      "rh_addr_location": 3,
+      "row_hit_seq_lat": 118,
+      "row_miss_seq_lat": 123,
+      "mixed_exact_cycles": 118.9277035,
+      "conflict_exact_cycles": 123.9748315
+    },
+    {
+      "rh_addr_location": 4,
+      "row_hit_seq_lat": 118,
+      "row_miss_seq_lat": 123,
+      "mixed_exact_cycles": 118.796959,
+      "conflict_exact_cycles": 123.98490450000001
+    },
+    {
+      "rh_addr_location": 5,
+      "row_hit_seq_lat": 119,
+      "row_miss_seq_lat": 123,
+      "mixed_exact_cycles": 120.206633,
+      "conflict_exact_cycles": 123.9905095
+    },
+    {
+      "rh_addr_location": 6,
+      "row_hit_seq_lat": 118,
+      "row_miss_seq_lat": 123,
+      "mixed_exact_cycles": 118.83308699999999,
+      "conflict_exact_cycles": 123.985545
+    },
+    {
+      "rh_addr_location": 7,
+      "row_hit_seq_lat": 118,
+      "row_miss_seq_lat": 123,
+      "mixed_exact_cycles": 118.8818375,
+      "conflict_exact_cycles": 123.674848
+    },
+    {
+      "rh_addr_location": 8,
+      "row_hit_seq_lat": 118,
+      "row_miss_seq_lat": 123,
+      "mixed_exact_cycles": 119.2553685,
+      "conflict_exact_cycles": 123.98441999999999
+    },
+    {
+      "rh_addr_location": 9,
+      "row_hit_seq_lat": 118,
+      "row_miss_seq_lat": 123,
+      "mixed_exact_cycles": 118.7447335,
+      "conflict_exact_cycles": 123.82360249999999
+    },
+    {
+      "rh_addr_location": 10,
+      "row_hit_seq_lat": 118,
+      "row_miss_seq_lat": 123,
+      "mixed_exact_cycles": 118.825549,
+      "conflict_exact_cycles": 123.9687565
+    },
+    {
+      "rh_addr_location": 11,
+      "row_hit_seq_lat": 124,
+      "row_miss_seq_lat": 123,
+      "mixed_exact_cycles": 124.50781500000001,
+      "conflict_exact_cycles": 123.81219000000002
+    },
+    {
+      "rh_addr_location": 12,
+      "row_hit_seq_lat": 119,
+      "row_miss_seq_lat": 123,
+      "mixed_exact_cycles": 119.612411,
+      "conflict_exact_cycles": 123.91385550000001
+    },
+    {
+      "rh_addr_location": 13,
+      "row_hit_seq_lat": 122,
+      "row_miss_seq_lat": 123,
+      "mixed_exact_cycles": 122.69422049999999,
+      "conflict_exact_cycles": 124.22810450000001
+    },
+    {
+      "rh_addr_location": 14,
+      "row_hit_seq_lat": 123,
+      "row_miss_seq_lat": 123,
+      "mixed_exact_cycles": 124.09759399999999,
+      "conflict_exact_cycles": 123.932459
+    },
+    {
+      "rh_addr_location": 15,
+      "row_hit_seq_lat": 123,
+      "row_miss_seq_lat": 123,
+      "mixed_exact_cycles": 123.80582050000001,
+      "conflict_exact_cycles": 123.91560950000002
+    },
+    {
+      "rh_addr_location": 16,
+      "row_hit_seq_lat": 123,
+      "row_miss_seq_lat": 123,
+      "mixed_exact_cycles": 123.87874800000002,
+      "conflict_exact_cycles": 123.840685
+    },
+    {
+      "rh_addr_location": 17,
+      "row_hit_seq_lat": 123,
+      "row_miss_seq_lat": 123,
+      "mixed_exact_cycles": 123.95321950000002,
+      "conflict_exact_cycles": 123.96154700000001
+    },
+    {
+      "rh_addr_location": 18,
+      "row_hit_seq_lat": 123,
+      "row_miss_seq_lat": 123,
+      "mixed_exact_cycles": 123.997114,
+      "conflict_exact_cycles": 124.00202099999998
+    },
+    {
+      "rh_addr_location": 19,
+      "row_hit_seq_lat": 123,
+      "row_miss_seq_lat": 123,
+      "mixed_exact_cycles": 124.2037515,
+      "conflict_exact_cycles": 123.87895350000001
+    }
+  ],
+  "samples": 1900,
+  "placement_checks": 3800,
+  "owned_2m_blocks": 204,
+  "mean_mixed_cycles": 121.49098384210527,
+  "mean_conflict_cycles": 124.23990860526317,
+  "positions_with_lower_mixed_latency": 15
+}

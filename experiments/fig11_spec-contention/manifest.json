@@ -1,0 +1,147 @@
+{
+  "source_repository": "/home/luyi/research/MICRO2026_CXLeak",
+  "source_commit": "87eeedfebe6516248608366e61e2ad347d11d5fd",
+  "source_directory": "figures/dos/spec2017",
+  "source_directory_status": "",
+  "files": {
+    "reference_data/intspeed.ASIC-CXL-1.contention.0.csv": {
+      "source": "figures/dos/spec2017/data/intspeed.ASIC-CXL-1.contention.0.csv",
+      "sha256": "5870d6a4b837d3512814f845e95e8cf794d72f38c7c66b7f93e3564871bbe176",
+      "bytes": 1222,
+      "source_path_is_alias": true
+    },
+    "reference_data/intspeed.ASIC-CXL-1.contention.1.csv": {
+      "source": "figures/dos/spec2017/data/intspeed.ASIC-CXL-1.contention.1.csv",
+      "sha256": "dace6fc33bb8123321013fe4bd9c4015dcd065a1cf634c55fb0c5351679bcfb8",
+      "bytes": 1244,
+      "source_path_is_alias": true
+    },
+    "reference_data/intspeed.ASIC-CXL-2.contention.0.csv": {
+      "source": "figures/dos/spec2017/data/intspeed.ASIC-CXL-2.contention.0.csv",
+      "sha256": "4d048908caae14e40345dcb0f98898a54d1fc38673a3657eb20e4059250add7a",
+      "bytes": 880,
+      "source_path_is_alias": true
+    },
+    "reference_data/intspeed.ASIC-CXL-2.contention.1.csv": {
+      "source": "figures/dos/spec2017/data/intspeed.ASIC-CXL-2.contention.1.csv",
+      "sha256": "ac5b2328f2d0b4153587ee23c749c65ef29cfce03e6d27d75fa93eaeb5c8d4e2",
+      "bytes": 883,
+      "source_path_is_alias": true
+    },
+    "reference_data/intspeed.DIMM.contention.0.csv": {
+      "source": "figures/dos/spec2017/data/intspeed.DIMM.contention.0.csv",
+      "sha256": "ee6669bcb7a694d72639392de5af892715d0eaa2d8e74a50c2f14077bdcc7d8b",
+      "bytes": 883
+    },
+    "reference_data/intspeed.DIMM.contention.1.csv": {
+      "source": "figures/dos/spec2017/data/intspeed.DIMM.contention.1.csv",
+      "sha256": "e9cc2a9ee113a1339627d72a745cbb0c764f2ac4f65fcae24ea5621e372e8163",
+      "bytes": 879
+    },
+    "reference_data/spec2017_combined.csv": {
+      "source": "figures/dos/spec2017/data/spec2017_combined.csv",
+      "sha256": "6dd181908ea3ef8b88792cbce00cfa5e583c46cd9ddce750029ec9a1f5f15179",
+      "bytes": 1339,
+      "source_sha256": "0e1e4c6acdb22bc463b3ac8b92e7f944446b7b836194882431f20c051fc64ec0",
+      "source_bytes": 1349,
+      "device_labels_normalized": true
+    },
+    "reference_data/original_plot.py": {
+      "source": "figures/dos/spec2017/plot_src/plot_spec2017_benchmark_comparison.py",
+      "sha256": "6540e4d876ff90617c26b4c7eb48118010c47605d4d3220648c386d9eeb04dd7",
+      "bytes": 7577,
+      "source_sha256": "bc5091e04b71f6802fb595a847a1c7ba26ae0e5755234bcdee6d5227d0b3edb9",
+      "source_bytes": 7582,
+      "device_labels_normalized": true
+    },
+    "reference_plots/spec2017_benchmark_comparison.pdf": {
+      "source": "figures/dos/spec2017/plots/spec2017_benchmark_comparison.pdf",
+      "sha256": "9143d324fba7a0adfe290ea8b98ef870cab31f9124467428958fb094afcd9bb9",
+      "bytes": 14367
+    }
+  },
+  "original_experiment_matches": {
+    "intspeed.ASIC-CXL-1.contention.0.csv": {
+      "path": "/home/luyi/research/cxl_contention_security/dos/titan/SPEC2017/spec-2017_plot/results/intspeed.ASIC-CXL-1.contention.0.csv",
+      "byte_identical_to_paper": true,
+      "path_is_alias": true
+    },
+    "intspeed.ASIC-CXL-1.contention.1.csv": {
+      "path": "/home/luyi/research/cxl_contention_security/dos/titan/SPEC2017/spec-2017_plot/results/intspeed.ASIC-CXL-1.contention.1.csv",
+      "byte_identical_to_paper": true,
+      "path_is_alias": true
+    },
+    "intspeed.ASIC-CXL-2.contention.0.csv": {
+      "path": "/home/luyi/research/cxl_contention_security/dos/titan/SPEC2017/spec-2017_plot/results/intspeed.ASIC-CXL-2.contention.0.csv",
+      "byte_identical_to_paper": true,
+      "path_is_alias": true
+    },
+    "intspeed.ASIC-CXL-2.contention.1.csv": {
+      "path": "/home/luyi/research/cxl_contention_security/dos/titan/SPEC2017/spec-2017_plot/results/intspeed.ASIC-CXL-2.contention.1.csv",
+      "byte_identical_to_paper": true,
+      "path_is_alias": true
+    },
+    "intspeed.DIMM.contention.0.csv": {
+      "path": "/home/luyi/research/cxl_contention_security/dos/titan/SPEC2017/spec-2017_plot/results/intspeed.DIMM.contention.0.csv",
+      "byte_identical_to_paper": true
+    },
+    "intspeed.DIMM.contention.1.csv": {
+      "path": "/home/luyi/research/cxl_contention_security/dos/titan/SPEC2017/spec-2017_plot/results/intspeed.DIMM.contention.1.csv",
+      "byte_identical_to_paper": true
+    }
+  },
+  "historical_runtime_totals": {
+    "scope": "Five plotted benchmarks across six configurations; sums of recorded run times, not measured end-to-end wall time",
+    "configurations": [
+      {
+        "source": "intspeed.ASIC-CXL-1.contention.0.csv",
+        "benchmark_count": 5,
+        "base_seconds": 2406.999386,
+        "peak_seconds": 2247.449935,
+        "source_path_is_alias": true
+      },
+      {
+        "source": "intspeed.ASIC-CXL-1.contention.1.csv",
+        "benchmark_count": 5,
+        "base_seconds": 14795.36535,
+        "peak_seconds": 14473.532723,
+        "source_path_is_alias": true
+      },
+      {
+        "source": "intspeed.ASIC-CXL-2.contention.0.csv",
+        "benchmark_count": 5,
+        "base_seconds": 2012.694111,
+        "peak_seconds": 1886.6858339999999,
+        "source_path_is_alias": true
+      },
+      {
+        "source": "intspeed.ASIC-CXL-2.contention.1.csv",
+        "benchmark_count": 5,
+        "base_seconds": 7193.574398,
+        "peak_seconds": 6981.543226000001,
+        "source_path_is_alias": true
+      },
+      {
+        "source": "intspeed.DIMM.contention.0.csv",
+        "benchmark_count": 5,
+        "base_seconds": 1672.384619,
+        "peak_seconds": 1559.521346
+      },
+      {
+        "source": "intspeed.DIMM.contention.1.csv",
+        "benchmark_count": 5,
+        "base_seconds": 2817.203216,
+        "peak_seconds": 2690.3047690000003
+      }
+    ],
+    "base_seconds": 30898.22108,
+    "peak_seconds": 29839.037833000002,
+    "base_and_peak_seconds": 60737.258913,
+    "excludes": [
+      "compilation",
+      "setup",
+      "run harness overhead",
+      "additional iterations"
+    ]
+  }
+}

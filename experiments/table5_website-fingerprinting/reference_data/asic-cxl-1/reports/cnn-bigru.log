@@ -1,0 +1,93 @@
+Number of websites: 50
+Website mapping: {0: 'pinterest.com', 1: 'baidu.com', 2: 'youtube.com', 3: 'amazon.com', 4: 'canva.com', 5: 'walmart.com', 6: 'quora.com', 7: 'twitch.tv', 8: 'bbc.com', 9: 'github.com', 10: 'ebay.com', 11: 'xiaohongshu.com', 12: 'microsoft.com', 13: 'google.com', 14: 'discord.com', 15: 'imdb.com', 16: 'openai.com', 17: 'naver.com', 18: 'facebook.com', 19: 'weather.com', 20: 'temu.com', 21: 'wikipedia.org', 22: 'nytimes.com', 23: 'leetcode.com', 24: 'vk.com', 25: 'chatgpt.com', 26: 'cnn.com', 27: 'reddit.com', 28: 'globo.com', 29: 'linkedin.com', 30: 'netflix.com', 31: 'apple.com', 32: 'paypal.com', 33: 'aliexpress.com', 34: 'yahoo.com', 35: 'tiktok.com', 36: 'fandom.com', 37: 'bilibili.com', 38: 'x.com', 39: 'spotify.com', 40: 'mail.ru', 41: 'roblox.com', 42: 'yandex.ru', 43: 'bing.com', 44: 'msn.com', 45: 'whatsapp.com', 46: 'instagram.com', 47: 'duckduckgo.com', 48: 'sohu.com', 49: 'samsung.com'}
+Loaded dataset shapes - X: (10000, 8600, 1), y: (10000, 50)
+Training set: (6400, 8600, 1)
+Validation set: (1600, 8600, 1)
+Test set: (2000, 8600, 1)
+Evaluating CNN model on test set...
+
+==================================================
+CNN Model Performance Results
+==================================================
+Test Loss: 0.1410
+Test Top-1 Accuracy: 0.9545 (95.45%)
+Test Top-3 Accuracy: 0.9930 (99.30%)
+Test Top-K Accuracy (Keras): 0.9980
+
+==================================================
+Detailed Classification Report
+==================================================
+                 precision    recall  f1-score   support
+
+  pinterest.com     0.9524    1.0000    0.9756        40
+      baidu.com     1.0000    0.9250    0.9610        40
+    youtube.com     1.0000    0.9250    0.9610        40
+     amazon.com     0.9211    0.8750    0.8974        40
+      canva.com     0.9744    0.9500    0.9620        40
+    walmart.com     1.0000    0.9500    0.9744        40
+      quora.com     1.0000    0.9000    0.9474        40
+      twitch.tv     1.0000    0.9750    0.9873        40
+        bbc.com     1.0000    0.9000    0.9474        40
+     github.com     0.9750    0.9750    0.9750        40
+       ebay.com     0.8511    1.0000    0.9195        40
+xiaohongshu.com     0.8864    0.9750    0.9286        40
+  microsoft.com     0.9730    0.9000    0.9351        40
+     google.com     0.9167    0.8250    0.8684        40
+    discord.com     0.9524    1.0000    0.9756        40
+       imdb.com     0.9048    0.9500    0.9268        40
+     openai.com     1.0000    1.0000    1.0000        40
+      naver.com     0.9512    0.9750    0.9630        40
+   facebook.com     0.8605    0.9250    0.8916        40
+    weather.com     1.0000    0.9000    0.9474        40
+       temu.com     0.8889    1.0000    0.9412        40
+  wikipedia.org     0.8182    0.9000    0.8571        40
+    nytimes.com     1.0000    0.9750    0.9873        40
+   leetcode.com     1.0000    1.0000    1.0000        40
+         vk.com     0.9756    1.0000    0.9877        40
+    chatgpt.com     0.9512    0.9750    0.9630        40
+        cnn.com     0.9737    0.9250    0.9487        40
+     reddit.com     0.9302    1.0000    0.9639        40
+      globo.com     0.9211    0.8750    0.8974        40
+   linkedin.com     0.9750    0.9750    0.9750        40
+    netflix.com     0.9756    1.0000    0.9877        40
+      apple.com     0.8864    0.9750    0.9286        40
+     paypal.com     1.0000    0.9750    0.9873        40
+ aliexpress.com     0.9091    1.0000    0.9524        40
+      yahoo.com     1.0000    1.0000    1.0000        40
+     tiktok.com     0.9211    0.8750    0.8974        40
+     fandom.com     0.9730    0.9000    0.9351        40
+   bilibili.com     0.9756    1.0000    0.9877        40
+          x.com     0.9302    1.0000    0.9639        40
+    spotify.com     0.9750    0.9750    0.9750        40
+        mail.ru     0.9756    1.0000    0.9877        40
+     roblox.com     1.0000    1.0000    1.0000        40
+      yandex.ru     1.0000    1.0000    1.0000        40
+       bing.com     1.0000    0.9750    0.9873        40
+        msn.com     0.9750    0.9750    0.9750        40
+   whatsapp.com     0.9286    0.9750    0.9512        40
+  instagram.com     1.0000    0.9250    0.9610        40
+ duckduckgo.com     0.9000    0.9000    0.9000        40
+       sohu.com     1.0000    0.9000    0.9474        40
+    samsung.com     0.9487    0.9250    0.9367        40
+
+       accuracy                         0.9545      2000
+      macro avg     0.9565    0.9545    0.9545      2000
+   weighted avg     0.9565    0.9545    0.9545      2000
+
+
+==================================================
+Model Statistics
+==================================================
+Total Parameters: 762,994
+Model Size: ~2.91 MB
+Number of websites classified: 50
+Total test samples: 2000
+Samples per website: 40
+
+==================================================
+Model Comparison
+==================================================
+CNN Top-1 Accuracy: 95.45%
+CNN Top-3 Accuracy: 99.30%
+Note: Compare with other models like XGBoost, SVM, etc. from your previous experiments
+Prediction heatmap saved to ./titan/prediction_heatmap_cxl_ch1.pdf

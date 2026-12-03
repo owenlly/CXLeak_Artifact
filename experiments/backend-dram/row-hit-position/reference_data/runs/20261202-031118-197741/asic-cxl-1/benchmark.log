@@ -1,0 +1,20 @@
+Allocated 2 GiB; 1024 contiguous 2 MiB blocks; 108 complete sequence bases
+Position 1/19: mixed=125, conflict-only=129 TSC cycles/access
+Position 2/19: mixed=118, conflict-only=123 TSC cycles/access
+Position 3/19: mixed=118, conflict-only=123 TSC cycles/access
+Position 4/19: mixed=118, conflict-only=123 TSC cycles/access
+Position 5/19: mixed=119, conflict-only=123 TSC cycles/access
+Position 6/19: mixed=118, conflict-only=123 TSC cycles/access
+Position 7/19: mixed=118, conflict-only=123 TSC cycles/access
+Position 8/19: mixed=118, conflict-only=123 TSC cycles/access
+Position 9/19: mixed=118, conflict-only=123 TSC cycles/access
+Position 10/19: mixed=118, conflict-only=123 TSC cycles/access
+Position 11/19: mixed=124, conflict-only=123 TSC cycles/access
+Position 12/19: mixed=119, conflict-only=123 TSC cycles/access
+Position 13/19: mixed=122, conflict-only=123 TSC cycles/access
+Position 14/19: mixed=123, conflict-only=123 TSC cycles/access
+Position 15/19: mixed=123, conflict-only=123 TSC cycles/access
+Position 16/19: mixed=123, conflict-only=123 TSC cycles/access
+Position 17/19: mixed=123, conflict-only=123 TSC cycles/access
+Position 18/19: mixed=123, conflict-only=123 TSC cycles/access
+Position 19/19: mixed=123, conflict-only=123 TSC cycles/access

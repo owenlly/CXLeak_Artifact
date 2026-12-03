@@ -1,0 +1,5 @@
+*.gz binary
+*.npy binary
+*.keras binary
+*.pdf binary
+*.png binary

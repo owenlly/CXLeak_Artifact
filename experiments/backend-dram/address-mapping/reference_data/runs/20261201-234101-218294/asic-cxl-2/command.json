@@ -1,0 +1,23 @@
+[
+  "/tmp/tmpfu7g28lo/benchmark/mapping",
+  "--out",
+  "/home/luyi/research/CXLeak_Artifact/experiments/backend-dram/address-mapping/results/20261201-234101-218294/asic-cxl-2",
+  "--pairs",
+  "100",
+  "--repeats",
+  "5000",
+  "--node",
+  "4",
+  "--cpu",
+  "32",
+  "--row-bit",
+  "22",
+  "--column-bit",
+  "10",
+  "--region-start",
+  "689342251008",
+  "--region-end",
+  "964220157952",
+  "--max-gib",
+  "240"
+]

@@ -1,0 +1,16 @@
+Benchmark,Run Time,Configuration,Source
+602.gcc_s,3886.283344,MBA + CPU cap,mitigation_mba.csv
+602.gcc_s,3463.166613,Page migration,mitigation_pm.csv
+602.gcc_s,2320.558682,No aggressor,no_mitigation.csv
+605.mcf_s,1206.959383,MBA + CPU cap,mitigation_mba.csv
+605.mcf_s,1043.248023,Page migration,mitigation_pm.csv
+605.mcf_s,948.611044,No aggressor,no_mitigation.csv
+620.omnetpp_s,244.079305,MBA + CPU cap,mitigation_mba.csv
+620.omnetpp_s,235.098498,Page migration,mitigation_pm.csv
+620.omnetpp_s,195.804244,No aggressor,no_mitigation.csv
+631.deepsjeng_s,422.66579,MBA + CPU cap,mitigation_mba.csv
+631.deepsjeng_s,381.537848,Page migration,mitigation_pm.csv
+631.deepsjeng_s,303.201989,No aggressor,no_mitigation.csv
+657.xz_s,604.951839,MBA + CPU cap,mitigation_mba.csv
+657.xz_s,457.89492,Page migration,mitigation_pm.csv
+657.xz_s,400.347225,No aggressor,no_mitigation.csv

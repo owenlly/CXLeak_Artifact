@@ -1,0 +1,22 @@
+=== Bandwidth Test Configuration ===
+  Threads          : 2
+  NUMA node        : 2
+  Cores            : 0,1
+  Stride           : 64 bytes
+  Buffer size      : 256 MB/thread
+  Chain length     : 4194304
+  Mem channel      : 0
+  Pattern          : sequential
+  R/W mode         : read
+  Duration         : 70 s
+====================================
+
+PLACEMENT: node=2 pages=65536 verified=1
+PLACEMENT: node=2 pages=65536 verified=1
+=== Results ===
+  Thread  0 (core   0, mode read   ): 7032.69 MB/s  (492288.00 MB total)
+  Thread  1 (core   1, mode read   ): 6601.14 MB/s  (462080.00 MB total)
+  Total            : 13633.83 MB/s  (954368.00 MB)
+================
+
+SUMMARY: threads=2, bandwidth=13633.83 MB/s

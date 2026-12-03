@@ -1,0 +1,40 @@
+{
+  "configs/mixed-linear.yaml": {
+    "sha256": "c033f1d9dd25570446ca751de0ad30eca79844b426e5772c6abbe70107782a5e",
+    "original_config": "/home/luyi/research/ramulator2/experiments/mapping_compare/configs/mixed4/ddr5_ls_hybrid50_mixed4_rw80_linear.yaml",
+    "original_sha256": "fb70f90c10724111ad109ab3461428b12cc94d9056c1f46756c0a0cc7d6870cb"
+  },
+  "configs/mixed-xor.yaml": {
+    "sha256": "d18fc7b0ff2abf345b35d2747ca4f57e137b923fb050563478238a091374056d",
+    "original_config": "/home/luyi/research/ramulator2/experiments/mapping_compare/configs/mixed4/ddr5_ls_hybrid50_mixed4_rw80_interleave.yaml",
+    "original_sha256": "561d0af713fbc8427a3fe47b6714ca78ccfad94f2f52f2d861927b0d02cac384"
+  },
+  "mixed": {
+    "trace": "experiments/mapping_compare/traces/mixed4/ls_hybrid50_mixed4_rw80_1M.trace",
+    "trace_sha256": "8d924f976b3c31fcfac6b7b2644053a2179c409d6c0cca5ab3385eb505d5d69e",
+    "original_stats": [
+      "/home/luyi/research/ramulator2/experiments/mapping_compare/stats/mixed4/ls_hybrid50_mixed4_rw80_linear.stats",
+      "/home/luyi/research/ramulator2/experiments/mapping_compare/stats/mixed4/ls_hybrid50_mixed4_rw80_interleave.stats"
+    ]
+  },
+  "configs/page-migration-linear.yaml": {
+    "sha256": "7b5c8c5c4b5a581d2444e3e04c1be18a5034c1dc32c69c0dc8b01e3ab587e586",
+    "original_config": "experiments/mapping_compare/configs/page_migration/ddr5_ls_page_migration_4k_batch8_linear.yaml",
+    "original_commit": "6f266b378ba5c7537f0c8742fb897b277e1a76a1",
+    "original_sha256": "bfe9c7663bc696f35f7b2d1ad5fcca38c997dc0a03ac52ffa04feb96b610b215"
+  },
+  "configs/page-migration-xor.yaml": {
+    "sha256": "a380f3866b2cc4ec0b70c6080eccb3e75d2b45f2d45860fdb6e3e096bc5f1232",
+    "original_config": "experiments/mapping_compare/configs/page_migration/ddr5_ls_page_migration_4k_batch8_interleave.yaml",
+    "original_commit": "6f266b378ba5c7537f0c8742fb897b277e1a76a1",
+    "original_sha256": "719db019b66e7b31d34eede223f48442a8a33507f9741644ec11928e52a29e80"
+  },
+  "page-migration": {
+    "trace": "experiments/mapping_compare/traces/page_migration/ls_page_migration_4k_batch8.trace",
+    "trace_sha256": "d094d08b0cb4dea0746e675641ea33184458f2191a83193d42492b819d9973f5",
+    "original_stats": [
+      "/home/luyi/research/ramulator2/experiments/mapping_compare/stats/page_migration/ls_page_migration_4k_batch8_linear.stats",
+      "/home/luyi/research/ramulator2/experiments/mapping_compare/stats/page_migration/ls_page_migration_4k_batch8_interleave.stats"
+    ]
+  }
+}

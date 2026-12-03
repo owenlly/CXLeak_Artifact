@@ -1,0 +1,1 @@
+reference_data/snc2_*/*.csv -text whitespace=cr-at-eol,-blank-at-eof

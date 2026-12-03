@@ -1,0 +1,14 @@
+{
+  "kind": "evaluation-of-author-rebuilt-checkpoint",
+  "training": false,
+  "test_samples": 2000,
+  "source_checkpoint_sha256": "ea938dd5f980139550d9395161bb4a03e4b13631958795b56a853d6a4f941841",
+  "metrics": {
+    "top1_accuracy_pct": 55.400000000000006,
+    "top3_accuracy_pct": 78.5,
+    "f1_weighted_pct": 55.193625884112954,
+    "elapsed_seconds": 3.3832109789982496
+  },
+  "device": "asic-cxl-1",
+  "scope": "xgboost"
+}

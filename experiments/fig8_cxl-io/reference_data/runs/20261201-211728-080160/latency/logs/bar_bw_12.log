@@ -1,0 +1,35 @@
+=== CXL IO + MEM Test Configuration ===
+  Latency mode       : bar
+  Latency target     : bar0[0] (4B)
+  BDF                : 0000:16:00.0
+  Latency core       : 32
+  Latency duration   : 10 s
+  BW duration        : 20 s
+  Bandwidth cores    : 1,2,3,4,5,6,7,8,9,10,11,12
+  Bandwidth node     : 2
+  Bandwidth stride   : 64 bytes
+  Bandwidth pattern  : sequential
+  Bandwidth R/W mode : read
+  Bandwidth msleep   : 0 ms
+  Bandwidth channel  : 0 (ignored, stride < 128)
+  Buffer size/thread : 256 MB
+========================================
+
+=== Results ===
+  Latency (avg)      : 45440 cycles  (accesses: 455987)
+  Latency (min)      : 34442 cycles
+  Latency (max)      : 8294964 cycles
+  BW thread  0 (core   1, mode read       ): 1942.28 MB/s  (38845.58 MB total)
+  BW thread  1 (core   2, mode read       ): 1945.29 MB/s  (38905.73 MB total)
+  BW thread  2 (core   3, mode read       ): 1948.72 MB/s  (38974.31 MB total)
+  BW thread  3 (core   4, mode read       ): 1949.38 MB/s  (38987.58 MB total)
+  BW thread  4 (core   5, mode read       ): 1951.00 MB/s  (39020.00 MB total)
+  BW thread  5 (core   6, mode read       ): 1952.10 MB/s  (39042.05 MB total)
+  BW thread  6 (core   7, mode read       ): 1954.12 MB/s  (39082.33 MB total)
+  BW thread  7 (core   8, mode read       ): 1938.32 MB/s  (38766.41 MB total)
+  BW thread  8 (core   9, mode read       ): 1935.93 MB/s  (38718.61 MB total)
+  BW thread  9 (core  10, mode read       ): 1939.97 MB/s  (38799.34 MB total)
+  BW thread 10 (core  11, mode read       ): 1949.54 MB/s  (38990.77 MB total)
+  BW thread 11 (core  12, mode read       ): 1947.48 MB/s  (38949.69 MB total)
+  BW total           : 23354.12 MB/s
+================

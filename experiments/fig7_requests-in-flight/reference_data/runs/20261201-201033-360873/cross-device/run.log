@@ -1,0 +1,135 @@
+[INFO] Output directory: /home/luyi/research/CXLeak_Artifact/experiments/fig7_requests-in-flight/results/20261201-201033-360873/cross-device
+[INFO] lat_node=3, bw_node=2, lat_core=0, bw_threads=0-31, duration=20s, buf_size=256MB
+[INFO] lat_pattern=seq, bw_pattern=seq, lat_rw=read, bw_rw=read
+[INFO] bw_seq_unroll=64, bw_chase_lanes=1
+[INFO] lat_percentiles=1
+[INFO] lat_stride=128, bw_stride=128, lat_channel=1, bw_channel=0
+
+[RUN] bw_threads=0
+[bw 0] SUMMARY: bw_threads=0, latency=241.49 ns, bandwidth=0.00 MB/s
+[bw 0] LATENCY_STATS: avg=241.49 ns, p90=254.30 ns, p95=347.64 ns, p99=517.18 ns, accesses=20971510
+
+[RUN] bw_threads=1
+[bw 1] SUMMARY: bw_threads=1, latency=236.21 ns, bandwidth=7539.20 MB/s
+[bw 1] LATENCY_STATS: avg=236.21 ns, p90=250.49 ns, p95=255.25 ns, p99=511.46 ns, accesses=20971510
+
+[RUN] bw_threads=2
+[bw 2] SUMMARY: bw_threads=2, latency=235.97 ns, bandwidth=12384.00 MB/s
+[bw 2] LATENCY_STATS: avg=235.97 ns, p90=250.49 ns, p95=255.25 ns, p99=511.46 ns, accesses=20971510
+
+[RUN] bw_threads=3
+[bw 3] SUMMARY: bw_threads=3, latency=235.83 ns, bandwidth=16153.60 MB/s
+[bw 3] LATENCY_STATS: avg=235.83 ns, p90=250.49 ns, p95=255.25 ns, p99=512.41 ns, accesses=20971510
+
+[RUN] bw_threads=4
+[bw 4] SUMMARY: bw_threads=4, latency=235.76 ns, bandwidth=20294.40 MB/s
+[bw 4] LATENCY_STATS: avg=235.76 ns, p90=250.49 ns, p95=255.25 ns, p99=513.36 ns, accesses=20971510
+
+[RUN] bw_threads=5
+[bw 5] SUMMARY: bw_threads=5, latency=235.70 ns, bandwidth=22201.60 MB/s
+[bw 5] LATENCY_STATS: avg=235.70 ns, p90=250.49 ns, p95=255.25 ns, p99=513.37 ns, accesses=20971510
+
+[RUN] bw_threads=6
+[bw 6] SUMMARY: bw_threads=6, latency=235.73 ns, bandwidth=22393.60 MB/s
+[bw 6] LATENCY_STATS: avg=235.73 ns, p90=250.49 ns, p95=255.25 ns, p99=512.41 ns, accesses=20971510
+
+[RUN] bw_threads=7
+[bw 7] SUMMARY: bw_threads=7, latency=235.72 ns, bandwidth=22400.00 MB/s
+[bw 7] LATENCY_STATS: avg=235.72 ns, p90=250.49 ns, p95=255.25 ns, p99=513.36 ns, accesses=20971510
+
+[RUN] bw_threads=8
+[bw 8] SUMMARY: bw_threads=8, latency=235.03 ns, bandwidth=21888.00 MB/s
+[bw 8] LATENCY_STATS: avg=235.03 ns, p90=249.53 ns, p95=254.29 ns, p99=506.68 ns, accesses=20971510
+
+[RUN] bw_threads=9
+[bw 9] SUMMARY: bw_threads=9, latency=235.37 ns, bandwidth=21996.80 MB/s
+[bw 9] LATENCY_STATS: avg=235.37 ns, p90=249.53 ns, p95=254.30 ns, p99=510.50 ns, accesses=20971510
+
+[RUN] bw_threads=10
+[bw 10] SUMMARY: bw_threads=10, latency=235.79 ns, bandwidth=21945.60 MB/s
+[bw 10] LATENCY_STATS: avg=235.79 ns, p90=250.48 ns, p95=255.25 ns, p99=513.35 ns, accesses=20971510
+
+[RUN] bw_threads=11
+[bw 11] SUMMARY: bw_threads=11, latency=235.19 ns, bandwidth=21721.60 MB/s
+[bw 11] LATENCY_STATS: avg=235.19 ns, p90=249.54 ns, p95=254.30 ns, p99=507.65 ns, accesses=20971510
+
+[RUN] bw_threads=12
+[bw 12] SUMMARY: bw_threads=12, latency=235.39 ns, bandwidth=21708.80 MB/s
+[bw 12] LATENCY_STATS: avg=235.39 ns, p90=249.54 ns, p95=254.30 ns, p99=510.51 ns, accesses=20971510
+
+[RUN] bw_threads=13
+[bw 13] SUMMARY: bw_threads=13, latency=235.78 ns, bandwidth=21683.20 MB/s
+[bw 13] LATENCY_STATS: avg=235.78 ns, p90=250.49 ns, p95=255.25 ns, p99=514.31 ns, accesses=20971510
+
+[RUN] bw_threads=14
+[bw 14] SUMMARY: bw_threads=14, latency=235.80 ns, bandwidth=21644.80 MB/s
+[bw 14] LATENCY_STATS: avg=235.80 ns, p90=250.50 ns, p95=255.26 ns, p99=511.47 ns, accesses=20971510
+
+[RUN] bw_threads=15
+[bw 15] SUMMARY: bw_threads=15, latency=236.11 ns, bandwidth=21644.80 MB/s
+[bw 15] LATENCY_STATS: avg=236.11 ns, p90=250.49 ns, p95=255.25 ns, p99=511.46 ns, accesses=20971510
+
+[RUN] bw_threads=16
+[bw 16] SUMMARY: bw_threads=16, latency=238.21 ns, bandwidth=21580.80 MB/s
+[bw 16] LATENCY_STATS: avg=238.21 ns, p90=253.35 ns, p95=258.11 ns, p99=497.17 ns, accesses=20971510
+
+[RUN] bw_threads=17
+[bw 17] SUMMARY: bw_threads=17, latency=238.22 ns, bandwidth=21516.80 MB/s
+[bw 17] LATENCY_STATS: avg=238.22 ns, p90=253.35 ns, p95=258.11 ns, p99=498.12 ns, accesses=20971510
+
+[RUN] bw_threads=18
+[bw 18] SUMMARY: bw_threads=18, latency=237.96 ns, bandwidth=21600.00 MB/s
+[bw 18] LATENCY_STATS: avg=237.96 ns, p90=253.34 ns, p95=258.11 ns, p99=492.40 ns, accesses=20971510
+
+[RUN] bw_threads=19
+[bw 19] SUMMARY: bw_threads=19, latency=237.91 ns, bandwidth=21433.60 MB/s
+[bw 19] LATENCY_STATS: avg=237.91 ns, p90=253.35 ns, p95=258.11 ns, p99=492.42 ns, accesses=20971510
+
+[RUN] bw_threads=20
+[bw 20] SUMMARY: bw_threads=20, latency=238.28 ns, bandwidth=20915.20 MB/s
+[bw 20] LATENCY_STATS: avg=238.28 ns, p90=253.34 ns, p95=258.10 ns, p99=491.45 ns, accesses=20971510
+
+[RUN] bw_threads=21
+[bw 21] SUMMARY: bw_threads=21, latency=239.23 ns, bandwidth=19769.60 MB/s
+[bw 21] LATENCY_STATS: avg=239.23 ns, p90=254.30 ns, p95=259.06 ns, p99=497.16 ns, accesses=20971510
+
+[RUN] bw_threads=22
+[bw 22] SUMMARY: bw_threads=22, latency=247.30 ns, bandwidth=18726.40 MB/s
+[bw 22] LATENCY_STATS: avg=247.30 ns, p90=260.96 ns, p95=266.68 ns, p99=521.92 ns, accesses=20971510
+
+[RUN] bw_threads=23
+[bw 23] SUMMARY: bw_threads=23, latency=247.54 ns, bandwidth=17798.40 MB/s
+[bw 23] LATENCY_STATS: avg=247.54 ns, p90=261.91 ns, p95=266.68 ns, p99=524.78 ns, accesses=20971510
+
+[RUN] bw_threads=24
+[bw 24] SUMMARY: bw_threads=24, latency=247.86 ns, bandwidth=17228.80 MB/s
+[bw 24] LATENCY_STATS: avg=247.86 ns, p90=261.91 ns, p95=266.68 ns, p99=527.64 ns, accesses=20971510
+
+[RUN] bw_threads=25
+[bw 25] SUMMARY: bw_threads=25, latency=248.99 ns, bandwidth=17011.20 MB/s
+[bw 25] LATENCY_STATS: avg=248.99 ns, p90=261.91 ns, p95=267.63 ns, p99=534.31 ns, accesses=20971510
+
+[RUN] bw_threads=26
+[bw 26] SUMMARY: bw_threads=26, latency=251.58 ns, bandwidth=16902.40 MB/s
+[bw 26] LATENCY_STATS: avg=251.58 ns, p90=263.82 ns, p95=270.49 ns, p99=544.79 ns, accesses=20971510
+
+[RUN] bw_threads=27
+[bw 27] SUMMARY: bw_threads=27, latency=254.76 ns, bandwidth=16601.60 MB/s
+[bw 27] LATENCY_STATS: avg=254.76 ns, p90=265.73 ns, p95=325.73 ns, p99=564.79 ns, accesses=20971510
+
+[RUN] bw_threads=28
+[bw 28] SUMMARY: bw_threads=28, latency=262.47 ns, bandwidth=16537.60 MB/s
+[bw 28] LATENCY_STATS: avg=262.47 ns, p90=268.59 ns, p95=411.45 ns, p99=635.28 ns, accesses=18874359
+
+[RUN] bw_threads=29
+[bw 29] SUMMARY: bw_threads=29, latency=272.98 ns, bandwidth=16512.00 MB/s
+[bw 29] LATENCY_STATS: avg=272.98 ns, p90=292.40 ns, p95=467.64 ns, p99=854.33 ns, accesses=18874359
+
+[RUN] bw_threads=30
+[bw 30] SUMMARY: bw_threads=30, latency=283.86 ns, bandwidth=16524.80 MB/s
+[bw 30] LATENCY_STATS: avg=283.86 ns, p90=370.50 ns, p95=517.18 ns, p99=1020.07 ns, accesses=18874359
+
+[RUN] bw_threads=31
+[bw 31] SUMMARY: bw_threads=31, latency=294.72 ns, bandwidth=16556.80 MB/s
+[bw 31] LATENCY_STATS: avg=294.72 ns, p90=414.30 ns, p95=559.07 ns, p99=1191.48 ns, accesses=16777208
+

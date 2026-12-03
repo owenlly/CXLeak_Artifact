@@ -1,0 +1,49 @@
+{
+  "started_utc": "2026-12-01T23:41:01.352904+00:00",
+  "hostname": "titan",
+  "kernel": "6.12.19cxleak",
+  "devices": [
+    "asic-cxl-1",
+    "asic-cxl-2"
+  ],
+  "configurations": {
+    "asic-cxl-1": {
+      "node": 2,
+      "cpu": 0,
+      "vendor": "0x1344",
+      "device": "0x6400",
+      "row_bit": 18,
+      "column_bit": 8,
+      "region_start": 139586437120,
+      "region_end": 414464344064,
+      "pci": "0000:16:00.0",
+      "max_gib": 240
+    },
+    "asic-cxl-2": {
+      "node": 4,
+      "cpu": 32,
+      "vendor": "0x1b00",
+      "device": "0xc001",
+      "row_bit": 22,
+      "column_bit": 10,
+      "region_start": 689342251008,
+      "region_end": 964220157952,
+      "pci": "0000:a8:00.0",
+      "max_gib": 240
+    }
+  },
+  "parameters": {
+    "pairs": 100,
+    "repeats": 5000,
+    "seed": "0xc81ea2027",
+    "minimum_2m_bases": 32,
+    "first_bit": 6,
+    "last_bit": 36
+  },
+  "benchmark_sha256": {
+    "Makefile": "f460319b2d2f01abf41e49cbf617480b638d8dc82797dfbbb4bba6cd13d1dd6e",
+    "mapping.c": "2bfe35fdd0d8dc7c9e836354c3e3e1e7ac0b0ec2df0e0e8295aabb38d033e543"
+  },
+  "lscpu": "Architecture:                         x86_64\nCPU op-mode(s):                       32-bit, 64-bit\nAddress sizes:                        46 bits physical, 57 bits virtual\nByte Order:                           Little Endian\nCPU(s):                               128\nOn-line CPU(s) list:                  0-127\nVendor ID:                            GenuineIntel\nBIOS Vendor ID:                       Intel(R) Corporation\nModel name:                           INTEL(R) XEON(R) GOLD 6530\nBIOS Model name:                      INTEL(R) XEON(R) GOLD 6530  CPU @ 2.1GHz\nBIOS CPU family:                      179\nCPU family:                           6\nModel:                                207\nThread(s) per core:                   2\nCore(s) per socket:                   32\nSocket(s):                            2\nStepping:                             2\nCPU(s) scaling MHz:                   27%\nCPU max MHz:                          4000.0000\nCPU min MHz:                          800.0000\nBogoMIPS:                             4200.00\nFlags:                                fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid dca sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l3 cat_l2 cdp_l3 intel_ppin cdp_l2 ssbd mba ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb intel_pt avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local split_lock_detect user_shstk avx_vnni avx512_bf16 wbnoinvd dtherm ida arat pln pts vnmi avx512vbmi umip pku ospke waitpkg avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq la57 rdpid bus_lock_detect cldemote movdiri movdir64b enqcmd fsrm md_clear serialize tsxldtrk pconfig arch_lbr ibt amx_bf16 avx512_fp16 amx_tile amx_int8 flush_l1d arch_capabilities\nVirtualization:                       VT-x\nL1d cache:                            3 MiB (64 instances)\nL1i cache:                            2 MiB (64 instances)\nL2 cache:                             128 MiB (64 instances)\nL3 cache:                             320 MiB (2 instances)\nNUMA node(s):                         5\nNUMA node0 CPU(s):                    0-31,64-95\nNUMA node1 CPU(s):                    32-63,96-127\nNUMA node2 CPU(s):                    \nNUMA node3 CPU(s):                    \nNUMA node4 CPU(s):                    \nVulnerability Gather data sampling:   Not affected\nVulnerability Itlb multihit:          Not affected\nVulnerability L1tf:                   Not affected\nVulnerability Mds:                    Not affected\nVulnerability Meltdown:               Not affected\nVulnerability Mmio stale data:        Not affected\nVulnerability Reg file data sampling: Not affected\nVulnerability Retbleed:               Not affected\nVulnerability Spec rstack overflow:   Not affected\nVulnerability Spec store bypass:      Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:             Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:             Mitigation; Enhanced / Automatic IBRS; IBPB conditional; RSB filling; PBRSB-eIBRS SW sequence; BHI BHI_DIS_S\nVulnerability Srbds:                  Not affected\nVulnerability Tsx async abort:        Not affected",
+  "gcc": "gcc (Ubuntu 11.5.0-1ubuntu1~24.04.1) 11.5.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE."
+}

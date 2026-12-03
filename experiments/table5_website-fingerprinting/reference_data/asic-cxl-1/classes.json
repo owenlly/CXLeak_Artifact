@@ -1,0 +1,202 @@
+[
+  {
+    "class_id": 0,
+    "site": "pinterest.com"
+  },
+  {
+    "class_id": 1,
+    "site": "baidu.com"
+  },
+  {
+    "class_id": 2,
+    "site": "youtube.com"
+  },
+  {
+    "class_id": 3,
+    "site": "amazon.com"
+  },
+  {
+    "class_id": 4,
+    "site": "canva.com"
+  },
+  {
+    "class_id": 5,
+    "site": "walmart.com"
+  },
+  {
+    "class_id": 6,
+    "site": "quora.com"
+  },
+  {
+    "class_id": 7,
+    "site": "twitch.tv"
+  },
+  {
+    "class_id": 8,
+    "site": "bbc.com"
+  },
+  {
+    "class_id": 9,
+    "site": "github.com"
+  },
+  {
+    "class_id": 10,
+    "site": "ebay.com"
+  },
+  {
+    "class_id": 11,
+    "site": "xiaohongshu.com"
+  },
+  {
+    "class_id": 12,
+    "site": "microsoft.com"
+  },
+  {
+    "class_id": 13,
+    "site": "google.com"
+  },
+  {
+    "class_id": 14,
+    "site": "discord.com"
+  },
+  {
+    "class_id": 15,
+    "site": "imdb.com"
+  },
+  {
+    "class_id": 16,
+    "site": "openai.com"
+  },
+  {
+    "class_id": 17,
+    "site": "naver.com"
+  },
+  {
+    "class_id": 18,
+    "site": "facebook.com"
+  },
+  {
+    "class_id": 19,
+    "site": "weather.com"
+  },
+  {
+    "class_id": 20,
+    "site": "temu.com"
+  },
+  {
+    "class_id": 21,
+    "site": "wikipedia.org"
+  },
+  {
+    "class_id": 22,
+    "site": "nytimes.com"
+  },
+  {
+    "class_id": 23,
+    "site": "leetcode.com"
+  },
+  {
+    "class_id": 24,
+    "site": "vk.com"
+  },
+  {
+    "class_id": 25,
+    "site": "chatgpt.com"
+  },
+  {
+    "class_id": 26,
+    "site": "cnn.com"
+  },
+  {
+    "class_id": 27,
+    "site": "reddit.com"
+  },
+  {
+    "class_id": 28,
+    "site": "globo.com"
+  },
+  {
+    "class_id": 29,
+    "site": "linkedin.com"
+  },
+  {
+    "class_id": 30,
+    "site": "netflix.com"
+  },
+  {
+    "class_id": 31,
+    "site": "apple.com"
+  },
+  {
+    "class_id": 32,
+    "site": "paypal.com"
+  },
+  {
+    "class_id": 33,
+    "site": "aliexpress.com"
+  },
+  {
+    "class_id": 34,
+    "site": "yahoo.com"
+  },
+  {
+    "class_id": 35,
+    "site": "tiktok.com"
+  },
+  {
+    "class_id": 36,
+    "site": "fandom.com"
+  },
+  {
+    "class_id": 37,
+    "site": "bilibili.com"
+  },
+  {
+    "class_id": 38,
+    "site": "x.com"
+  },
+  {
+    "class_id": 39,
+    "site": "spotify.com"
+  },
+  {
+    "class_id": 40,
+    "site": "mail.ru"
+  },
+  {
+    "class_id": 41,
+    "site": "roblox.com"
+  },
+  {
+    "class_id": 42,
+    "site": "yandex.ru"
+  },
+  {
+    "class_id": 43,
+    "site": "bing.com"
+  },
+  {
+    "class_id": 44,
+    "site": "msn.com"
+  },
+  {
+    "class_id": 45,
+    "site": "whatsapp.com"
+  },
+  {
+    "class_id": 46,
+    "site": "instagram.com"
+  },
+  {
+    "class_id": 47,
+    "site": "duckduckgo.com"
+  },
+  {
+    "class_id": 48,
+    "site": "sohu.com"
+  },
+  {
+    "class_id": 49,
+    "site": "samsung.com"
+  }
+]

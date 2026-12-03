@@ -1,0 +1,9 @@
+make: Entering directory '/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth'
+gcc -O2 -Wall -Wextra -march=native -mavx2 -mavx512f -std=gnu11 -o bandwidth bandwidth.c helpers.c -lpthread -lnuma -lrt
+make: Leaving directory '/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth'
+make: Entering directory '/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency'
+gcc -O2 -Wall -Wextra -march=native -mavx2 -mavx512f -std=gnu11 -o latency latency.c helpers.c -lpthread -lnuma -lrt
+make: Leaving directory '/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency'
+make: Entering directory '/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/probe'
+gcc -O2 -Wall -Wextra -march=native -mavx2 -mavx512f -std=gnu11 -o bandwidth-latency bandwidth-latency.c helpers.c -lpthread -lnuma -lrt
+make: Leaving directory '/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/probe'

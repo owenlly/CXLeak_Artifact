@@ -1,0 +1,2 @@
+device,scope,successful_trials,attempts,bandwidth_kbps,error_rate_pct
+Pool-CXL,cross-machine,5,21,4.494796,8.124

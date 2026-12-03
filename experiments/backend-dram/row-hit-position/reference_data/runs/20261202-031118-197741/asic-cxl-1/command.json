@@ -1,0 +1,23 @@
+[
+  "/tmp/tmpb9a1i6l4/benchmark/row_hit",
+  "--out",
+  "/home/luyi/research/CXLeak_Artifact/experiments/backend-dram/row-hit-position/results/20261202-031118-197741/asic-cxl-1",
+  "--pairs",
+  "100",
+  "--repeats",
+  "2000",
+  "--node",
+  "2",
+  "--cpu",
+  "0",
+  "--region-start",
+  "139586437120",
+  "--region-end",
+  "414464344064",
+  "--max-gib",
+  "240",
+  "--row-bit",
+  "18",
+  "--column-bit",
+  "8"
+]

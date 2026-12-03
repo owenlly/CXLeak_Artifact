@@ -1,0 +1,16 @@
+benchmark,configuration,source,runtime_s,baseline_runtime_s,normalized_runtime
+602.gcc_s,No aggressor,no_mitigation.csv,2320.558682,2320.558682,1.0
+605.mcf_s,No aggressor,no_mitigation.csv,948.611044,948.611044,1.0
+620.omnetpp_s,No aggressor,no_mitigation.csv,195.804244,195.804244,1.0
+631.deepsjeng_s,No aggressor,no_mitigation.csv,303.201989,303.201989,1.0
+657.xz_s,No aggressor,no_mitigation.csv,400.347225,400.347225,1.0
+602.gcc_s,MBA + CPU cap,mitigation_mba.csv,3886.283344,2320.558682,1.6747188399694175
+605.mcf_s,MBA + CPU cap,mitigation_mba.csv,1206.959383,948.611044,1.2723438026934883
+620.omnetpp_s,MBA + CPU cap,mitigation_mba.csv,244.079305,195.804244,1.2465475722783619
+631.deepsjeng_s,MBA + CPU cap,mitigation_mba.csv,422.66579,303.201989,1.3940073130588861
+657.xz_s,MBA + CPU cap,mitigation_mba.csv,604.951839,400.347225,1.5110678961244204
+602.gcc_s,Page migration,mitigation_pm.csv,3463.166613,2320.558682,1.4923848467452805
+605.mcf_s,Page migration,mitigation_pm.csv,1043.248023,948.611044,1.0997637330901664
+620.omnetpp_s,Page migration,mitigation_pm.csv,235.098498,195.804244,1.2006813192465837
+631.deepsjeng_s,Page migration,mitigation_pm.csv,381.537848,303.201989,1.2583619561941592
+657.xz_s,Page migration,mitigation_pm.csv,457.89492,400.347225,1.1437444583261442

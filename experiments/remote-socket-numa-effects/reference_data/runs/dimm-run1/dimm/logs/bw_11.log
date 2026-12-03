@@ -1,0 +1,48 @@
+=== Bandwidth-Latency Test Configuration ===
+  Bandwidth threads  : 11
+  Latency core       : 32
+  Bandwidth cores    : 33,34,35,36,37,38,39,40,41,42,43
+  Latency NUMA node  : 0
+  Bandwidth NUMA node: 0
+  Latency stride     : 64 bytes
+  Bandwidth stride   : 64 bytes
+  Latency msleep     : 0 ms
+  Bandwidth msleep   : 0 ms
+  Latency channel    : 0 (ignored, stride < 128)
+  Bandwidth channel  : 0 (ignored, stride < 128)
+  Latency pattern    : sequential
+  Bandwidth pattern  : sequential
+  BW seq unroll      : 16
+  BW chase lanes     : 1
+  Latency R/W mode   : read
+  Bandwidth R/W mode : read
+  Latency p95/p99    : disabled
+  Latency ISA path   : AVX disabled (scalar 64-bit load/store)
+  Bandwidth ISA path : AVX disabled (scalar 64-bit load/store)
+  Buffer size/thread : 256 MB
+  Latency chain len  : 4194304
+  Bandwidth chain len: 4194304
+  Duration           : 20 s
+============================================
+
+
+Starting test...
+
+
+=== Results ===
+  Latency (avg)       : 332.01 ns  (total accesses: 16777216)
+  BW thread  0 (core  33, mode read   ): 6208.00 MB/s  (124160.00 MB total)
+  BW thread  1 (core  34, mode read   ): 6195.20 MB/s  (123904.00 MB total)
+  BW thread  2 (core  35, mode read   ): 6233.60 MB/s  (124672.00 MB total)
+  BW thread  3 (core  36, mode read   ): 6208.00 MB/s  (124160.00 MB total)
+  BW thread  4 (core  37, mode read   ): 6233.60 MB/s  (124672.00 MB total)
+  BW thread  5 (core  38, mode read   ): 6297.60 MB/s  (125952.00 MB total)
+  BW thread  6 (core  39, mode read   ): 6169.60 MB/s  (123392.00 MB total)
+  BW thread  7 (core  40, mode read   ): 6182.40 MB/s  (123648.00 MB total)
+  BW thread  8 (core  41, mode read   ): 6259.20 MB/s  (125184.00 MB total)
+  BW thread  9 (core  42, mode read   ): 6220.80 MB/s  (124416.00 MB total)
+  BW thread 10 (core  43, mode read   ): 6246.40 MB/s  (124928.00 MB total)
+  BW total             : 68454.40 MB/s  (1369088.00 MB total)
+================
+
+SUMMARY: bw_threads=11, latency=332.01 ns, bandwidth=68454.40 MB/s

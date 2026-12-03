@@ -1,0 +1,3 @@
+make: Entering directory '/tmp/tmpl4ch9_iu/benchmark'
+gcc -O2 -Wall -Wextra -march=native -mavx2 -mavx512f -std=gnu11 -o bandwidth-bandwidth bandwidth-bandwidth.c helpers.c -lpthread -lnuma -lrt
+make: Leaving directory '/tmp/tmpl4ch9_iu/benchmark'

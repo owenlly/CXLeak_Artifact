@@ -1,0 +1,107 @@
+=== Dual-Bandwidth Test Configuration ===
+  Duration           : 20 s
+  Buffer size/thread : 256 MB
+  Total threads      : 25
+  batch1 threads         : 16
+  batch1 cores           : 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15
+  batch1 NUMA node       : 2
+  batch1 stride          : 128 bytes
+  batch1 channel         : 0 (active)
+  batch1 pattern         : sequential
+  batch1 R/W mode        : read
+  batch1 msleep          : 0 ms
+  batch1 chain len       : 2097152
+  batch2 threads         : 9
+  batch2 cores           : 16,17,18,19,20,21,22,23,24
+  batch2 NUMA node       : 2
+  batch2 stride          : 128 bytes
+  batch2 channel         : 1 (active)
+  batch2 pattern         : sequential
+  batch2 R/W mode        : read
+  batch2 msleep          : 0 ms
+  batch2 chain len       : 2097152
+=========================================
+
+PLACEMENT: phase=before, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=before, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=before, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=before, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=before, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=before, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=before, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=before, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=before, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=before, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=before, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=before, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=before, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=before, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=before, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=before, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=before, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=before, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=before, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=before, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=before, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=before, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=before, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=before, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=before, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=after, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=after, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=after, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=after, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=after, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=after, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=after, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=after, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=after, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=after, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=after, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=after, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=after, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=after, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=after, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=after, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=after, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=after, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=after, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=after, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=after, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=after, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=after, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=after, node=2, pages=65536, aligned_128=1
+PLACEMENT: phase=after, node=2, pages=65536, aligned_128=1
+
+=== Results ===
+  batch1 thread  0 (core   0, mode read       ): 729.60 MB/s  (14592.00 MB total)
+  batch1 thread  1 (core   1, mode read       ): 729.60 MB/s  (14592.00 MB total)
+  batch1 thread  2 (core   2, mode read       ): 729.60 MB/s  (14592.00 MB total)
+  batch1 thread  3 (core   3, mode read       ): 723.20 MB/s  (14464.00 MB total)
+  batch1 thread  4 (core   4, mode read       ): 729.60 MB/s  (14592.00 MB total)
+  batch1 thread  5 (core   5, mode read       ): 729.60 MB/s  (14592.00 MB total)
+  batch1 thread  6 (core   6, mode read       ): 729.60 MB/s  (14592.00 MB total)
+  batch1 thread  7 (core   7, mode read       ): 729.60 MB/s  (14592.00 MB total)
+  batch1 thread  8 (core   8, mode read       ): 736.00 MB/s  (14720.00 MB total)
+  batch1 thread  9 (core   9, mode read       ): 729.60 MB/s  (14592.00 MB total)
+  batch1 thread 10 (core  10, mode read       ): 736.00 MB/s  (14720.00 MB total)
+  batch1 thread 11 (core  11, mode read       ): 736.00 MB/s  (14720.00 MB total)
+  batch1 thread 12 (core  12, mode read       ): 736.00 MB/s  (14720.00 MB total)
+  batch1 thread 13 (core  13, mode read       ): 736.00 MB/s  (14720.00 MB total)
+  batch1 thread 14 (core  14, mode read       ): 736.00 MB/s  (14720.00 MB total)
+  batch1 thread 15 (core  15, mode read       ): 729.60 MB/s  (14592.00 MB total)
+  batch2 thread  0 (core  16, mode read       ): 1286.40 MB/s  (25727.99 MB total)
+  batch2 thread  1 (core  17, mode read       ): 1280.00 MB/s  (25599.99 MB total)
+  batch2 thread  2 (core  18, mode read       ): 1299.20 MB/s  (25983.99 MB total)
+  batch2 thread  3 (core  19, mode read       ): 1292.80 MB/s  (25855.99 MB total)
+  batch2 thread  4 (core  20, mode read       ): 1305.60 MB/s  (26111.99 MB total)
+  batch2 thread  5 (core  21, mode read       ): 1292.80 MB/s  (25855.99 MB total)
+  batch2 thread  6 (core  22, mode read       ): 1299.20 MB/s  (25983.99 MB total)
+  batch2 thread  7 (core  23, mode read       ): 1292.80 MB/s  (25855.99 MB total)
+  batch2 thread  8 (core  24, mode read       ): 1292.80 MB/s  (25855.99 MB total)
+  batch1 total          : 11705.60 MB/s  (234112.00 MB total)
+  batch2 total          : 11641.59 MB/s  (232831.89 MB total)
+  overall total     : 23347.19 MB/s  (466943.89 MB total)
+=================
+
+SUMMARY: batch1_threads=16, batch1_channel=0, batch1_bw=11705.60 MB/s, batch2_threads=9, batch2_channel=1, batch2_bw=11641.59 MB/s, total_bw=23347.19 MB/s

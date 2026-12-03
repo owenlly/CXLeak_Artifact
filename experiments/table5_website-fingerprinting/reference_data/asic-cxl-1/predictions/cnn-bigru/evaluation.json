@@ -1,0 +1,16 @@
+{
+  "kind": "author-evaluation-of-original-checkpoint",
+  "training": false,
+  "test_samples": 2000,
+  "source_checkpoint_sha256": "7af58e3c59462e3252ea45cd7a2ee160b26aaec8b05ae97c300dbd2b0543cd13",
+  "metrics": {
+    "n": 2000,
+    "top1": 0.9545,
+    "top3": 0.993,
+    "f1_macro": 0.9545419869885885,
+    "f1_weighted": 0.9545419869885885,
+    "elapsed_seconds": 225.7935144080002
+  },
+  "device": "asic-cxl-1",
+  "scope": "cnn-bigru"
+}

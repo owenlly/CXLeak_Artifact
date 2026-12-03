@@ -1,0 +1,5 @@
+sender_buffer_kb,bandwidth_kbps_mean,bandwidth_kbps_min,bandwidth_kbps_max,error_rate_pct_mean,error_rate_pct_min,error_rate_pct_max,trials
+2,7.320294,7.14838,7.55318,5.89,0.88,11.77,10
+4,4.400167,4.16845,4.523149999999999,5.961,2.1,9.38,10
+8,1.993562,1.7728,2.22079,3.1439999999999997,0.98,8.69,10
+16,1.012403,0.8875599999999999,1.09109,3.536,1.71,6.59,10

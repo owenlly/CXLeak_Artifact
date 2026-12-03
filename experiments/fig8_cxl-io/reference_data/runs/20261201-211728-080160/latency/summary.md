@@ -1,0 +1,41 @@
+### CXL IO Latency Sweep vs Bandwidth Threads
+
+- BDF: `0000:16:00.0`
+- latency duration: `default 10s`
+- bandwidth duration: `default 20s`
+- lat_core: `32`
+- bw_threads: `0..31` starting at core `1`
+- bw_stride: `64`, bw_rw: `read`, bw_pattern: `seq`
+
+- bar bw_threads=0: avg=46171 cycles, min=34456 cycles, max=8271432 cycles, accesses=454131, bw=0.00 MB/s
+- bar bw_threads=1: avg=45412 cycles, min=34402 cycles, max=9754872 cycles, accesses=454580, bw=5270.93 MB/s
+- bar bw_threads=2: avg=45394 cycles, min=34406 cycles, max=8268256 cycles, accesses=455615, bw=9442.95 MB/s
+- bar bw_threads=3: avg=45522 cycles, min=34522 cycles, max=8267494 cycles, accesses=454064, bw=13063.02 MB/s
+- bar bw_threads=4: avg=45435 cycles, min=34340 cycles, max=9013976 cycles, accesses=454822, bw=16883.15 MB/s
+- bar bw_threads=5: avg=45310 cycles, min=34616 cycles, max=8266546 cycles, accesses=456411, bw=19311.15 MB/s
+- bar bw_threads=6: avg=45495 cycles, min=34492 cycles, max=8267302 cycles, accesses=455009, bw=21890.70 MB/s
+- bar bw_threads=7: avg=45558 cycles, min=34506 cycles, max=7520236 cycles, accesses=454456, bw=21551.00 MB/s
+- bar bw_threads=8: avg=45423 cycles, min=34356 cycles, max=8261028 cycles, accesses=455640, bw=21784.04 MB/s
+- bar bw_threads=9: avg=45496 cycles, min=34478 cycles, max=8286968 cycles, accesses=455478, bw=23147.26 MB/s
+- bar bw_threads=10: avg=45655 cycles, min=34460 cycles, max=8292782 cycles, accesses=453721, bw=23114.39 MB/s
+- bar bw_threads=11: avg=45445 cycles, min=34406 cycles, max=8288002 cycles, accesses=455645, bw=23023.82 MB/s
+- bar bw_threads=12: avg=45440 cycles, min=34442 cycles, max=8294964 cycles, accesses=455987, bw=23354.12 MB/s
+- bar bw_threads=13: avg=45707 cycles, min=34380 cycles, max=8283918 cycles, accesses=453638, bw=21798.15 MB/s
+- bar bw_threads=14: avg=45511 cycles, min=34490 cycles, max=9643808 cycles, accesses=454342, bw=23029.76 MB/s
+- bar bw_threads=15: avg=45572 cycles, min=34486 cycles, max=8281672 cycles, accesses=453924, bw=23353.12 MB/s
+- bar bw_threads=16: avg=45387 cycles, min=34516 cycles, max=8288074 cycles, accesses=455591, bw=23291.03 MB/s
+- bar bw_threads=17: avg=45395 cycles, min=34418 cycles, max=7539820 cycles, accesses=455503, bw=22139.30 MB/s
+- bar bw_threads=18: avg=45420 cycles, min=34452 cycles, max=8289646 cycles, accesses=455218, bw=23199.39 MB/s
+- bar bw_threads=19: avg=45588 cycles, min=34580 cycles, max=8291242 cycles, accesses=453866, bw=22702.53 MB/s
+- bar bw_threads=20: avg=45634 cycles, min=34232 cycles, max=8268422 cycles, accesses=453895, bw=22795.56 MB/s
+- bar bw_threads=21: avg=45495 cycles, min=34402 cycles, max=9051914 cycles, accesses=455163, bw=22996.09 MB/s
+- bar bw_threads=22: avg=45715 cycles, min=34512 cycles, max=8274698 cycles, accesses=455046, bw=23083.16 MB/s
+- bar bw_threads=23: avg=45482 cycles, min=34458 cycles, max=10503046 cycles, accesses=455413, bw=19393.34 MB/s
+- bar bw_threads=24: avg=45602 cycles, min=34376 cycles, max=7533214 cycles, accesses=454139, bw=23006.68 MB/s
+- bar bw_threads=25: avg=45639 cycles, min=34350 cycles, max=7537978 cycles, accesses=453097, bw=21014.98 MB/s
+- bar bw_threads=26: avg=45668 cycles, min=34360 cycles, max=9741144 cycles, accesses=453969, bw=22992.75 MB/s
+- bar bw_threads=27: avg=45386 cycles, min=34470 cycles, max=8289114 cycles, accesses=456290, bw=22972.23 MB/s
+- bar bw_threads=28: avg=45480 cycles, min=34460 cycles, max=8268308 cycles, accesses=455546, bw=21135.38 MB/s
+- bar bw_threads=29: avg=45351 cycles, min=34474 cycles, max=9040632 cycles, accesses=455698, bw=22933.99 MB/s
+- bar bw_threads=30: avg=45502 cycles, min=34442 cycles, max=8301626 cycles, accesses=454599, bw=22907.08 MB/s
+- bar bw_threads=31: avg=45546 cycles, min=34394 cycles, max=8288010 cycles, accesses=454639, bw=22814.47 MB/s

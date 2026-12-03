@@ -1,0 +1,36 @@
+Allocated 2 GiB; indexed 1024 contiguous 2 MiB blocks; PA36 eligible bases: 0
+Allocated 4 GiB; indexed 2048 contiguous 2 MiB blocks; PA36 eligible bases: 2
+Allocated 6 GiB; indexed 3072 contiguous 2 MiB blocks; PA36 eligible bases: 154
+Coverage phase complete: all_bits_have_32_bases=true
+Retained 4528 MiB for 3100 samples; released other indexed blocks
+Completed PA6: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA7: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA8: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA9: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA10: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA11: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA12: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA13: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA14: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA15: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA16: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA17: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA18: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA19: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA20: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA21: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA22: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA23: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA24: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA25: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA26: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA27: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA28: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA29: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA30: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA31: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA32: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA33: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA34: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA35: 100 address sets x 5000 repetitions x 4 paired conditions
+Completed PA36: 100 address sets x 5000 repetitions x 4 paired conditions

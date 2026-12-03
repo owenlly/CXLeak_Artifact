@@ -1,0 +1,9 @@
+{
+  "completed_utc": "2026-12-01T23:42:36.656912+00:00",
+  "devices": [
+    "asic-cxl-1",
+    "asic-cxl-2"
+  ],
+  "elapsed_seconds": 95.25539058099821,
+  "note": "A completed run may still report insufficient coverage or inconclusive mapping bits; see per-device analysis."
+}

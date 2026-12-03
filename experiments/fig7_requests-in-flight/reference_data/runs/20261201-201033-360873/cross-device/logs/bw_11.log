@@ -1,0 +1,52 @@
+=== Bandwidth-Latency Test Configuration ===
+  Bandwidth threads  : 11
+  Latency core       : 0
+  Bandwidth cores    : 1,2,3,4,5,6,7,8,9,10,11
+  Latency NUMA node  : 3
+  Bandwidth NUMA node: 2
+  Latency stride     : 128 bytes
+  Bandwidth stride   : 128 bytes
+  Latency msleep     : 0 ms
+  Bandwidth msleep   : 0 ms
+  Latency channel    : 1 (active)
+  Bandwidth channel  : 0 (active)
+  Latency pattern    : sequential
+  Bandwidth pattern  : sequential
+  BW seq unroll      : 64
+  BW chase lanes     : 1
+  Latency R/W mode   : read
+  Bandwidth R/W mode : read
+  Latency p95/p99    : enabled
+  Latency ISA path   : AVX disabled (scalar 64-bit load/store)
+  Bandwidth ISA path : AVX disabled (scalar 64-bit load/store)
+  Buffer size/thread : 256 MB
+  Latency chain len  : 2097152
+  Bandwidth chain len: 2097152
+  Duration           : 20 s
+============================================
+
+
+Starting test...
+
+
+=== Results ===
+  Latency (avg)       : 235.19 ns  (total accesses: 20971510)
+  Latency (p90)       : 249.54 ns
+  Latency (p95)       : 254.30 ns
+  Latency (p99)       : 507.65 ns
+  BW thread  0 (core   1, mode read   ): 1952.00 MB/s  (39040.00 MB total)
+  BW thread  1 (core   2, mode read   ): 1971.20 MB/s  (39424.00 MB total)
+  BW thread  2 (core   3, mode read   ): 1977.60 MB/s  (39552.00 MB total)
+  BW thread  3 (core   4, mode read   ): 1984.00 MB/s  (39680.00 MB total)
+  BW thread  4 (core   5, mode read   ): 1971.20 MB/s  (39424.00 MB total)
+  BW thread  5 (core   6, mode read   ): 2003.20 MB/s  (40064.00 MB total)
+  BW thread  6 (core   7, mode read   ): 2016.00 MB/s  (40320.00 MB total)
+  BW thread  7 (core   8, mode read   ): 1945.60 MB/s  (38912.00 MB total)
+  BW thread  8 (core   9, mode read   ): 1952.00 MB/s  (39040.00 MB total)
+  BW thread  9 (core  10, mode read   ): 1958.40 MB/s  (39168.00 MB total)
+  BW thread 10 (core  11, mode read   ): 1990.40 MB/s  (39808.00 MB total)
+  BW total             : 21721.60 MB/s  (434432.00 MB total)
+================
+
+SUMMARY: bw_threads=11, latency=235.19 ns, bandwidth=21721.60 MB/s
+LATENCY_STATS: avg=235.19 ns, p90=249.54 ns, p95=254.30 ns, p99=507.65 ns, accesses=20971510

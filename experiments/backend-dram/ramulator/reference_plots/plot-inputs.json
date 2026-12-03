@@ -1,0 +1,8 @@
+{
+  "created_utc": "2026-12-02T22:40:31.143477+00:00",
+  "results": {
+    "mixed": "reference_data/runs/20261202-015137-062607",
+    "page-migration": "reference_data/runs/20261202-015159-159851"
+  },
+  "reference_paths_relative_to": "experiment_directory"
+}

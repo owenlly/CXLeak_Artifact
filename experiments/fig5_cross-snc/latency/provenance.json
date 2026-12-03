@@ -1,0 +1,28 @@
+{
+  "source": "cxl_contention_security/bandwidth-latency_inter_mixed",
+  "repository_head": "0b78dbfed465df48b0b778b271737a6a47ec04e4",
+  "sha256": {
+    "bandwidth-latency.c": "ee019eea649dc8fe9341fa1e815006ad8ae3e25eb9729aa0602d0f458f00dda2",
+    "bandwidth-latency.h": "7dca5c69c6e336782137aecbe3ad0b8bd11c0b9b5928e5d9ef3c0c3b8a412e47",
+    "helpers.c": "fdef73da43f14f22bcea9e41417e55ee771e78b5ce48823a5105773703e2a035",
+    "Makefile": "4af4819d66532296165688b601605ef8dd2e6bb2ba65bf2baa0407784241e52f",
+    "shell_scripts/run_bw_threads_sweep.sh": "b4fdf9ea8b3f8c30129aad235406862531e08fd91e4760f5f1e9f6721073ba01"
+  },
+  "parameter_source": "results_paper/l2_prefetcher_off/snc/{dimm,asic-cxl-2}/run.log and logs/bw_0..15.log",
+  "paper_logs": "results_paper/l2_prefetcher_off/snc",
+  "upstream_sha256": {
+    "bandwidth-latency.c": "69b2197e37136e2a9baa923236b6a89b998c0f09899379838b614ed62321bf50",
+    "bandwidth-latency.h": "7dca5c69c6e336782137aecbe3ad0b8bd11c0b9b5928e5d9ef3c0c3b8a412e47",
+    "helpers.c": "7be9570b41f673349f54a4ee678f4e2e4b7744c9809fa48f286c5abba4a64390",
+    "Makefile": "1cfde72712050d651c7edcdb733984797105e9790fc0655bb6ad1fd508ee9b33",
+    "shell_scripts/run_bw_threads_sweep.sh": "8d05e2e78d6410261bea5cca54b65e3181d9e428a5212da2ecf1ea456516c350"
+  },
+  "artifact_fixes": [
+    "Strict numeric and access-mode validation, CPU affinity failure handling",
+    "Fail closed on NUMA binding errors",
+    "Reject interrupted and missing measurements",
+    "Sweep output protection, stderr capture and CSV quoting",
+    "Rebuild when header changes"
+  ],
+  "source_paths_use_device_aliases": true
+}

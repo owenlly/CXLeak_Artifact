@@ -1,0 +1,48 @@
+{
+  "cpu": 32,
+  "socket": 1,
+  "cpu_node": 2,
+  "llc_mib": 160.0,
+  "placement": {
+    "dimm": {
+      "node": 2,
+      "pci": null
+    },
+    "asic-cxl-2": {
+      "node": 4,
+      "pci": "0000:a8:00.0"
+    }
+  },
+  "snc2": true,
+  "hostname": "titan",
+  "kernel": "6.12.19cxleak",
+  "started_utc": "2026-12-02T22:16:28.151787+00:00",
+  "sizes_mib": [
+    1,
+    2,
+    4,
+    8,
+    10,
+    20,
+    40,
+    80,
+    120,
+    140,
+    150,
+    160,
+    170,
+    180,
+    200,
+    240,
+    320
+  ],
+  "devices": [
+    "dimm",
+    "asic-cxl-2"
+  ],
+  "trials_per_size": 3,
+  "governor": "schedutil",
+  "smt": "on",
+  "transparent_hugepages": "always [madvise] never",
+  "source_sha256": "b8753803b56e9da362807b9a6d22be6248087141e626782e379c2b07a87de429"
+}

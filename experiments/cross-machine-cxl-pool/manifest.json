@@ -1,0 +1,47 @@
+{
+  "kind": "archived_paper_measurements",
+  "repository": "/home/luyi/research/MICRO2026_CXLeak",
+  "repository_head": "87eeedfebe6516248608366e61e2ad347d11d5fd",
+  "files": {
+    "reference_data/latency_vs_bw/results.csv": {
+      "source": "figures/bandwidth-latency/pool-cxl_cross_machine/data/latency_vs_bw/results.csv",
+      "sha256": "5f7491cbf8ff3a6f2486094a62cbce4bf3e8f54df7a838a6af13c7b0e6482bfc",
+      "bytes": 430,
+      "source_path_is_alias": true
+    },
+    "reference_data/bw_contention/parsed_result_logs.csv": {
+      "source": "figures/bandwidth-latency/pool-cxl_cross_machine/data/bw_contention/parsed_result_logs.csv",
+      "sha256": "9ff942a194f7df6b363d517d4bf55f75d510196040c22aaf50501c94bff301bb",
+      "bytes": 819,
+      "source_path_is_alias": true
+    },
+    "reference_plots/latency_vs_bw.pdf": {
+      "source": "figures/bandwidth-latency/pool-cxl_cross_machine/plots/latency_vs_bw.pdf",
+      "sha256": "45dee5cb66b8f05b7ba18005cbe0996511689579ad37cd1266c590e8db8481c3",
+      "bytes": 12172,
+      "source_path_is_alias": true
+    },
+    "reference_plots/bw_contention.pdf": {
+      "source": "figures/bandwidth-latency/pool-cxl_cross_machine/plots/bw_contention.pdf",
+      "sha256": "4c0056afc581f1d5b214df9306c4363f1da665b093915c9964af1326aa724f8a",
+      "bytes": 11901,
+      "source_path_is_alias": true
+    },
+    "reference_data/original_plot.py": {
+      "source": "figures/bandwidth-latency/pool-cxl_cross_machine/plot_src/plot_pool-cxl_cross_machine.py",
+      "sha256": "5b595e5852660a00c9b3b691b92283e0804e2b52c756227b20d3ad96fb0b2787",
+      "bytes": 5425,
+      "source_path_is_alias": true,
+      "source_sha256": "71bc4e94bb38905c270c2cfe101e4463d13d97e573a0ab7f982e5272d9b2a875",
+      "source_bytes": 5433,
+      "device_labels_normalized": true
+    }
+  },
+  "notes": [
+    "Archived CSVs and PDFs are byte-identical copies of Git-tracked files in the paper repository.",
+    "The paper figure directory contains two CSVs, two PDFs and one plotting script; it contains no raw logs.",
+    "The bandwidth CSV has 22 rows: H1 thread counts 1 through 21 and 23; no point is synthesized for 22.",
+    "The original latency plot axis says H1 BW threads while the paper caption says H0 bandwidth; the artifact uses a host-neutral axis label.",
+    "The original bandwidth plot legend says 64 fixed H0 threads; artifact plots use 24, as recorded in the CSV and paper prose."
+  ]
+}

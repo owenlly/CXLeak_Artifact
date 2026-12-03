@@ -1,0 +1,51 @@
+=== Bandwidth-Latency Test Configuration ===
+  Bandwidth threads  : 10
+  Latency core       : 0
+  Bandwidth cores    : 1,2,3,4,5,6,7,8,9,10
+  Latency NUMA node  : 3
+  Bandwidth NUMA node: 2
+  Latency stride     : 128 bytes
+  Bandwidth stride   : 128 bytes
+  Latency msleep     : 0 ms
+  Bandwidth msleep   : 0 ms
+  Latency channel    : 1 (active)
+  Bandwidth channel  : 0 (active)
+  Latency pattern    : sequential
+  Bandwidth pattern  : sequential
+  BW seq unroll      : 64
+  BW chase lanes     : 1
+  Latency R/W mode   : read
+  Bandwidth R/W mode : read
+  Latency p95/p99    : enabled
+  Latency ISA path   : AVX disabled (scalar 64-bit load/store)
+  Bandwidth ISA path : AVX disabled (scalar 64-bit load/store)
+  Buffer size/thread : 256 MB
+  Latency chain len  : 2097152
+  Bandwidth chain len: 2097152
+  Duration           : 20 s
+============================================
+
+
+Starting test...
+
+
+=== Results ===
+  Latency (avg)       : 235.79 ns  (total accesses: 20971510)
+  Latency (p90)       : 250.48 ns
+  Latency (p95)       : 255.25 ns
+  Latency (p99)       : 513.35 ns
+  BW thread  0 (core   1, mode read   ): 2169.60 MB/s  (43392.00 MB total)
+  BW thread  1 (core   2, mode read   ): 2220.80 MB/s  (44416.00 MB total)
+  BW thread  2 (core   3, mode read   ): 2214.40 MB/s  (44288.00 MB total)
+  BW thread  3 (core   4, mode read   ): 2201.60 MB/s  (44032.00 MB total)
+  BW thread  4 (core   5, mode read   ): 2227.20 MB/s  (44544.00 MB total)
+  BW thread  5 (core   6, mode read   ): 2240.00 MB/s  (44800.00 MB total)
+  BW thread  6 (core   7, mode read   ): 2220.80 MB/s  (44416.00 MB total)
+  BW thread  7 (core   8, mode read   ): 2156.80 MB/s  (43136.00 MB total)
+  BW thread  8 (core   9, mode read   ): 2144.00 MB/s  (42880.00 MB total)
+  BW thread  9 (core  10, mode read   ): 2150.40 MB/s  (43008.00 MB total)
+  BW total             : 21945.60 MB/s  (438912.00 MB total)
+================
+
+SUMMARY: bw_threads=10, latency=235.79 ns, bandwidth=21945.60 MB/s
+LATENCY_STATS: avg=235.79 ns, p90=250.48 ns, p95=255.25 ns, p99=513.35 ns, accesses=20971510

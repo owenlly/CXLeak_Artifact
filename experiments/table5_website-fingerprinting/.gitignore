@@ -1,0 +1,9 @@
+/results/
+/plots/
+/training/
+/.venv/
+__pycache__/
+
+# Large datasets are supplied on Titan.
+/reference_data/*/raw/
+/reference_data/*/numpy/

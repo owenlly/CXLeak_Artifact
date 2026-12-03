@@ -1,0 +1,19 @@
+[
+  "/tmp/tmpaa4ez8mx/benchmark/channel",
+  "--out",
+  "/home/luyi/research/CXLeak_Artifact/experiments/backend-dram/channel-mapping/results/20261202-000100-802031/asic-cxl-2",
+  "--bits",
+  "6,7,17",
+  "--seconds",
+  "3",
+  "--trials",
+  "3",
+  "--node",
+  "4",
+  "--cpu",
+  "32",
+  "--region-start",
+  "689342251008",
+  "--region-end",
+  "964220157952"
+]

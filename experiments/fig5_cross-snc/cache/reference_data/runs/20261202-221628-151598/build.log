@@ -1,0 +1,3 @@
+make: Entering directory '/tmp/tmpftebvaw6/benchmark'
+cc -O2 -Wall -Wextra -Werror -std=gnu11 -march=native -o pointer_chase pointer_chase.c -lnuma
+make: Leaving directory '/tmp/tmpftebvaw6/benchmark'

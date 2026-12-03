@@ -1,0 +1,2 @@
+bw_threads,summary_line,latency_ns,latency_p90_ns,latency_p95_ns,latency_p99_ns,bandwidth_MBps,log_file
+4,"SUMMARY: bw_threads=4, latency=208.53 ns, bandwidth=6880.00 MB/s",208.53,222.87,224.77,252.39,6880.00,"/home/luyi/research/CXLeak_Artifact/experiments/cpu-side-cross-device/results/initial-run1/remote-socket/load_4/logs/bw_4.log"

@@ -1,0 +1,9 @@
+# Local runs and regenerated plots
+/experiments/**/results/
+/experiments/**/plots/
+
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[co]
+.pytest_cache/

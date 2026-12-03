@@ -1,0 +1,1366 @@
+[*] Profiling idle latency from core 32 to all nodes...
+  [PROFILE] core 32 -> node 0 ... 221.37 ns
+  [PROFILE] core 32 -> node 1 ... 135.30 ns
+  [PROFILE] core 32 -> node 2 ... 331.99 ns
+  [PROFILE] core 32 -> node 3 ... 329.75 ns
+  [PROFILE] core 32 -> node 4 ... 283.08 ns
+[*] Probe core 32 is on socket 1
+[*] Idle latency profile:
+       node 0: 221.37 ns
+       node 1: 135.30 ns
+       node 2: 331.99 ns <-- monitored
+       node 3: 329.75 ns
+       node 4: 283.08 ns
+[*] CXL nodes: [2, 3]
+[*] Monitoring node: 2
+[*] Promote target: DIMM node 0
+[*] CXL max bandwidth: 24000 MB/s
+[*] Whitelist: {'latency'}
+[*] Idle latency: 331.99 ns
+[*] Alert threshold: 497.99 ns (150% of idle)
+[*] Trigger mode: latency
+[*] Alert after 3 consecutive breaches
+[*] MBA caps: 3000 MBps/core -> 2000 MBps/core -> 1500 MBps/core
+[*] MBA mode: mbaCtrl (absolute MBps)
+[*] Parking mode: off
+[*] Monitoring every 0.0s...
+
+  [MBA] enabling mbaCtrl mode...
+  [MBA] setting COS1 to unlimited
+[04:59:08] latency=337.65 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:09] latency=338.56 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:11] latency=332.60 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:12] latency=333.19 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:14] latency=333.05 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:15] latency=332.75 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:17] latency=332.32 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:18] latency=333.51 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:20] latency=333.03 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:21] latency=332.87 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:23] latency=333.60 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:24] latency=332.40 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:26] latency=333.52 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:28] latency=324.87 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:29] latency=324.62 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:31] latency=324.65 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:32] latency=330.10 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:34] latency=325.06 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:35] latency=324.50 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:37] latency=324.63 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:38] latency=324.46 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:40] latency=324.42 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:41] latency=325.23 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:43] latency=324.84 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:44] latency=324.44 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:46] latency=324.73 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:47] latency=324.53 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:49] latency=324.45 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:50] latency=324.67 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:52] latency=324.73 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:53] latency=324.52 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:55] latency=324.93 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:56] latency=323.45 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:58] latency=324.64 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[04:59:59] latency=324.62 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:01] latency=324.80 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:03] latency=324.28 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:04] latency=325.18 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:06] latency=324.84 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:07] latency=324.71 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:09] latency=324.24 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:10] latency=323.71 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:12] latency=324.69 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:13] latency=324.72 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:15] latency=324.54 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:16] latency=324.75 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:18] latency=324.70 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:19] latency=324.67 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:21] latency=324.54 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:22] latency=323.92 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:24] latency=323.84 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:25] latency=326.06 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:27] latency=323.08 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:28] latency=324.95 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:30] latency=323.75 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:31] latency=323.93 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:33] latency=323.45 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:35] latency=326.20 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:36] latency=326.70 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:38] latency=327.78 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:39] latency=327.65 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:41] latency=327.64 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:42] latency=327.08 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:44] latency=324.42 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:45] latency=324.24 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:47] latency=325.87 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:48] latency=325.69 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:50] latency=325.99 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:51] latency=325.40 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:53] latency=325.17 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:54] latency=325.31 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:56] latency=325.64 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:57] latency=325.41 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:00:59] latency=327.08 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:00] latency=326.50 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:02] latency=325.36 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:03] latency=325.24 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:05] latency=324.85 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:06] latency=325.16 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:08] latency=325.10 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:09] latency=324.86 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:11] latency=325.90 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:13] latency=324.75 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:14] latency=324.95 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:16] latency=324.49 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:17] latency=324.76 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:19] latency=325.12 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:20] latency=325.16 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:22] latency=324.57 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:23] latency=325.04 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:25] latency=325.41 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:26] latency=325.19 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:28] latency=324.68 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:29] latency=324.71 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:31] latency=325.70 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:32] latency=325.36 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:34] latency=323.48 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:35] latency=324.34 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:37] latency=325.06 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:38] latency=323.08 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:40] latency=325.04 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:41] latency=324.35 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:43] latency=322.39 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:44] latency=323.92 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:46] latency=322.54 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:48] latency=324.23 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:49] latency=321.32 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:51] latency=330.95 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:52] latency=332.08 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:54] latency=330.79 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:55] latency=330.79 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:57] latency=332.83 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:01:58] latency=332.11 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:00] latency=330.08 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:01] latency=331.44 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:03] latency=331.03 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:04] latency=330.90 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:06] latency=330.97 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:07] latency=331.32 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:09] latency=330.97 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:10] latency=328.77 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:12] latency=331.14 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:13] latency=329.91 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:15] latency=331.07 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:16] latency=332.21 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:18] latency=331.13 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:20] latency=331.80 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:21] latency=330.99 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:23] latency=330.02 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:24] latency=331.95 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:26] latency=330.26 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:27] latency=329.70 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:29] latency=330.95 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:30] latency=329.83 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:32] latency=330.88 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:33] latency=330.03 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:35] latency=330.72 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:36] latency=329.50 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:38] latency=329.71 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:39] latency=329.37 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:41] latency=329.99 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:42] latency=330.64 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:44] latency=329.89 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:45] latency=329.85 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:47] latency=329.62 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:48] latency=330.42 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:50] latency=329.13 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:51] latency=328.92 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:53] latency=330.07 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:55] latency=329.69 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:56] latency=331.17 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:58] latency=327.96 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:02:59] latency=330.35 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:01] latency=323.05 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:02] latency=323.35 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:04] latency=323.39 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:05] latency=322.99 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:07] latency=326.30 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:08] latency=340.89 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:10] latency=342.20 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:11] latency=341.68 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:13] latency=346.61 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:14] latency=346.43 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:16] latency=346.25 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:17] latency=344.28 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:19] latency=344.57 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:20] latency=342.90 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:22] latency=341.13 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:23] latency=343.84 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:25] latency=344.45 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:26] latency=344.23 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:28] latency=344.43 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:29] latency=343.33 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:31] latency=344.56 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:33] latency=343.91 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:34] latency=344.23 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:36] latency=343.41 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:37] latency=344.17 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:39] latency=344.03 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:40] latency=343.76 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:42] latency=342.10 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:43] latency=340.82 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:45] latency=343.92 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:46] latency=344.13 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:48] latency=343.96 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:49] latency=343.11 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:51] latency=342.06 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:52] latency=343.82 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:54] latency=344.05 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:55] latency=343.67 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:57] latency=343.69 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:03:58] latency=342.54 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:00] latency=342.62 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:01] latency=343.78 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:03] latency=344.09 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:04] latency=343.14 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:06] latency=344.83 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:08] latency=343.60 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:09] latency=343.72 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:11] latency=338.54 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:12] latency=339.01 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:14] latency=340.78 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:15] latency=345.21 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:17] latency=337.86 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:18] latency=322.92 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:20] latency=323.41 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:21] latency=321.99 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:23] latency=334.38 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:24] latency=363.90 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:26] latency=364.77 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:27] latency=358.89 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:29] latency=365.06 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:30] latency=363.68 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:32] latency=365.45 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:33] latency=363.60 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:35] latency=362.97 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:36] latency=361.94 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:38] latency=363.82 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:39] latency=362.83 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:41] latency=363.38 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:43] latency=363.71 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:44] latency=360.35 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:46] latency=361.65 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:47] latency=363.28 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:49] latency=362.60 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:50] latency=361.21 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:52] latency=362.10 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:53] latency=361.85 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:55] latency=362.64 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:56] latency=361.47 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:58] latency=359.55 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:04:59] latency=361.90 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:01] latency=361.77 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:02] latency=363.11 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:04] latency=362.18 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:05] latency=361.97 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:07] latency=363.16 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:08] latency=362.55 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:10] latency=361.62 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:11] latency=362.34 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:13] latency=362.51 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:14] latency=362.94 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:16] latency=360.04 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:18] latency=361.33 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:19] latency=357.84 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:21] latency=359.24 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:22] latency=361.18 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:24] latency=361.73 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:25] latency=361.28 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:27] latency=361.27 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:28] latency=357.66 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:30] latency=359.96 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:31] latency=357.35 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:33] latency=349.81 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:34] latency=324.58 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:36] latency=323.19 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:37] latency=321.83 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:39] latency=399.65 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:40] latency=399.93 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:42] latency=397.62 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:43] latency=398.15 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:45] latency=397.51 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:47] latency=399.41 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:48] latency=400.26 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:50] latency=399.29 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:51] latency=399.98 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:53] latency=399.84 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:54] latency=400.81 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:56] latency=399.97 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:57] latency=399.73 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:05:59] latency=399.20 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:00] latency=402.35 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:02] latency=399.33 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:03] latency=402.76 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:05] latency=402.99 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:06] latency=403.02 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:08] latency=402.86 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:09] latency=402.16 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:11] latency=403.23 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:12] latency=401.74 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:14] latency=402.95 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:15] latency=402.25 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:17] latency=403.24 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:19] latency=399.66 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:20] latency=402.97 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:22] latency=403.37 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:23] latency=403.14 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:25] latency=402.87 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:26] latency=402.77 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:28] latency=399.56 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:29] latency=403.45 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:31] latency=402.85 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:32] latency=403.06 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:34] latency=402.61 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:35] latency=403.57 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:37] latency=399.69 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:38] latency=403.23 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:40] latency=399.71 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:41] latency=402.73 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:43] latency=397.35 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:44] latency=396.85 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:46] latency=397.64 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:47] latency=397.59 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:49] latency=323.98 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:51] latency=323.21 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:52] latency=323.18 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:54] latency=449.33 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:55] latency=450.78 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:57] latency=451.40 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:06:58] latency=447.33 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:00] latency=450.50 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:01] latency=450.74 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:03] latency=449.99 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:04] latency=450.13 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:06] latency=449.12 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:07] latency=449.20 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:09] latency=448.66 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:10] latency=448.35 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:12] latency=448.82 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:13] latency=448.46 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:15] latency=449.44 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:16] latency=449.58 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:18] latency=449.56 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:19] latency=449.21 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:21] latency=449.81 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:23] latency=449.54 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:24] latency=449.58 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:26] latency=449.71 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:27] latency=449.79 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:29] latency=450.09 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:30] latency=449.63 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:32] latency=448.76 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:33] latency=449.19 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:35] latency=449.19 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:36] latency=450.03 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:38] latency=449.62 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:39] latency=450.42 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:41] latency=449.82 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:42] latency=450.17 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:44] latency=449.77 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:45] latency=449.35 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:47] latency=449.72 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:49] latency=448.81 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:50] latency=449.96 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:52] latency=450.30 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:53] latency=449.16 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:55] latency=449.89 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:56] latency=450.77 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:58] latency=446.33 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:07:59] latency=448.60 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:01] latency=447.20 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:02] latency=445.93 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:04] latency=323.40 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:05] latency=321.38 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:07] latency=406.75 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:08] latency=497.65 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:10] latency=498.17 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:08:11] latency=497.51 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:13] latency=499.01 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:08:14] latency=498.92 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:08:16] latency=499.60 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 2 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  304993   bandwidth                1792.0      22271.8      22272.3          0.0
+  305016   latency                     2.0        118.4         16.6          0.0 [WL]
+
+  [ACTION] whitelisted app present on node 2, handling aggressors...
+  [PROBE] node 3 latency = 321.21 ns
+  [ACTION] migrating aggressor bandwidth(304993) to free CXL node 3 (lat 321.21 ns)
+  [MIGRATE] migratepages 304993 2 -> 3
+[05:08:25] latency=320.31 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:26] latency=320.26 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:28] latency=320.27 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:30] latency=320.09 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:31] latency=320.26 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:33] latency=320.08 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:34] latency=320.22 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:36] latency=320.27 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:37] latency=321.12 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:39] latency=320.12 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:40] latency=320.38 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:42] latency=320.05 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:43] latency=321.09 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:45] latency=320.29 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:46] latency=320.24 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:48] latency=320.32 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:49] latency=320.28 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:51] latency=320.36 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:52] latency=319.29 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:54] latency=320.14 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:55] latency=320.20 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:57] latency=320.40 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:08:58] latency=320.32 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:00] latency=320.90 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:01] latency=320.30 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:03] latency=321.12 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:04] latency=320.26 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:06] latency=321.09 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:08] latency=320.24 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:09] latency=320.33 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:11] latency=319.45 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:12] latency=320.00 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:14] latency=319.34 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:15] latency=319.88 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:17] latency=319.47 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:18] latency=323.27 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:20] latency=324.89 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:21] latency=321.53 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:23] latency=328.15 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:24] latency=581.00 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:09:26] latency=577.02 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:09:27] latency=577.57 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 1 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  305124   bandwidth                2048.0      22608.2      22610.1          0.0
+
+  [ACTION] no whitelisted app on node 2, no action needed
+[05:09:30] latency=573.50 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:09:32] latency=576.07 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:09:33] latency=578.26 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 2 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  305124   bandwidth                2048.0      22347.8      22350.4          0.0
+  305147   latency                     2.0        112.4         15.8          0.0 [WL]
+
+  [ACTION] whitelisted app present on node 2, handling aggressors...
+  [PROBE] node 3 latency = 321.51 ns
+  [ACTION] migrating aggressor bandwidth(305124) to free CXL node 3 (lat 321.51 ns)
+  [MIGRATE] migratepages 305124 2 -> 3
+[05:09:44] latency=322.29 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:45] latency=319.78 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:47] latency=320.32 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:48] latency=320.06 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:50] latency=323.11 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:52] latency=320.12 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:53] latency=323.37 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:55] latency=320.41 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:56] latency=319.32 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:58] latency=319.74 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:09:59] latency=320.12 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:01] latency=319.94 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:02] latency=320.09 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:04] latency=320.02 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:05] latency=320.09 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:07] latency=320.12 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:08] latency=320.10 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:10] latency=320.98 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:11] latency=320.63 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:13] latency=319.95 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:14] latency=320.59 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:16] latency=320.40 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:17] latency=320.93 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:19] latency=320.95 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:20] latency=320.90 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:22] latency=320.09 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:23] latency=320.77 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:25] latency=323.26 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:27] latency=320.72 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:28] latency=320.16 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:30] latency=319.29 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:31] latency=320.63 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:33] latency=319.31 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:34] latency=324.05 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:36] latency=325.10 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:37] latency=321.68 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:39] latency=327.75 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:10:40] latency=642.74 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:10:42] latency=641.77 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:10:43] latency=640.76 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 1 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  305258   bandwidth                2304.0      22565.9      22562.9          0.0
+
+  [ACTION] no whitelisted app on node 2, no action needed
+[05:10:46] latency=638.19 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:10:48] latency=636.84 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:10:49] latency=643.98 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 2 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  305258   bandwidth                2304.0      22343.8      22343.3          0.0
+  305292   latency                     2.0        109.2         14.2          0.0 [WL]
+
+  [ACTION] whitelisted app present on node 2, handling aggressors...
+  [PROBE] node 3 latency = 322.11 ns
+  [ACTION] migrating aggressor bandwidth(305258) to free CXL node 3 (lat 322.11 ns)
+  [MIGRATE] migratepages 305258 2 -> 3
+[05:11:02] latency=320.94 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:03] latency=320.67 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:05] latency=321.26 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:06] latency=321.08 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:08] latency=321.07 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:10] latency=321.07 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:11] latency=320.82 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:13] latency=321.10 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:14] latency=321.03 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:16] latency=320.24 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:17] latency=321.24 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:19] latency=320.83 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:20] latency=321.03 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:22] latency=321.16 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:23] latency=321.07 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:25] latency=321.19 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:26] latency=321.15 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:28] latency=321.06 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:29] latency=321.05 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:31] latency=321.07 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:32] latency=321.14 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:34] latency=321.10 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:35] latency=321.18 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:37] latency=321.18 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:38] latency=321.10 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:40] latency=321.09 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:41] latency=321.13 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:43] latency=320.84 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:44] latency=320.95 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:46] latency=319.73 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:47] latency=319.98 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:49] latency=319.68 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:51] latency=322.53 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:52] latency=325.02 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:54] latency=321.01 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:55] latency=328.29 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:11:57] latency=700.89 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:11:58] latency=700.66 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:12:00] latency=699.43 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 1 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  305406   bandwidth                2560.0      22505.4      22507.4          0.0
+
+  [ACTION] no whitelisted app on node 2, no action needed
+[05:12:03] latency=697.52 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:12:04] latency=699.83 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:12:06] latency=699.22 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 2 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  305406   bandwidth                2560.0      22416.1      22418.6          0.0
+  305432   latency                     2.0        108.8         12.5          0.0 [WL]
+
+  [ACTION] whitelisted app present on node 2, handling aggressors...
+  [PROBE] node 3 latency = 322.04 ns
+  [ACTION] migrating aggressor bandwidth(305406) to free CXL node 3 (lat 322.04 ns)
+  [MIGRATE] migratepages 305406 2 -> 3
+[05:12:20] latency=319.91 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:12:22] latency=319.84 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:12:24] latency=319.93 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:12:25] latency=319.90 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:12:27] latency=320.04 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:12:28] latency=319.76 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:12:30] latency=320.02 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:12:31] latency=319.72 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:12:33] latency=320.03 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:12:34] latency=319.77 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:12:36] latency=319.99 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:12:37] latency=319.76 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:12:39] latency=320.87 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:12:40] latency=319.80 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:12:42] latency=319.65 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:12:43] latency=323.42 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:12:45] latency=320.29 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:12:46] latency=319.83 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:12:48] latency=319.92 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:12:49] latency=319.95 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:12:51] latency=319.72 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:12:52] latency=320.06 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:12:54] latency=319.91 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:12:56] latency=320.79 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:12:57] latency=319.55 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:12:59] latency=320.10 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:13:00] latency=320.26 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:13:02] latency=318.74 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:13:03] latency=320.34 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:13:05] latency=318.64 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:13:06] latency=322.92 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:13:08] latency=324.59 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:13:09] latency=320.63 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:13:11] latency=327.03 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:13:12] latency=760.91 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:13:14] latency=758.78 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:13:15] latency=759.17 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 1 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  305531   bandwidth                2816.0      22464.6      22465.2          0.0
+
+  [ACTION] no whitelisted app on node 2, no action needed
+[05:13:18] latency=754.72 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:13:20] latency=758.93 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:13:21] latency=758.53 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 2 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  305531   bandwidth                2816.0      22376.5      22376.5          0.0
+  305555   latency                     2.0         97.6         12.2          0.0 [WL]
+
+  [ACTION] whitelisted app present on node 2, handling aggressors...
+  [PROBE] node 3 latency = 322.14 ns
+  [ACTION] migrating aggressor bandwidth(305531) to free CXL node 3 (lat 322.14 ns)
+  [MIGRATE] migratepages 305531 2 -> 3
+[05:13:38] latency=319.99 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:13:40] latency=319.96 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:13:42] latency=319.98 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:13:43] latency=320.85 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:13:45] latency=320.01 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:13:46] latency=319.78 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:13:48] latency=320.13 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:13:49] latency=319.91 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:13:51] latency=319.84 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:13:52] latency=319.95 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:13:54] latency=320.15 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:13:55] latency=319.86 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:13:57] latency=319.96 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:13:58] latency=319.91 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:14:00] latency=319.93 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:14:01] latency=319.95 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:14:03] latency=320.75 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:14:04] latency=319.89 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:14:06] latency=319.90 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:14:07] latency=320.03 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:14:09] latency=321.00 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:14:10] latency=319.34 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:14:12] latency=320.26 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:14:13] latency=319.76 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:14:15] latency=318.59 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:14:16] latency=319.69 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:14:18] latency=319.95 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:14:19] latency=318.44 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:14:21] latency=319.89 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:14:23] latency=323.15 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:14:24] latency=323.40 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:14:26] latency=326.53 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:14:27] latency=328.04 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:14:29] latency=819.37 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:14:30] latency=820.39 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:14:32] latency=818.28 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 1 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  305650   bandwidth                3072.0      22535.8      22533.7          0.0
+
+  [ACTION] no whitelisted app on node 2, no action needed
+[05:14:35] latency=814.55 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:14:36] latency=818.69 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:14:38] latency=817.22 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 2 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  305650   bandwidth                3072.0      22457.2      22454.9          0.0
+  305679   latency                     2.0         76.2         12.1          0.0 [WL]
+
+  [ACTION] whitelisted app present on node 2, handling aggressors...
+  [PROBE] node 3 latency = 321.77 ns
+  [ACTION] migrating aggressor bandwidth(305650) to free CXL node 3 (lat 321.77 ns)
+  [MIGRATE] migratepages 305650 2 -> 3
+[05:14:57] latency=320.01 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:14:59] latency=319.92 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:00] latency=320.20 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:02] latency=320.97 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:03] latency=319.90 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:05] latency=320.01 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:06] latency=319.93 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:08] latency=320.03 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:09] latency=320.01 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:11] latency=319.83 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:12] latency=319.84 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:14] latency=320.84 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:15] latency=319.95 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:17] latency=319.87 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:18] latency=319.95 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:20] latency=319.93 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:21] latency=320.72 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:23] latency=320.02 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:25] latency=320.73 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:26] latency=320.11 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:28] latency=319.90 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:29] latency=319.96 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:31] latency=318.75 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:32] latency=319.75 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:34] latency=318.54 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:35] latency=318.66 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:37] latency=318.35 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:38] latency=322.98 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:40] latency=320.70 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:41] latency=327.21 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:43] latency=439.31 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:15:44] latency=878.46 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:15:46] latency=877.89 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:15:47] latency=877.25 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 1 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  305774   bandwidth                3328.0      22538.0      22538.4          0.0
+
+  [ACTION] no whitelisted app on node 2, no action needed
+[05:15:51] latency=874.22 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:15:52] latency=876.03 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:15:54] latency=874.99 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 2 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  305774   bandwidth                3328.0      22376.9      22379.8          0.0
+  305810   latency                     2.0         74.2         10.2          0.0 [WL]
+
+  [ACTION] whitelisted app present on node 2, handling aggressors...
+  [PROBE] node 3 latency = 321.07 ns
+  [ACTION] migrating aggressor bandwidth(305774) to free CXL node 3 (lat 321.07 ns)
+  [MIGRATE] migratepages 305774 2 -> 3
+[05:16:15] latency=320.67 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:17] latency=320.41 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:18] latency=320.46 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:20] latency=320.37 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:21] latency=320.40 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:23] latency=319.89 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:24] latency=320.22 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:26] latency=320.50 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:28] latency=320.42 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:29] latency=320.43 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:31] latency=320.31 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:32] latency=320.26 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:34] latency=320.18 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:35] latency=320.24 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:37] latency=320.61 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:38] latency=320.35 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:40] latency=320.49 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:41] latency=319.81 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:43] latency=320.53 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:44] latency=319.82 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:46] latency=319.77 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:47] latency=319.33 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:49] latency=318.97 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:50] latency=317.88 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:52] latency=318.90 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:53] latency=321.92 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:55] latency=321.31 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:56] latency=327.31 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:16:58] latency=470.26 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:17:00] latency=936.42 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:17:01] latency=935.71 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:17:03] latency=935.36 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 1 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  305898   bandwidth                3584.0      22519.2      22519.7          0.0
+
+  [ACTION] no whitelisted app on node 2, no action needed
+[05:17:06] latency=934.91 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:17:07] latency=934.35 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:17:09] latency=932.77 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 2 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  305898   bandwidth                3584.0      22429.9      22429.9          0.0
+  305929   latency                     2.0         79.2          9.9          0.0 [WL]
+
+  [ACTION] whitelisted app present on node 2, handling aggressors...
+  [PROBE] node 3 latency = 321.15 ns
+  [ACTION] migrating aggressor bandwidth(305898) to free CXL node 3 (lat 321.15 ns)
+  [MIGRATE] migratepages 305898 2 -> 3
+[05:17:33] latency=320.70 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:17:35] latency=320.88 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:17:37] latency=320.63 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:17:38] latency=320.68 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:17:40] latency=320.53 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:17:41] latency=319.94 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:17:43] latency=320.66 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:17:44] latency=320.70 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:17:46] latency=320.55 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:17:47] latency=320.71 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:17:49] latency=320.10 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:17:50] latency=320.80 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:17:52] latency=320.63 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:17:53] latency=320.62 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:17:55] latency=320.51 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:17:56] latency=320.71 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:17:58] latency=320.61 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:17:59] latency=320.81 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:18:01] latency=319.15 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:18:02] latency=319.51 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:18:04] latency=319.32 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:18:05] latency=318.89 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:18:07] latency=319.05 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:18:08] latency=321.19 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:18:10] latency=321.33 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:18:12] latency=328.45 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:18:13] latency=874.84 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:18:15] latency=990.10 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:18:16] latency=989.53 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 1 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  306011   bandwidth                3840.0      22542.9      22542.0          0.0
+
+  [ACTION] no whitelisted app on node 2, no action needed
+[05:18:19] latency=987.18 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:18:21] latency=988.34 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:18:22] latency=987.73 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 2 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  306011   bandwidth                3840.0      22440.8      22440.2          0.0
+  306042   latency                     2.0         72.8          9.9          0.0 [WL]
+
+  [ACTION] whitelisted app present on node 2, handling aggressors...
+  [PROBE] node 3 latency = 320.92 ns
+  [ACTION] migrating aggressor bandwidth(306011) to free CXL node 3 (lat 320.92 ns)
+  [MIGRATE] migratepages 306011 2 -> 3
+[05:18:49] latency=320.97 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:18:50] latency=320.72 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:18:52] latency=320.69 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:18:53] latency=320.75 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:18:55] latency=319.94 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:18:57] latency=320.73 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:18:58] latency=320.72 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:19:00] latency=320.78 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:19:01] latency=321.73 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:19:03] latency=320.67 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:19:04] latency=320.88 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:19:06] latency=320.82 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:19:07] latency=320.75 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:19:09] latency=320.11 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:19:10] latency=320.17 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:19:12] latency=320.72 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:19:13] latency=320.75 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:19:15] latency=319.84 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:19:16] latency=319.65 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:19:18] latency=320.20 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:19:19] latency=319.06 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:19:21] latency=319.11 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:19:22] latency=319.86 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:19:24] latency=321.81 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:19:25] latency=327.10 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:19:27] latency=328.73 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:19:28] latency=1044.27 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:19:30] latency=1043.93 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:19:32] latency=1044.37 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 1 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  306120   bandwidth                4096.0      22535.6      22538.1          0.0
+
+  [ACTION] no whitelisted app on node 2, no action needed
+[05:19:35] latency=1043.92 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:19:37] latency=1043.10 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:19:38] latency=1043.32 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 2 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  306120   bandwidth                4096.0      22473.9      22471.4          0.0
+  306151   latency                     2.0         68.4          8.2          0.0 [WL]
+
+  [ACTION] whitelisted app present on node 2, handling aggressors...
+  [PROBE] node 3 latency = 320.56 ns
+  [ACTION] migrating aggressor bandwidth(306120) to free CXL node 3 (lat 320.56 ns)
+  [MIGRATE] migratepages 306120 2 -> 3
+[05:20:08] latency=320.77 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:20:09] latency=320.55 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:20:11] latency=320.41 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:20:12] latency=320.60 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:20:14] latency=320.47 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:20:15] latency=320.53 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:20:17] latency=320.57 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:20:18] latency=320.50 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:20:20] latency=320.56 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:20:21] latency=320.48 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:20:23] latency=320.72 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:20:25] latency=320.59 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:20:26] latency=319.36 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:20:28] latency=319.41 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:20:29] latency=320.52 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:20:31] latency=319.58 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:20:32] latency=320.13 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:20:34] latency=319.38 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:20:35] latency=319.59 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:20:37] latency=319.08 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:20:38] latency=320.93 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:20:40] latency=327.94 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:20:41] latency=326.66 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:20:43] latency=1100.12 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:20:44] latency=1097.77 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:20:46] latency=1099.98 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 1 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  306263   bandwidth                4352.0      22573.2      22572.9          0.0
+
+  [ACTION] no whitelisted app on node 2, no action needed
+[05:20:49] latency=1097.15 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:20:51] latency=1094.53 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:20:53] latency=1094.42 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 2 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  306263   bandwidth                4352.0      22535.1      22534.9          0.0
+  306293   latency                     2.0         55.8          8.0          0.0 [WL]
+
+  [ACTION] whitelisted app present on node 2, handling aggressors...
+  [PROBE] node 3 latency = 321.98 ns
+  [ACTION] migrating aggressor bandwidth(306263) to free CXL node 3 (lat 321.98 ns)
+  [MIGRATE] migratepages 306263 2 -> 3
+[05:21:25] latency=320.37 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:21:27] latency=320.30 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:21:28] latency=320.55 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:21:30] latency=320.49 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:21:31] latency=320.46 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:21:33] latency=320.38 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:21:34] latency=320.45 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:21:36] latency=320.82 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:21:37] latency=320.44 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:21:39] latency=320.60 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:21:40] latency=320.51 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:21:42] latency=320.80 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:21:43] latency=320.50 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:21:45] latency=319.25 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:21:46] latency=320.15 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:21:48] latency=318.48 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:21:49] latency=318.85 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:21:51] latency=323.55 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:21:52] latency=320.89 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:21:54] latency=326.88 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:21:56] latency=389.15 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:21:57] latency=1148.36 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:21:59] latency=1147.48 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:22:00] latency=1146.92 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 1 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  306380   bandwidth                4608.0      22542.4      22544.6          0.0
+
+  [ACTION] no whitelisted app on node 2, no action needed
+[05:22:04] latency=1140.94 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:22:05] latency=1138.43 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:22:07] latency=1140.50 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 2 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  306380   bandwidth                4608.0      22476.2      22472.6          0.0
+  306414   latency                     2.0         57.2          8.0          0.0 [WL]
+
+  [ACTION] whitelisted app present on node 2, handling aggressors...
+  [PROBE] node 3 latency = 320.71 ns
+  [ACTION] migrating aggressor bandwidth(306380) to free CXL node 3 (lat 320.71 ns)
+  [MIGRATE] migratepages 306380 2 -> 3
+[05:22:42] latency=320.85 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:22:44] latency=320.75 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:22:45] latency=320.98 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:22:47] latency=321.01 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:22:48] latency=321.08 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:22:50] latency=324.06 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:22:51] latency=321.26 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:22:53] latency=321.22 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:22:55] latency=321.25 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:22:56] latency=320.89 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:22:58] latency=320.46 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:22:59] latency=319.90 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:23:01] latency=320.15 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:23:02] latency=319.36 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:23:04] latency=320.48 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:23:05] latency=318.89 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:23:07] latency=327.65 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:23:08] latency=327.85 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:23:10] latency=1207.81 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:23:11] latency=1204.30 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:23:13] latency=1203.69 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 1 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  306480   bandwidth                4864.0      22565.5      22566.9          0.0
+
+  [ACTION] no whitelisted app on node 2, no action needed
+[05:23:17] latency=1201.09 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:23:18] latency=1199.56 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:23:20] latency=1198.29 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 2 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  306480   bandwidth                4864.0      22485.9      22480.8          0.0
+  306512   latency                     2.0         57.9          7.5          0.0 [WL]
+
+  [ACTION] whitelisted app present on node 2, handling aggressors...
+  [PROBE] node 3 latency = 321.24 ns
+  [ACTION] migrating aggressor bandwidth(306480) to free CXL node 3 (lat 321.24 ns)
+  [MIGRATE] migratepages 306480 2 -> 3
+[05:23:58] latency=321.25 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:23:59] latency=321.38 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:24:01] latency=319.80 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:24:02] latency=321.24 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:24:04] latency=321.37 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:24:05] latency=321.29 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:24:07] latency=321.30 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:24:08] latency=321.28 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:24:10] latency=321.20 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:24:11] latency=320.58 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:24:13] latency=320.25 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:24:14] latency=320.34 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:24:16] latency=318.19 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:24:17] latency=320.57 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:24:19] latency=318.58 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:24:20] latency=327.06 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:24:22] latency=327.83 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:24:23] latency=691.31 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:24:25] latency=1261.06 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:24:27] latency=1258.23 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 1 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  306572   bandwidth                5120.0      22577.2      22577.2          0.0
+
+  [ACTION] no whitelisted app on node 2, no action needed
+[05:24:30] latency=1258.44 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:24:32] latency=1253.64 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:24:34] latency=1254.58 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 2 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  306572   bandwidth                5120.0      22494.4      22488.1          0.0
+  306604   latency                     2.0         55.9          7.0          0.0 [WL]
+
+  [ACTION] whitelisted app present on node 2, handling aggressors...
+  [PROBE] node 3 latency = 320.85 ns
+  [ACTION] migrating aggressor bandwidth(306572) to free CXL node 3 (lat 320.85 ns)
+  [MIGRATE] migratepages 306572 2 -> 3
+[05:25:15] latency=320.79 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:25:17] latency=321.10 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:25:18] latency=320.76 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:25:20] latency=320.83 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:25:21] latency=320.68 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:25:23] latency=321.07 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:25:25] latency=319.68 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:25:26] latency=319.43 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:25:28] latency=319.78 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:25:29] latency=319.56 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:25:31] latency=319.57 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:25:32] latency=318.66 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:25:34] latency=322.52 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:25:35] latency=325.96 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:25:37] latency=328.45 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:25:38] latency=1319.40 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:25:40] latency=1317.65 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:25:41] latency=1314.17 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 1 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  307322   bandwidth                5376.0      22591.1      22590.9          0.0
+
+  [ACTION] no whitelisted app on node 2, no action needed
+[05:25:45] latency=1308.72 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:25:47] latency=1307.94 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:25:48] latency=1306.21 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 2 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  307322   bandwidth                5376.0      22454.4      22445.2          0.0
+  307358   latency                     2.0         47.8          6.8          0.0 [WL]
+
+  [ACTION] whitelisted app present on node 2, handling aggressors...
+  [PROBE] node 3 latency = 320.86 ns
+  [ACTION] migrating aggressor bandwidth(307322) to free CXL node 3 (lat 320.86 ns)
+  [MIGRATE] migratepages 307322 2 -> 3
+[05:26:33] latency=321.00 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:26:35] latency=320.99 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:26:36] latency=320.88 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:26:38] latency=320.91 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:26:39] latency=319.01 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:26:41] latency=320.41 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:26:42] latency=318.73 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:26:44] latency=320.55 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:26:46] latency=317.82 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:26:47] latency=319.89 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:26:49] latency=326.95 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:26:50] latency=328.67 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:26:52] latency=381.88 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:26:53] latency=1372.95 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:26:55] latency=1368.20 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:26:56] latency=1372.43 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 1 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  307412   bandwidth                5632.0      22525.6      22522.9          0.0
+
+  [ACTION] whitelisted app present on node 2, handling aggressors...
+  [PROBE] node 3 latency = 320.87 ns
+  [ACTION] migrating aggressor bandwidth(307412) to free CXL node 3 (lat 320.87 ns)
+  [MIGRATE] migratepages 307412 2 -> 3
+[05:27:45] latency=320.95 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:27:46] latency=320.61 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:27:48] latency=320.95 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:27:49] latency=321.22 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:27:51] latency=320.90 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:27:52] latency=320.97 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:27:54] latency=319.89 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:27:55] latency=319.90 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:27:57] latency=319.55 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:27:59] latency=320.65 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:28:00] latency=318.11 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:28:02] latency=321.05 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:28:03] latency=328.73 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:28:05] latency=328.87 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:28:06] latency=380.41 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:28:08] latency=1443.82 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:28:09] latency=1439.88 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:28:11] latency=1436.18 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 1 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  307500   bandwidth                5888.0      22555.2      22555.2          0.0
+
+  [ACTION] whitelisted app present on node 2, handling aggressors...
+  [PROBE] node 3 latency = 321.13 ns
+  [ACTION] migrating aggressor bandwidth(307500) to free CXL node 3 (lat 321.13 ns)
+  [MIGRATE] migratepages 307500 2 -> 3
+[05:29:02] latency=320.74 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:29:04] latency=320.65 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:29:05] latency=320.79 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:29:07] latency=320.72 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:29:08] latency=319.72 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:29:10] latency=319.67 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:29:11] latency=319.42 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:29:13] latency=319.87 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:29:14] latency=318.19 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:29:16] latency=320.42 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:29:17] latency=328.22 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:29:19] latency=328.08 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:29:20] latency=328.52 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:29:22] latency=1486.33 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:29:23] latency=1479.68 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:29:25] latency=1479.93 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 1 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  307779   bandwidth                6144.0      22505.9      22508.8          0.0
+
+  [ACTION] whitelisted app present on node 2, handling aggressors...
+  [PROBE] node 3 latency = 320.99 ns
+  [ACTION] migrating aggressor bandwidth(307779) to free CXL node 3 (lat 320.99 ns)
+  [MIGRATE] migratepages 307779 2 -> 3
+[05:30:19] latency=320.78 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:30:21] latency=320.29 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:30:22] latency=319.29 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:30:24] latency=320.41 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:30:25] latency=319.03 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:30:27] latency=320.75 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:30:28] latency=318.32 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:30:30] latency=319.39 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:30:32] latency=324.23 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:30:33] latency=328.80 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:30:35] latency=328.79 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:30:36] latency=1426.23 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:30:38] latency=1564.54 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:30:39] latency=1558.23 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 1 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  307874   bandwidth                6400.0      22533.9      22534.2          0.0
+
+  [ACTION] no whitelisted app on node 2, no action needed
+[05:30:44] latency=1545.24 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:30:45] latency=1543.63 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:30:47] latency=1542.32 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 2 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  307874   bandwidth                6400.0      22491.6      22489.4          0.0
+  307914   latency                     2.0         46.8          5.4          0.0 [WL]
+
+  [ACTION] whitelisted app present on node 2, handling aggressors...
+  [PROBE] node 3 latency = 320.83 ns
+  [ACTION] migrating aggressor bandwidth(307874) to free CXL node 3 (lat 320.83 ns)
+  [MIGRATE] migratepages 307874 2 -> 3
+[05:31:46] latency=321.04 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:31:47] latency=328.22 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:31:49] latency=328.77 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:31:50] latency=327.93 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:31:52] latency=1625.29 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:31:53] latency=1624.41 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:31:55] latency=1620.10 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 1 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  307955   bandwidth                6656.0      22493.2      22493.8          0.0
+
+  [ACTION] whitelisted app present on node 2, handling aggressors...
+  [PROBE] node 3 latency = 320.58 ns
+  [ACTION] migrating aggressor bandwidth(307955) to free CXL node 3 (lat 320.58 ns)
+  [MIGRATE] migratepages 307955 2 -> 3
+[05:32:57] latency=319.42 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:32:58] latency=320.87 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:33:00] latency=320.93 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:33:01] latency=321.96 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:33:03] latency=328.90 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:33:04] latency=326.79 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:33:06] latency=328.66 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:33:07] latency=1683.75 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:33:09] latency=1676.14 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:33:11] latency=1680.83 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 1 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  308040   bandwidth                6912.0      22531.6      22511.9          0.0
+
+  [ACTION] whitelisted app present on node 2, handling aggressors...
+  [PROBE] node 3 latency = 320.91 ns
+  [ACTION] migrating aggressor bandwidth(308040) to free CXL node 3 (lat 320.91 ns)
+  [MIGRATE] migratepages 308040 2 -> 3
+[05:34:15] latency=320.70 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:34:16] latency=320.75 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:34:18] latency=328.80 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:34:19] latency=328.16 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:34:21] latency=328.31 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:34:22] latency=1730.28 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:34:24] latency=1729.21 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:34:25] latency=1723.35 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 1 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  308119   bandwidth                7168.0      22517.1      22520.1          0.0
+
+  [ACTION] whitelisted app present on node 2, handling aggressors...
+  [PROBE] node 3 latency = 320.96 ns
+  [ACTION] migrating aggressor bandwidth(308119) to free CXL node 3 (lat 320.96 ns)
+  [MIGRATE] migratepages 308119 2 -> 3
+[05:35:33] latency=328.57 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:35:35] latency=328.51 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:35:36] latency=328.64 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:35:38] latency=650.15 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:35:39] latency=1785.29 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:35:41] latency=1775.26 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 1 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  308239   bandwidth                7424.0      22513.1      22514.0          0.0
+
+  [ACTION] whitelisted app present on node 2, handling aggressors...
+  [PROBE] node 3 latency = 320.91 ns
+  [ACTION] migrating aggressor bandwidth(308239) to free CXL node 3 (lat 320.91 ns)
+  [MIGRATE] migratepages 308239 2 -> 3
+[05:36:49] latency=328.55 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:36:51] latency=327.82 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:36:52] latency=327.21 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:36:54] latency=910.15 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:36:55] latency=1819.45 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:36:57] latency=1817.90 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 1 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  308314   bandwidth                7680.0      22534.4      22536.8          0.0
+
+  [ACTION] whitelisted app present on node 2, handling aggressors...
+  [PROBE] node 3 latency = 321.44 ns
+  [ACTION] migrating aggressor bandwidth(308314) to free CXL node 3 (lat 321.44 ns)
+  [MIGRATE] migratepages 308314 2 -> 3
+[05:38:05] latency=378.47 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:38:07] latency=363.77 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:38:08] latency=331.46 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:38:10] latency=334.66 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:38:12] latency=337.95 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:38:13] latency=1852.91 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:38:15] latency=1863.84 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:38:16] latency=1855.38 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 2 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  308389   bandwidth                7936.0      22515.9      22470.4          0.0
+  308445   latency                     2.0         37.8          5.4          0.0 [WL]
+
+  [ACTION] whitelisted app present on node 2, handling aggressors...
+  [PROBE] node 3 latency = 321.90 ns
+  [ACTION] migrating aggressor bandwidth(308389) to free CXL node 3 (lat 321.90 ns)
+  [MIGRATE] migratepages 308389 2 -> 3
+[05:39:24] latency=351.53 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:39:26] latency=349.01 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:39:27] latency=342.92 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:39:29] latency=361.24 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:39:30] latency=349.39 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+[05:39:32] latency=1877.21 ns (idle=331.99, threshold=497.99)  [streak 1/3] reason=latency
+[05:39:33] latency=1872.32 ns (idle=331.99, threshold=497.99)  [streak 2/3] reason=latency
+[05:39:35] latency=1872.25 ns (idle=331.99, threshold=497.99)  [streak 3/3] reason=latency
+  Found 2 PIDs on node 2, measuring bandwidth (1s)...
+
+  PID      COMM                   NODE2_MB     MBT_MB/s     MBL_MB/s  REMOTE_MB/s
+  ----------------------------------------------------------------------------
+  308479   bandwidth                8192.0      22545.6      22484.1          0.0
+  308525   latency                     2.0         35.2          4.2          0.0 [WL]
+
+  [ACTION] whitelisted app present on node 2, handling aggressors...
+  [PROBE] node 3 latency = 321.92 ns
+  [ACTION] migrating aggressor bandwidth(308479) to free CXL node 3 (lat 321.92 ns)
+  [MIGRATE] migratepages 308479 2 -> 3
+[05:40:43] latency=331.35 ns (idle=331.99, threshold=497.99)  [streak 0/3]
+  [MBA] restoring mbaCtrl unlimited mode
+  [MBA] setting COS1 to unlimited
+[*] Stopped.

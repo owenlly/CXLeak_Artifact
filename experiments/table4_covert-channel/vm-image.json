@@ -1,0 +1,6 @@
+{
+  "file": ".cache/ubuntu-22.04-base.qcow2",
+  "sha256": "2cbbe814d84c9dc7d749ea0afda924d9e26f771a3f824b48f33cf3a438a21f4b",
+  "bytes": 691721216,
+  "description": "Original Ubuntu 22.04 cloud base image used for the Titan experiment; no author VM disks."
+}

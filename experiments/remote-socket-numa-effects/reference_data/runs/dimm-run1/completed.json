@@ -1,0 +1,8 @@
+{
+  "completed_utc": "2026-12-01T07:47:34.570594+00:00",
+  "elapsed_seconds": 743.2105795799998,
+  "devices": [
+    "dimm"
+  ],
+  "configurations_verified_against_paper_logs": 32
+}

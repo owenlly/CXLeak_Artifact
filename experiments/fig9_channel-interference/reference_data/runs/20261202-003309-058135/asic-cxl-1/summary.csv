@@ -1,0 +1,18 @@
+batch2_threads,batch1_bw_MBps,batch2_bw_MBps,total_bw_MBps,summary_line,log_file
+0,19852.80,0.00,19852.80,"SUMMARY: batch1_threads=16, batch1_channel=0, batch1_bw=19852.80 MB/s, batch2_threads=0, batch2_channel=1, batch2_bw=0.00 MB/s, total_bw=19852.80 MB/s",logs/batch2_threads_0.log
+1,18355.20,4256.00,22611.20,"SUMMARY: batch1_threads=16, batch1_channel=0, batch1_bw=18355.20 MB/s, batch2_threads=1, batch2_channel=1, batch2_bw=4256.00 MB/s, total_bw=22611.20 MB/s",logs/batch2_threads_1.log
+2,15763.20,7379.20,23142.40,"SUMMARY: batch1_threads=16, batch1_channel=0, batch1_bw=15763.20 MB/s, batch2_threads=2, batch2_channel=1, batch2_bw=7379.20 MB/s, total_bw=23142.40 MB/s",logs/batch2_threads_2.log
+3,13920.00,9273.60,23193.60,"SUMMARY: batch1_threads=16, batch1_channel=0, batch1_bw=13920.00 MB/s, batch2_threads=3, batch2_channel=1, batch2_bw=9273.60 MB/s, total_bw=23193.60 MB/s",logs/batch2_threads_3.log
+4,12742.40,10847.99,23590.39,"SUMMARY: batch1_threads=16, batch1_channel=0, batch1_bw=12742.40 MB/s, batch2_threads=4, batch2_channel=1, batch2_bw=10847.99 MB/s, total_bw=23590.39 MB/s",logs/batch2_threads_4.log
+5,12032.00,11635.19,23667.19,"SUMMARY: batch1_threads=16, batch1_channel=0, batch1_bw=12032.00 MB/s, batch2_threads=5, batch2_channel=1, batch2_bw=11635.19 MB/s, total_bw=23667.19 MB/s",logs/batch2_threads_5.log
+6,11904.00,11635.19,23539.19,"SUMMARY: batch1_threads=16, batch1_channel=0, batch1_bw=11904.00 MB/s, batch2_threads=6, batch2_channel=1, batch2_bw=11635.19 MB/s, total_bw=23539.19 MB/s",logs/batch2_threads_6.log
+7,11788.80,11743.99,23532.79,"SUMMARY: batch1_threads=16, batch1_channel=0, batch1_bw=11788.80 MB/s, batch2_threads=7, batch2_channel=1, batch2_bw=11743.99 MB/s, total_bw=23532.79 MB/s",logs/batch2_threads_7.log
+8,11737.60,11660.79,23398.39,"SUMMARY: batch1_threads=16, batch1_channel=0, batch1_bw=11737.60 MB/s, batch2_threads=8, batch2_channel=1, batch2_bw=11660.79 MB/s, total_bw=23398.39 MB/s",logs/batch2_threads_8.log
+9,11705.60,11641.59,23347.19,"SUMMARY: batch1_threads=16, batch1_channel=0, batch1_bw=11705.60 MB/s, batch2_threads=9, batch2_channel=1, batch2_bw=11641.59 MB/s, total_bw=23347.19 MB/s",logs/batch2_threads_9.log
+10,11712.00,11596.79,23308.79,"SUMMARY: batch1_threads=16, batch1_channel=0, batch1_bw=11712.00 MB/s, batch2_threads=10, batch2_channel=1, batch2_bw=11596.79 MB/s, total_bw=23308.79 MB/s",logs/batch2_threads_10.log
+11,11654.40,11647.99,23302.39,"SUMMARY: batch1_threads=16, batch1_channel=0, batch1_bw=11654.40 MB/s, batch2_threads=11, batch2_channel=1, batch2_bw=11647.99 MB/s, total_bw=23302.39 MB/s",logs/batch2_threads_11.log
+12,11641.60,11596.79,23238.39,"SUMMARY: batch1_threads=16, batch1_channel=0, batch1_bw=11641.60 MB/s, batch2_threads=12, batch2_channel=1, batch2_bw=11596.79 MB/s, total_bw=23238.39 MB/s",logs/batch2_threads_12.log
+13,11641.60,11564.79,23206.39,"SUMMARY: batch1_threads=16, batch1_channel=0, batch1_bw=11641.60 MB/s, batch2_threads=13, batch2_channel=1, batch2_bw=11564.79 MB/s, total_bw=23206.39 MB/s",logs/batch2_threads_13.log
+14,11692.80,11782.39,23475.19,"SUMMARY: batch1_threads=16, batch1_channel=0, batch1_bw=11692.80 MB/s, batch2_threads=14, batch2_channel=1, batch2_bw=11782.39 MB/s, total_bw=23475.19 MB/s",logs/batch2_threads_14.log
+15,11609.60,11423.99,23033.59,"SUMMARY: batch1_threads=16, batch1_channel=0, batch1_bw=11609.60 MB/s, batch2_threads=15, batch2_channel=1, batch2_bw=11423.99 MB/s, total_bw=23033.59 MB/s",logs/batch2_threads_15.log
+16,11513.60,11622.39,23135.99,"SUMMARY: batch1_threads=16, batch1_channel=0, batch1_bw=11513.60 MB/s, batch2_threads=16, batch2_channel=1, batch2_bw=11622.39 MB/s, total_bw=23135.99 MB/s",logs/batch2_threads_16.log

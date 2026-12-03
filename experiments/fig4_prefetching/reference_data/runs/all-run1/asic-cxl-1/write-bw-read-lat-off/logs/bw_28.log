@@ -1,0 +1,65 @@
+=== Bandwidth-Latency Test Configuration ===
+  Bandwidth threads  : 28
+  Latency core       : 32
+  Bandwidth cores    : 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28
+  Latency NUMA node  : 2
+  Bandwidth NUMA node: 2
+  Latency stride     : 64 bytes
+  Bandwidth stride   : 64 bytes
+  Latency msleep     : 0 ms
+  Bandwidth msleep   : 0 ms
+  Latency channel    : 0 (ignored, stride < 128)
+  Bandwidth channel  : 0 (ignored, stride < 128)
+  Latency pattern    : sequential
+  Bandwidth pattern  : sequential
+  BW seq unroll      : 16
+  BW chase lanes     : 1
+  Latency R/W mode   : read
+  Bandwidth R/W mode : write
+  Latency p95/p99    : disabled
+  Latency ISA path   : AVX disabled (scalar 64-bit load/store)
+  Bandwidth ISA path : AVX disabled (scalar 64-bit load/store)
+  Buffer size/thread : 256 MB
+  Latency chain len  : 4194304
+  Bandwidth chain len: 4194304
+  Duration           : 20 s
+============================================
+
+
+Starting test...
+
+
+=== Results ===
+  Latency (avg)       : 1489.24 ns  (total accesses: 4194304)
+  BW thread  0 (core   1, mode write  ): 358.40 MB/s  (7168.00 MB total)
+  BW thread  1 (core   2, mode write  ): 358.40 MB/s  (7168.00 MB total)
+  BW thread  2 (core   3, mode write  ): 371.20 MB/s  (7424.00 MB total)
+  BW thread  3 (core   4, mode write  ): 358.40 MB/s  (7168.00 MB total)
+  BW thread  4 (core   5, mode write  ): 371.20 MB/s  (7424.00 MB total)
+  BW thread  5 (core   6, mode write  ): 371.20 MB/s  (7424.00 MB total)
+  BW thread  6 (core   7, mode write  ): 358.40 MB/s  (7168.00 MB total)
+  BW thread  7 (core   8, mode write  ): 358.40 MB/s  (7168.00 MB total)
+  BW thread  8 (core   9, mode write  ): 358.40 MB/s  (7168.00 MB total)
+  BW thread  9 (core  10, mode write  ): 358.40 MB/s  (7168.00 MB total)
+  BW thread 10 (core  11, mode write  ): 371.20 MB/s  (7424.00 MB total)
+  BW thread 11 (core  12, mode write  ): 371.20 MB/s  (7424.00 MB total)
+  BW thread 12 (core  13, mode write  ): 358.40 MB/s  (7168.00 MB total)
+  BW thread 13 (core  14, mode write  ): 358.40 MB/s  (7168.00 MB total)
+  BW thread 14 (core  15, mode write  ): 371.20 MB/s  (7424.00 MB total)
+  BW thread 15 (core  16, mode write  ): 358.40 MB/s  (7168.00 MB total)
+  BW thread 16 (core  17, mode write  ): 358.40 MB/s  (7168.00 MB total)
+  BW thread 17 (core  18, mode write  ): 358.40 MB/s  (7168.00 MB total)
+  BW thread 18 (core  19, mode write  ): 358.40 MB/s  (7168.00 MB total)
+  BW thread 19 (core  20, mode write  ): 358.40 MB/s  (7168.00 MB total)
+  BW thread 20 (core  21, mode write  ): 358.40 MB/s  (7168.00 MB total)
+  BW thread 21 (core  22, mode write  ): 358.40 MB/s  (7168.00 MB total)
+  BW thread 22 (core  23, mode write  ): 358.40 MB/s  (7168.00 MB total)
+  BW thread 23 (core  24, mode write  ): 358.40 MB/s  (7168.00 MB total)
+  BW thread 24 (core  25, mode write  ): 358.40 MB/s  (7168.00 MB total)
+  BW thread 25 (core  26, mode write  ): 358.40 MB/s  (7168.00 MB total)
+  BW thread 26 (core  27, mode write  ): 358.40 MB/s  (7168.00 MB total)
+  BW thread 27 (core  28, mode write  ): 358.40 MB/s  (7168.00 MB total)
+  BW total             : 10112.00 MB/s  (202240.00 MB total)
+================
+
+SUMMARY: bw_threads=28, latency=1489.24 ns, bandwidth=10112.00 MB/s

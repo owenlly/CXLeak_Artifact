@@ -1,0 +1,11 @@
+{
+  "completed_utc": "2026-12-01T20:23:30.787613+00:00",
+  "elapsed_seconds": 777.2578833369989,
+  "scopes": [
+    "cpu"
+  ],
+  "devices": [
+    "asic-cxl-1"
+  ],
+  "configurations_verified_against_paper_logs": 32
+}

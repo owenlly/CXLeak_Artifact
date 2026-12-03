@@ -1,0 +1,26 @@
+{
+  "model": "XGBoost",
+  "training_samples": 8000,
+  "parameters": {
+    "n_estimators": 100,
+    "learning_rate": 0.05,
+    "max_depth": 7,
+    "random_state": 42,
+    "n_jobs": 16
+  },
+  "serialization": "XGBoost native Booster UBJSON",
+  "versions": {
+    "xgboost": "3.1.2",
+    "numpy": "2.1.3",
+    "scikit-learn": "1.8.0"
+  },
+  "model_origin": "retrained-by-artifact-author",
+  "input_sha256": {
+    "reference_data/asic-cxl-2/classes.json": "50fba490babc1a7041b95ef8ed2f009847d99e596dbebdb26549851bba13d2d3",
+    "reference_data/asic-cxl-2/numpy/xgboost/X_train.npy": "30afb1d43b52c81fb00d6d985a5609d47d8e3038be78c5b7e5c3cc0fa7f48762",
+    "reference_data/asic-cxl-2/numpy/xgboost/indices_train.npy": "eabace4ff243c3b60cf369067d92e29961ab37d798cd08923ada2df6df4da1e4",
+    "reference_data/asic-cxl-2/numpy/xgboost/y_train.npy": "e2a6ffa1ff84a236ccda137d1335e4a53ebfde07872a75b547a4af309f9bf972"
+  },
+  "checkpoint_sha256": "955f29028b5dc9688483fe464c6d84adf457bd590cf8302b8ab447a83f1fd301",
+  "elapsed_seconds": 4.731687026996951
+}

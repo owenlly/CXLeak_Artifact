@@ -1,0 +1,51 @@
+=== Bandwidth-Latency Test Configuration ===
+  Bandwidth threads  : 10
+  Latency core       : 32
+  Bandwidth cores    : 1,2,3,4,5,6,7,8,9,10
+  Latency NUMA node  : 2
+  Bandwidth NUMA node: 2
+  Latency stride     : 128 bytes
+  Bandwidth stride   : 128 bytes
+  Latency msleep     : 0 ms
+  Bandwidth msleep   : 0 ms
+  Latency channel    : 0 (active)
+  Bandwidth channel  : 0 (active)
+  Latency pattern    : sequential
+  Bandwidth pattern  : sequential
+  BW seq unroll      : 64
+  BW chase lanes     : 1
+  Latency R/W mode   : read
+  Bandwidth R/W mode : read
+  Latency p95/p99    : enabled
+  Latency ISA path   : AVX disabled (scalar 64-bit load/store)
+  Bandwidth ISA path : AVX disabled (scalar 64-bit load/store)
+  Buffer size/thread : 256 MB
+  Latency chain len  : 2097152
+  Bandwidth chain len: 2097152
+  Duration           : 20 s
+============================================
+
+
+Starting test...
+
+
+=== Results ===
+  Latency (avg)       : 808.11 ns  (total accesses: 8388608)
+  Latency (p90)       : 1013.38 ns
+  Latency (p95)       : 1141.95 ns
+  Latency (p99)       : 1246.72 ns
+  BW thread  0 (core   1, mode read   ): 2144.00 MB/s  (42880.00 MB total)
+  BW thread  1 (core   2, mode read   ): 2169.60 MB/s  (43392.00 MB total)
+  BW thread  2 (core   3, mode read   ): 2252.80 MB/s  (45056.00 MB total)
+  BW thread  3 (core   4, mode read   ): 2163.20 MB/s  (43264.00 MB total)
+  BW thread  4 (core   5, mode read   ): 2240.00 MB/s  (44800.00 MB total)
+  BW thread  5 (core   6, mode read   ): 2176.00 MB/s  (43520.00 MB total)
+  BW thread  6 (core   7, mode read   ): 2240.00 MB/s  (44800.00 MB total)
+  BW thread  7 (core   8, mode read   ): 2163.20 MB/s  (43264.00 MB total)
+  BW thread  8 (core   9, mode read   ): 2156.80 MB/s  (43136.00 MB total)
+  BW thread  9 (core  10, mode read   ): 2156.80 MB/s  (43136.00 MB total)
+  BW total             : 21862.40 MB/s  (437248.00 MB total)
+================
+
+SUMMARY: bw_threads=10, latency=808.11 ns, bandwidth=21862.40 MB/s
+LATENCY_STATS: avg=808.11 ns, p90=1013.38 ns, p95=1141.95 ns, p99=1246.72 ns, accesses=8388608

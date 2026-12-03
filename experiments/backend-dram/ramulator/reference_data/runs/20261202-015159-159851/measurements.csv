@@ -1,0 +1,3 @@
+scope,mapping,latency_cycles,latency_ns,bandwidth_gbs,memory_system_cycles,scheduled_reads,scheduled_writes
+page-migration,linear,1092.1237571080994,682.5773481925621,11.809517418023832,11098073,639939,639972
+page-migration,xor,1049.3715704566266,655.8572315353916,13.591101285223353,9643460,639954,639980

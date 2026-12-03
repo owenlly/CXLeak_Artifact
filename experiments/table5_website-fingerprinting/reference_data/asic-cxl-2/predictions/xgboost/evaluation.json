@@ -1,0 +1,18 @@
+{
+  "kind": "evaluation-of-author-rebuilt-checkpoint",
+  "device": "asic-cxl-2",
+  "scope": "xgboost",
+  "training": false,
+  "test_samples": 2000,
+  "source_checkpoint_sha256": "955f29028b5dc9688483fe464c6d84adf457bd590cf8302b8ab447a83f1fd301",
+  "metrics": {
+    "device": "ASIC-CXL-2",
+    "model": "XGBoost",
+    "test_samples": 2000,
+    "top1_accuracy_pct": 76.44999999999999,
+    "top3_accuracy_pct": 93.65,
+    "f1_weighted_pct": 76.41828109319144,
+    "f1_macro_pct": 76.25009183712177,
+    "elapsed_seconds": 1.34723346499959
+  }
+}

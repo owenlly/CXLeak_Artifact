@@ -1,0 +1,10 @@
+perf stat -x \; -e unc_m2p_rxc_inserts.all -a -- /tmp/tmppbif5_b5/benchmark/cxl_io_test --bdf 0000:16:00.0 --bar-latency 0 0x0 4 --lat-core 0 --lat-duration 0 
+perf stat -x \; -e unc_cxlcm_rxc_pack_buf_inserts.mem_data -a -- /tmp/tmppbif5_b5/benchmark/cxl_io_test --bdf 0000:16:00.0 --bar-latency 0 0x0 4 --lat-core 0 --lat-duration 0 
+perf stat -x \; -e unc_m2p_rxc_inserts.all -a -- /tmp/tmppbif5_b5/benchmark/cxl_io_test --bdf 0000:16:00.0 --bar-latency 0 0x0 4 --lat-core 0 --lat-duration 5 
+perf stat -x \; -e unc_cxlcm_rxc_pack_buf_inserts.mem_data -a -- /tmp/tmppbif5_b5/benchmark/cxl_io_test --bdf 0000:16:00.0 --bar-latency 0 0x0 4 --lat-core 0 --lat-duration 5 
+perf stat -x \; -e unc_m2p_rxc_inserts.all -a -- /tmp/tmppbif5_b5/benchmark/cxl_io_test --bdf 0000:16:00.0 --bar-latency 0 0x0 4 --lat-core 0 --lat-duration 10 
+perf stat -x \; -e unc_cxlcm_rxc_pack_buf_inserts.mem_data -a -- /tmp/tmppbif5_b5/benchmark/cxl_io_test --bdf 0000:16:00.0 --bar-latency 0 0x0 4 --lat-core 0 --lat-duration 10 
+perf stat -x \; -e unc_m2p_rxc_inserts.all -a -- /tmp/tmppbif5_b5/benchmark/cxl_io_test --bdf 0000:16:00.0 --bar-latency 0 0x0 4 --lat-core 0 --lat-duration 15 
+perf stat -x \; -e unc_cxlcm_rxc_pack_buf_inserts.mem_data -a -- /tmp/tmppbif5_b5/benchmark/cxl_io_test --bdf 0000:16:00.0 --bar-latency 0 0x0 4 --lat-core 0 --lat-duration 15 
+perf stat -x \; -e unc_m2p_rxc_inserts.all -a -- /tmp/tmppbif5_b5/benchmark/cxl_io_test --bdf 0000:16:00.0 --bar-latency 0 0x0 4 --lat-core 0 --lat-duration 20 
+perf stat -x \; -e unc_cxlcm_rxc_pack_buf_inserts.mem_data -a -- /tmp/tmppbif5_b5/benchmark/cxl_io_test --bdf 0000:16:00.0 --bar-latency 0 0x0 4 --lat-core 0 --lat-duration 20 

@@ -1,0 +1,55 @@
+{
+  "hostname": "titan",
+  "kernel": "6.12.19cxleak",
+  "scopes": [
+    "page-migration"
+  ],
+  "started_utc": "2026-12-02T01:51:59.180525+00:00",
+  "simulation": true,
+  "build": {
+    "simulator_commit": "0a94bef953ba33f049c6eb15fd49064d0222a01b",
+    "dependencies": {
+      "yaml-cpp": "0579ae3d976091d7d664aa9d2527e0d0cff25763",
+      "spdlog": "ad0e89cbfb4d0c1ce4d097e134eb7be67baebb36",
+      "argparse": "997da9255618311d1fcb0135ce86022729d1f1cb"
+    },
+    "binary_sha256": {
+      "ramulator2": "36f04029665b95debc0e777d9903c3c0d390b5d02374abdb2dd66737019d639a",
+      "libramulator.so": "43a97390c1be92c534902a97df4e667581b7cfdf2ea1e2c8f1d4e728bc83c2af"
+    },
+    "compiler": "g++ (Ubuntu 11.5.0-1ubuntu1~24.04.1) 11.5.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+    "cmake": "cmake version 3.28.3\n\nCMake suite maintained and supported by Kitware (kitware.com/cmake).",
+    "elapsed_seconds": 7.635615532999509,
+    "built_utc": "2026-12-02T01:49:35.882864+00:00"
+  },
+  "simulator": {
+    "repository": "https://github.com/owenlly/ramulator2.git",
+    "branch": "cxleak-ae",
+    "commit": "0a94bef953ba33f049c6eb15fd49064d0222a01b",
+    "dependencies": {
+      "yaml-cpp": "0579ae3d976091d7d664aa9d2527e0d0cff25763",
+      "spdlog": "ad0e89cbfb4d0c1ce4d097e134eb7be67baebb36",
+      "argparse": "997da9255618311d1fcb0135ce86022729d1f1cb"
+    }
+  },
+  "traces": {
+    "page-migration": {
+      "path": "/home/luyi/research/CXLeak_Artifact/experiments/backend-dram/ramulator/benchmark/ramulator2/experiments/mapping_compare/traces/page_migration/ls_page_migration_4k_batch8.trace",
+      "sha256": "d094d08b0cb4dea0746e675641ea33184458f2191a83193d42492b819d9973f5"
+    }
+  },
+  "parameters": {
+    "page-migration": {
+      "group": "page_migration",
+      "stem": "ls_page_migration_4k_batch8",
+      "trace": "ls_page_migration_4k_batch8.trace",
+      "reads": 640000,
+      "writes": 640000
+    }
+  },
+  "runner_sha256": {
+    "run.py": "92bd0afe83d1244455461f1be813a530ebec590e6f2265b20bf02eb8b89b861c",
+    "plot.py": "1bc375252e4d47573feb59db7a87caebc2160efd877f4415a9a7b9237ee7777d",
+    "model.py": "1cc2c56888371716651cf085569b48a244929ad05730717385037e9d666a0b3d"
+  }
+}

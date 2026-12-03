@@ -1,0 +1,9 @@
+{
+  "created_utc": "2026-12-02T22:40:26.431477+00:00",
+  "results": {
+    "dimm": "reference_data/runs/dimm-run1",
+    "asic-cxl-1": "reference_data/runs/asic-cxl-1-run1",
+    "asic-cxl-2": "reference_data/runs/asic-cxl-2-run1"
+  },
+  "reference_paths_relative_to": "experiment_directory"
+}

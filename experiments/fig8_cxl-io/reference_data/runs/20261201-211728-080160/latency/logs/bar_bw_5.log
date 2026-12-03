@@ -1,0 +1,28 @@
+=== CXL IO + MEM Test Configuration ===
+  Latency mode       : bar
+  Latency target     : bar0[0] (4B)
+  BDF                : 0000:16:00.0
+  Latency core       : 32
+  Latency duration   : 10 s
+  BW duration        : 20 s
+  Bandwidth cores    : 1,2,3,4,5
+  Bandwidth node     : 2
+  Bandwidth stride   : 64 bytes
+  Bandwidth pattern  : sequential
+  Bandwidth R/W mode : read
+  Bandwidth msleep   : 0 ms
+  Bandwidth channel  : 0 (ignored, stride < 128)
+  Buffer size/thread : 256 MB
+========================================
+
+=== Results ===
+  Latency (avg)      : 45310 cycles  (accesses: 456411)
+  Latency (min)      : 34616 cycles
+  Latency (max)      : 8266546 cycles
+  BW thread  0 (core   1, mode read       ): 3803.22 MB/s  (76064.41 MB total)
+  BW thread  1 (core   2, mode read       ): 3844.16 MB/s  (76883.14 MB total)
+  BW thread  2 (core   3, mode read       ): 3908.72 MB/s  (78174.34 MB total)
+  BW thread  3 (core   4, mode read       ): 3856.98 MB/s  (77139.56 MB total)
+  BW thread  4 (core   5, mode read       ): 3898.08 MB/s  (77961.56 MB total)
+  BW total           : 19311.15 MB/s
+================

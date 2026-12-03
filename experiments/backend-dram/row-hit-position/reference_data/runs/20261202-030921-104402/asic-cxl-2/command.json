@@ -1,0 +1,23 @@
+[
+  "/tmp/tmpdoya_aej/benchmark/row_hit",
+  "--out",
+  "/home/luyi/research/CXLeak_Artifact/experiments/backend-dram/row-hit-position/results/20261202-030921-104402/asic-cxl-2",
+  "--pairs",
+  "100",
+  "--repeats",
+  "2000",
+  "--node",
+  "4",
+  "--cpu",
+  "32",
+  "--region-start",
+  "689342251008",
+  "--region-end",
+  "964220157952",
+  "--max-gib",
+  "240",
+  "--row-bit",
+  "22",
+  "--column-bit",
+  "10"
+]

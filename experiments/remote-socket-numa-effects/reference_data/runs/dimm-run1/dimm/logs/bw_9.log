@@ -1,0 +1,46 @@
+=== Bandwidth-Latency Test Configuration ===
+  Bandwidth threads  : 9
+  Latency core       : 32
+  Bandwidth cores    : 33,34,35,36,37,38,39,40,41
+  Latency NUMA node  : 0
+  Bandwidth NUMA node: 0
+  Latency stride     : 64 bytes
+  Bandwidth stride   : 64 bytes
+  Latency msleep     : 0 ms
+  Bandwidth msleep   : 0 ms
+  Latency channel    : 0 (ignored, stride < 128)
+  Bandwidth channel  : 0 (ignored, stride < 128)
+  Latency pattern    : sequential
+  Bandwidth pattern  : sequential
+  BW seq unroll      : 16
+  BW chase lanes     : 1
+  Latency R/W mode   : read
+  Bandwidth R/W mode : read
+  Latency p95/p99    : disabled
+  Latency ISA path   : AVX disabled (scalar 64-bit load/store)
+  Bandwidth ISA path : AVX disabled (scalar 64-bit load/store)
+  Buffer size/thread : 256 MB
+  Latency chain len  : 4194304
+  Bandwidth chain len: 4194304
+  Duration           : 20 s
+============================================
+
+
+Starting test...
+
+
+=== Results ===
+  Latency (avg)       : 293.60 ns  (total accesses: 16777216)
+  BW thread  0 (core  33, mode read   ): 7283.20 MB/s  (145664.00 MB total)
+  BW thread  1 (core  34, mode read   ): 7244.80 MB/s  (144896.00 MB total)
+  BW thread  2 (core  35, mode read   ): 7244.80 MB/s  (144896.00 MB total)
+  BW thread  3 (core  36, mode read   ): 7449.60 MB/s  (148992.00 MB total)
+  BW thread  4 (core  37, mode read   ): 7372.80 MB/s  (147456.00 MB total)
+  BW thread  5 (core  38, mode read   ): 7219.20 MB/s  (144384.00 MB total)
+  BW thread  6 (core  39, mode read   ): 7244.80 MB/s  (144896.00 MB total)
+  BW thread  7 (core  40, mode read   ): 7219.20 MB/s  (144384.00 MB total)
+  BW thread  8 (core  41, mode read   ): 7270.40 MB/s  (145408.00 MB total)
+  BW total             : 65548.80 MB/s  (1310976.00 MB total)
+================
+
+SUMMARY: bw_threads=9, latency=293.60 ns, bandwidth=65548.80 MB/s

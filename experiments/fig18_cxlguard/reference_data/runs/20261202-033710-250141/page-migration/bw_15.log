@@ -1,0 +1,48 @@
+=== Bandwidth Test Configuration ===
+  Threads          : 15
+  NUMA node        : 2
+  Cores            : 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14
+  Stride           : 64 bytes
+  Buffer size      : 256 MB/thread
+  Chain length     : 4194304
+  Mem channel      : 0
+  Pattern          : sequential
+  R/W mode         : read
+  Duration         : 70 s
+====================================
+
+PLACEMENT: node=2 pages=65536 verified=1
+PLACEMENT: node=2 pages=65536 verified=1
+PLACEMENT: node=2 pages=65536 verified=1
+PLACEMENT: node=2 pages=65536 verified=1
+PLACEMENT: node=2 pages=65536 verified=1
+PLACEMENT: node=2 pages=65536 verified=1
+PLACEMENT: node=2 pages=65536 verified=1
+PLACEMENT: node=2 pages=65536 verified=1
+PLACEMENT: node=2 pages=65536 verified=1
+PLACEMENT: node=2 pages=65536 verified=1
+PLACEMENT: node=2 pages=65536 verified=1
+PLACEMENT: node=2 pages=65536 verified=1
+PLACEMENT: node=2 pages=65536 verified=1
+PLACEMENT: node=2 pages=65536 verified=1
+PLACEMENT: node=2 pages=65536 verified=1
+=== Results ===
+  Thread  0 (core   0, mode read   ): 2157.71 MB/s  (151040.00 MB total)
+  Thread  1 (core   1, mode read   ): 2033.37 MB/s  (142336.00 MB total)
+  Thread  2 (core   2, mode read   ): 1923.66 MB/s  (134656.00 MB total)
+  Thread  3 (core   3, mode read   ): 1839.54 MB/s  (128768.00 MB total)
+  Thread  4 (core   4, mode read   ): 1770.06 MB/s  (123904.00 MB total)
+  Thread  5 (core   5, mode read   ): 1715.20 MB/s  (120064.00 MB total)
+  Thread  6 (core   6, mode read   ): 1693.26 MB/s  (118528.00 MB total)
+  Thread  7 (core   7, mode read   ): 1689.60 MB/s  (118272.00 MB total)
+  Thread  8 (core   8, mode read   ): 1685.94 MB/s  (118016.00 MB total)
+  Thread  9 (core   9, mode read   ): 1707.89 MB/s  (119552.00 MB total)
+  Thread 10 (core  10, mode read   ): 1737.14 MB/s  (121600.00 MB total)
+  Thread 11 (core  11, mode read   ): 1770.06 MB/s  (123904.00 MB total)
+  Thread 12 (core  12, mode read   ): 1802.97 MB/s  (126208.00 MB total)
+  Thread 13 (core  13, mode read   ): 1828.57 MB/s  (128000.00 MB total)
+  Thread 14 (core  14, mode read   ): 1876.11 MB/s  (131328.00 MB total)
+  Total            : 27231.09 MB/s  (1906176.00 MB)
+================
+
+SUMMARY: threads=15, bandwidth=27231.09 MB/s

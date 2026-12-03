@@ -1,0 +1,22 @@
+{
+  "command": [
+    "/home/luyi/research/CXLeak_Artifact/experiments/backend-dram/ramulator/build/ramulator2",
+    "-f",
+    "/home/luyi/research/CXLeak_Artifact/experiments/backend-dram/ramulator/results/20261202-015159-159851/page-migration/linear.yaml"
+  ],
+  "returncode": 0,
+  "elapsed_seconds": 15.062239985985798,
+  "stats_sha256": "d34760e725dec1a866da97e3d5a37dd1fd48d8db8afd4d186cad334093a82075",
+  "config_sha256": "c929991339b3c94c4b473f94f1e5b32c4899a74dba91a8d23e531d3e874802b7",
+  "trace_sha256": "d094d08b0cb4dea0746e675641ea33184458f2191a83193d42492b819d9973f5",
+  "metrics": {
+    "scope": "page-migration",
+    "mapping": "linear",
+    "latency_cycles": 1092.1237571080994,
+    "latency_ns": 682.5773481925621,
+    "bandwidth_gbs": 11.809517418023832,
+    "memory_system_cycles": 11098073,
+    "scheduled_reads": 639939,
+    "scheduled_writes": 639972
+  }
+}

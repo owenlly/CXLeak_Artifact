@@ -1,0 +1,62 @@
+make: Entering directory '/tmp/tmps77ty8f9/benchmark'
+make: Nothing to be done for 'all'.
+make: Leaving directory '/tmp/tmps77ty8f9/benchmark'
+[INFO] Output directory: /home/luyi/research/CXLeak_Artifact/experiments/cpu-side-cross-device/results/initial-run1/remote-socket/load_4
+[INFO] lat_node=0, bw_node=2, lat_core=32, bw_threads=4-4, duration=20s, buf_size=256MB
+[INFO] lat_pattern=seq, bw_pattern=seq, lat_rw=read, bw_rw=write
+[INFO] bw_seq_unroll=64, bw_chase_lanes=1
+[INFO] lat_percentiles=1
+[INFO] lat_stride=64, bw_stride=128, lat_channel=0, bw_channel=0
+
+[RUN] bw_threads=4
+=== Bandwidth-Latency Test Configuration ===
+  Bandwidth threads  : 4
+  Latency core       : 32
+  Bandwidth cores    : 1,2,3,4
+  Latency NUMA node  : 0
+  Bandwidth NUMA node: 2
+  Latency stride     : 64 bytes
+  Bandwidth stride   : 128 bytes
+  Latency msleep     : 0 ms
+  Bandwidth msleep   : 0 ms
+  Latency channel    : 0 (ignored, stride < 128)
+  Bandwidth channel  : 0 (active)
+  Latency pattern    : sequential
+  Bandwidth pattern  : sequential
+  BW seq unroll      : 64
+  BW chase lanes     : 1
+  Latency R/W mode   : read
+  Bandwidth R/W mode : write
+  Latency p95/p99    : enabled
+  Latency ISA path   : AVX disabled (scalar 64-bit load/store)
+  Bandwidth ISA path : AVX disabled (scalar 64-bit load/store)
+  Buffer size/thread : 256 MB
+  Latency chain len  : 4194304
+  Bandwidth chain len: 2097152
+  Duration           : 20 s
+============================================
+
+
+Starting test...
+
+
+=== Results ===
+  Latency (avg)       : 208.53 ns  (total accesses: 20971520)
+  Latency (p90)       : 222.87 ns
+  Latency (p95)       : 224.77 ns
+  Latency (p99)       : 252.39 ns
+  BW thread  0 (core   1, mode write  ): 1734.40 MB/s  (34688.00 MB total)
+  BW thread  1 (core   2, mode write  ): 1715.20 MB/s  (34304.00 MB total)
+  BW thread  2 (core   3, mode write  ): 1715.20 MB/s  (34304.00 MB total)
+  BW thread  3 (core   4, mode write  ): 1715.20 MB/s  (34304.00 MB total)
+  BW total             : 6880.00 MB/s  (137600.00 MB total)
+================
+
+SUMMARY: bw_threads=4, latency=208.53 ns, bandwidth=6880.00 MB/s
+LATENCY_STATS: avg=208.53 ns, p90=222.87 ns, p95=224.77 ns, p99=252.39 ns, accesses=20971520
+[bw 4] SUMMARY: bw_threads=4, latency=208.53 ns, bandwidth=6880.00 MB/s
+[bw 4] LATENCY_STATS: avg=208.53 ns, p90=222.87 ns, p95=224.77 ns, p99=252.39 ns, accesses=20971520
+
+[DONE] All runs finished.
+[DONE] Summary CSV: /home/luyi/research/CXLeak_Artifact/experiments/cpu-side-cross-device/results/initial-run1/remote-socket/load_4/summary.csv
+[DONE] Summary Markdown: /home/luyi/research/CXLeak_Artifact/experiments/cpu-side-cross-device/results/initial-run1/remote-socket/load_4/summary.md

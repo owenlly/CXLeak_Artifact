@@ -1,0 +1,3 @@
+make: Entering directory '/tmp/tmps77ty8f9/benchmark'
+gcc -O2 -Wall -Wextra -march=native -mavx2 -mavx512f -std=gnu11 -o bandwidth-latency bandwidth-latency.c helpers.c -lpthread -lnuma -lrt
+make: Leaving directory '/tmp/tmps77ty8f9/benchmark'

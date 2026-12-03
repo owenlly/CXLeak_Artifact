@@ -1,0 +1,13 @@
+model,model_label,device,contention,scenario,baseline_tok_s,throughput_tok_s,throughput_slowdown
+llama3-8b,Llama3-8B,CXL,0,No cont.,5.625764,5.625764,1.0
+llama3-8b,Llama3-8B,CXL,1,Intra-machine,5.625764,2.86916,1.9607703996988668
+llama3-8b,Llama3-8B,Pool,1,Cross-machine,5.625764,3.321602,1.6936899724891785
+gemma3-12b,Gemma3-12B,CXL,0,No cont.,3.384967,3.384967,1.0
+gemma3-12b,Gemma3-12B,CXL,1,Intra-machine,3.384967,1.739202,1.9462759357452442
+gemma3-12b,Gemma3-12B,Pool,1,Cross-machine,3.384967,1.988157,1.702565240069069
+mistral-nemo-12b,Mistral-NeMo-12B,CXL,0,No cont.,3.740408,3.740408,1.0
+mistral-nemo-12b,Mistral-NeMo-12B,CXL,1,Intra-machine,3.740408,1.878384,1.9912903857784137
+mistral-nemo-12b,Mistral-NeMo-12B,Pool,1,Cross-machine,3.740408,2.153788,1.7366648899520287
+qwen3-14b,Qwen3-14B,CXL,0,No cont.,3.063035,3.063035,1.0
+qwen3-14b,Qwen3-14B,CXL,1,Intra-machine,3.063035,1.576854,1.9424975298917972
+qwen3-14b,Qwen3-14B,Pool,1,Cross-machine,3.063035,1.841954,1.662926978632474

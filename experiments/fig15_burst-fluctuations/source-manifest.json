@@ -1,0 +1,30 @@
+{
+  "source_repository": "/home/luyi/research/cxl_contention_security",
+  "repository_commit": "0b78dbfed465df48b0b778b271737a6a47ec04e4",
+  "source_directory_status": "Untracked source directory; the file hashes identify the copied versions.",
+  "files": {
+    "benchmark/bandwidth-latency.c": {
+      "source": "bandwidth-latency_burst_drain/bandwidth-latency.c",
+      "sha256": "8a74019a121b535dac1e2d1441e7fa416b55ecaa9ce41436c145cbcb79c83dbf",
+      "bytes": 53992,
+      "source_sha256": "9af499c4198e2b0621ce6bf9e6627a11f8dfc916c9f427452233e0ede4cc5840",
+      "source_bytes": 54050,
+      "changes": "Removed two device-vendor comments; executable code is unchanged."
+    },
+    "benchmark/bandwidth-latency.h": {
+      "source": "bandwidth-latency_burst_drain/bandwidth-latency.h",
+      "sha256": "a24cd1e42a549763fee02ef9a2a6f51d71ab1b8cf8eefedfe3070ce8f17ddf91",
+      "bytes": 4861
+    },
+    "benchmark/helpers.c": {
+      "source": "bandwidth-latency_burst_drain/helpers.c",
+      "sha256": "26aa047f71057a7ec275a263356e756f5a16c04bb0dfacdc521aac828e07506e",
+      "bytes": 9492
+    },
+    "benchmark/Makefile": {
+      "source": "bandwidth-latency_burst_drain/Makefile",
+      "sha256": "1cfde72712050d651c7edcdb733984797105e9790fc0655bb6ad1fd508ee9b33",
+      "bytes": 301
+    }
+  }
+}

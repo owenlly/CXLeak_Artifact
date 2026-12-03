@@ -1,0 +1,43 @@
+=== CXL IO + MEM Test Configuration ===
+  Latency mode       : bar
+  Latency target     : bar0[0] (4B)
+  BDF                : 0000:16:00.0
+  Latency core       : 32
+  Latency duration   : 10 s
+  BW duration        : 20 s
+  Bandwidth cores    : 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20
+  Bandwidth node     : 2
+  Bandwidth stride   : 64 bytes
+  Bandwidth pattern  : sequential
+  Bandwidth R/W mode : read
+  Bandwidth msleep   : 0 ms
+  Bandwidth channel  : 0 (ignored, stride < 128)
+  Buffer size/thread : 256 MB
+========================================
+
+=== Results ===
+  Latency (avg)      : 45634 cycles  (accesses: 453895)
+  Latency (min)      : 34232 cycles
+  Latency (max)      : 8268422 cycles
+  BW thread  0 (core   1, mode read       ): 1165.89 MB/s  (23317.84 MB total)
+  BW thread  1 (core   2, mode read       ): 1134.38 MB/s  (22687.59 MB total)
+  BW thread  2 (core   3, mode read       ): 1137.05 MB/s  (22740.97 MB total)
+  BW thread  3 (core   4, mode read       ): 1137.85 MB/s  (22757.02 MB total)
+  BW thread  4 (core   5, mode read       ): 1137.34 MB/s  (22746.83 MB total)
+  BW thread  5 (core   6, mode read       ): 1139.08 MB/s  (22781.64 MB total)
+  BW thread  6 (core   7, mode read       ): 1143.10 MB/s  (22861.98 MB total)
+  BW thread  7 (core   8, mode read       ): 1129.78 MB/s  (22595.69 MB total)
+  BW thread  8 (core   9, mode read       ): 1127.61 MB/s  (22552.14 MB total)
+  BW thread  9 (core  10, mode read       ): 1133.63 MB/s  (22672.52 MB total)
+  BW thread 10 (core  11, mode read       ): 1141.91 MB/s  (22838.27 MB total)
+  BW thread 11 (core  12, mode read       ): 1139.63 MB/s  (22792.52 MB total)
+  BW thread 12 (core  13, mode read       ): 1136.11 MB/s  (22722.22 MB total)
+  BW thread 13 (core  14, mode read       ): 1143.17 MB/s  (22863.41 MB total)
+  BW thread 14 (core  15, mode read       ): 1141.27 MB/s  (22825.47 MB total)
+  BW thread 15 (core  16, mode read       ): 1141.11 MB/s  (22822.14 MB total)
+  BW thread 16 (core  17, mode read       ): 1143.38 MB/s  (22867.50 MB total)
+  BW thread 17 (core  18, mode read       ): 1145.19 MB/s  (22903.78 MB total)
+  BW thread 18 (core  19, mode read       ): 1137.55 MB/s  (22751.00 MB total)
+  BW thread 19 (core  20, mode read       ): 1140.53 MB/s  (22810.69 MB total)
+  BW total           : 22795.56 MB/s
+================

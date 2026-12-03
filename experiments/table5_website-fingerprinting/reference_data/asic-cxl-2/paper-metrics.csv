@@ -1,0 +1,3 @@
+device,model,top1_accuracy_pct,top3_accuracy_pct,f1_weighted_pct
+ASIC-CXL-2,CNN+BiGRU,92.3,98.9,92.26
+ASIC-CXL-2,XGBoost,76.45,93.65,76.42

@@ -1,0 +1,11 @@
+[INFO] Output directory: /home/luyi/research/CXLeak_Artifact/experiments/cpu-side-cross-device/results/read-run1/remote-socket/load_4
+[INFO] lat_node=0, bw_node=2, lat_core=32, bw_threads=4-4, duration=20s, buf_size=256MB
+[INFO] lat_pattern=seq, bw_pattern=seq, lat_rw=read, bw_rw=read
+[INFO] bw_seq_unroll=64, bw_chase_lanes=1
+[INFO] lat_percentiles=1
+[INFO] lat_stride=64, bw_stride=128, lat_channel=0, bw_channel=0
+
+[RUN] bw_threads=4
+[bw 4] SUMMARY: bw_threads=4, latency=206.78 ns, bandwidth=19097.60 MB/s
+[bw 4] LATENCY_STATS: avg=206.78 ns, p90=220.97 ns, p95=223.82 ns, p99=228.59 ns, accesses=20971520
+

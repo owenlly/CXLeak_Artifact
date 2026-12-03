@@ -1,0 +1,7 @@
+{
+  "created_utc": "2026-12-02T22:40:29.918193+00:00",
+  "results": {
+    "asic-cxl-1": "reference_data/runs/20261202-003309-058135"
+  },
+  "reference_paths_relative_to": "experiment_directory"
+}
