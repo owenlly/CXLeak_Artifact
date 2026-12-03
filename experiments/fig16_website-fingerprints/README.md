@@ -110,8 +110,8 @@ timestamped directory under `plots/`, containing:
 | `plot-inputs.json` | Data sources, display offset and input checksums |
 
 Only outputs applicable to the selected websites are generated. The original
-traces and scripts are in `reference_data/`; the paper PDFs are in
-`reference_plots/`.
+traces and scripts are in `reference_data/`. `reference_plots/` contains the
+combined Figure 16 PDF plus the YouTube and TikTok reference PDFs.
 
 ## Restore after a hard interruption
 

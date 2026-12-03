@@ -1,2 +1,0 @@
-device,model,test_samples,top1_accuracy_pct,top3_accuracy_pct,f1_weighted_pct,f1_macro_pct
-ASIC-CXL-2,CNN+BiGRU,2000,92.30000000000001,98.9,92.2568001178464,92.25680011784638

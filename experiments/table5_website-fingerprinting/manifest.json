@@ -40125,53 +40125,21 @@
       "bytes": 1290361,
       "sha256": "6f1638f281851561552a42a310863ac6a830911b8786d25c8f446d451c724c76"
     },
-    "reference_plots/asic-cxl-1/cnn-bigru/confusion-counts.csv": {
-      "bytes": 6219,
-      "sha256": "4ffb087d7e5be28d77d927af4da109bc9223fdfaceee99d21ce8b9b352e7b82b"
-    },
     "reference_plots/asic-cxl-1/cnn-bigru/confusion-matrix.pdf": {
       "bytes": 26286,
       "sha256": "6f167fbebf54be5f99391f48b3287127a5245c75d89427781529bf6515fa6107"
-    },
-    "reference_plots/asic-cxl-1/cnn-bigru/confusion-matrix.png": {
-      "bytes": 249306,
-      "sha256": "a5a5e8438a86a302d66054045672324ab266e469e9af8872d0087c4543960cec"
-    },
-    "reference_plots/asic-cxl-1/cnn-bigru/table5-asic-cxl-1.csv": {
-      "bytes": 166,
-      "sha256": "08be61d6ee0c65357750da2cb10ae5d8cdebef78eed74137c0ea70cf9e6af49b"
     },
     "reference_plots/asic-cxl-1/cnn-bigru/table5-asic-cxl-1.pdf": {
       "bytes": 12666,
       "sha256": "48b851bdf8d6a39fba4916b4947d92c790373a88e6b5fa8e3e606b31a829d38e"
     },
-    "reference_plots/asic-cxl-1/cnn-bigru/table5-asic-cxl-1.png": {
-      "bytes": 19693,
-      "sha256": "c4d83f5abb47dc51aa25df5fadabb5fa35d67ddea2b3840ffe81958bfc412407"
-    },
-    "reference_plots/asic-cxl-1/xgboost/confusion-counts.csv": {
-      "bytes": 6216,
-      "sha256": "0030853bea4339004fa14dccf488df25bb855d2b482436ae4c18d6467fa3c4c0"
-    },
     "reference_plots/asic-cxl-1/xgboost/confusion-matrix.pdf": {
       "bytes": 49115,
       "sha256": "b29e307ecb9af36411ec6c55e9f80aa93abbe42d9a975543801e094c16ffb2cb"
     },
-    "reference_plots/asic-cxl-1/xgboost/confusion-matrix.png": {
-      "bytes": 255312,
-      "sha256": "3b1d600833bfd01f2afde46844ce899531810a6a0ab606841d0aada1d4f745f6"
-    },
-    "reference_plots/asic-cxl-1/xgboost/table5-asic-cxl-1-xgboost.csv": {
-      "bytes": 178,
-      "sha256": "853af8862dd01d4ca8de28343e600491c0bf2180e16c250778b95fca5fdb70d7"
-    },
     "reference_plots/asic-cxl-1/xgboost/table5-asic-cxl-1-xgboost.pdf": {
       "bytes": 12741,
       "sha256": "d233bbae7b70cdcbcf79b65b81a14ecc0339d08ea5a76174ed8d690331b867fb"
-    },
-    "reference_plots/asic-cxl-1/xgboost/table5-asic-cxl-1-xgboost.png": {
-      "bytes": 21045,
-      "sha256": "3a6eec911ca5e6382efcdd9c5973ae76174f84684386eb050ca31f61280c3043"
     },
     "models/cnn_bigru/asic-cxl-2/model.keras": {
       "bytes": 9277510,

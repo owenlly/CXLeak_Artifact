@@ -30,14 +30,6 @@
       "sha256": "1ca088e06bdf499d8d1ee9bce87eb882897e6401152dbb4bff88dd91b7a108c8",
       "bytes": 166
     },
-    "reference_plots/table4-asic-cxl-1.png": {
-      "sha256": "74bd60dac418623abf24fb7743516e4306802e39e770e0d923910392c49310d5",
-      "bytes": 32655
-    },
-    "reference_plots/table4-asic-cxl-1.csv": {
-      "sha256": "1ca088e06bdf499d8d1ee9bce87eb882897e6401152dbb4bff88dd91b7a108c8",
-      "bytes": 166
-    },
     "reference_plots/table4-asic-cxl-1.pdf": {
       "sha256": "d6a612c41a8c7b0a93b0dd8e4366bb433c82d771944cae13421443ab146efd8a",
       "bytes": 12488
@@ -61,26 +53,6 @@
     "reference_plots/table4-pool-cxl.pdf": {
       "sha256": "b0bff55a0e11b6b6ae53930a976a8b1711b63ddfacee9961f72627372d9d1789",
       "bytes": 11831
-    },
-    "reference_plots/table4-pool-cxl.png": {
-      "sha256": "3dc22e9d3513b7f4311647b22f251eb25797826f3628b3b5d612f106d0b1a735",
-      "bytes": 23401
-    },
-    "reference_plots/table4-pool-cxl.csv": {
-      "sha256": "a3cf3a01ca9fcdc8f59904b23d2304af70b680e71f8fb1e200e43dab4f8821ac",
-      "bytes": 113
-    },
-    "reference_plots/table4-covert-channel.pdf": {
-      "sha256": "297c057069d6971a65aff120d90705ef6993dc4546bbbb7d72adf7f39dbf2ba2",
-      "bytes": 12791
-    },
-    "reference_plots/table4-covert-channel.png": {
-      "sha256": "f3bc375c4066b411fae5ef78961c2872e5f284e05dbb94d2d9a4dffdfd3df69f",
-      "bytes": 41111
-    },
-    "reference_plots/table4-covert-channel.csv": {
-      "sha256": "638b96af496e56b1d2c361f3cb32f7e15d79de1c863c16d09ad784a2b05bebcc",
-      "bytes": 209
     },
     "reference_data/asic-cxl-2/cross-process.log": {
       "sha256": "56a07b7d8d8b5a0aceabff30c479ed5cf6970b750cf9c7df36b88a81168f41ab",
@@ -109,14 +81,6 @@
     "reference_plots/table4-asic-cxl-2.pdf": {
       "bytes": 12622,
       "sha256": "7ee484f3d8bb9b2f476f24fd36b5a9efdc7a9c2d92b07a0fbd9b2f2a885c6f5f"
-    },
-    "reference_plots/table4-asic-cxl-2.png": {
-      "bytes": 33747,
-      "sha256": "67697fe856482ec5bd3b4380ec998156db8eb1f8f5f466b461d0b6256fa3ef1a"
-    },
-    "reference_plots/table4-asic-cxl-2.csv": {
-      "bytes": 158,
-      "sha256": "0d590d4ad8aaec61b3bc1cc92a0f8e3eb4af9a82cd7d8f7b3ea779e2880d0d09"
     },
     "reference_data/asic-cxl-2/table4-asic-cxl-2.csv": {
       "bytes": 158,

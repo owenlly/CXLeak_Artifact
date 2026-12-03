@@ -33,17 +33,9 @@
       "sha256": "7abfe5f9e5e2d63b6a727dba2f7fe79ed3b9730b6b95a1b9762fc8227308291f",
       "bytes": 228328
     },
-    "reference_plots/baidu.com.pdf": {
-      "sha256": "11790158a196af24a017c8272555bffe944bec70b37e07e1db9cdb60f21f0003",
-      "bytes": 33848
-    },
     "reference_plots/fig16-website-fingerprints.pdf": {
       "sha256": "d5187d0d86788ab2535adfa01ef39e21e4d2c570a32f9f0c993f6fd4bc5b5188",
       "bytes": 89088
-    },
-    "reference_plots/google.com.pdf": {
-      "sha256": "b784f79f365786366850201653dec3b949eba0cc73c0bec5ae7a204e3a2490d5",
-      "bytes": 33490
     },
     "reference_plots/tiktok.com.pdf": {
       "sha256": "6b58039caf84bd5f65e54261af6afd4fa9ff29170aea3ed2b8a2126b4ea84dfc",

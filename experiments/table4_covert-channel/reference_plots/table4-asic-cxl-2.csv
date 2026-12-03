@@ -1,3 +1,0 @@
-device,scope,successful_trials,attempts,bandwidth_kbps,error_rate_pct
-ASIC-CXL-2,cross-process,10,16,7.932695,4.853
-ASIC-CXL-2,cross-vm,10,67,6.961474,11.866

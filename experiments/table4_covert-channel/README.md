@@ -184,8 +184,8 @@ The combined archived table is saved as `table4-covert-channel.csv`, `.pdf`
 and `.png`.
 
 Each plot command writes a new timestamped directory under `plots/`.
-The original trial logs are in `reference_data/`, and tables generated from
-those logs are in `reference_plots/`.
+The original trial logs are in `reference_data/`. `reference_plots/` retains
+one PDF for each device: ASIC-CXL-1, ASIC-CXL-2, and Pool-CXL.
 
 ## Restore after a hard interruption
 

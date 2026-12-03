@@ -61,16 +61,6 @@
       "sha256": "9c310a8994e1d39a47194d1d14011f2006961f1bcc2518a7f9db18d691f8aeda",
       "bytes": 17812
     },
-    "reference_plots/spec2017_intspeed_snc2_off.pdf": {
-      "source": "figures/dos/spec2017/plots/spec2017_intspeed_snc2_off.pdf",
-      "sha256": "2ccdc059dbf9726147a173dbea1e31e0657f3800b6690a39200f8749c983f17c",
-      "bytes": 12771
-    },
-    "reference_plots/spec2017_intspeed_snc2_on.pdf": {
-      "source": "figures/dos/spec2017/plots/spec2017_intspeed_snc2_on.pdf",
-      "sha256": "47ae76bd19818731d1fd4f0aac6bf6e5eb6a23213f98f7d091516ee26182f388",
-      "bytes": 10319
-    },
     "reference_data/paper-script-points.csv": {
       "origin": "derived during AE packaging; not an original paper data file",
       "generator": "reference_data/original_plot.py: load_results + normalized_runtime_by_category",

@@ -40,8 +40,8 @@ timestamped directory under `plots/`, containing:
 Repeating the command creates a new directory. No SPEC installation, CXL
 hardware, BIOS change or particular SNC2 configuration is needed.
 
-The original CSVs and plotting source are in `reference_data/`; the original
-paper PDFs are in `reference_plots/`.
+The original CSVs and plotting source are in `reference_data/`; the combined
+paper figure is `reference_plots/spec2017_intspeed_snc2_compare.pdf`.
 
 ## Expected results
 

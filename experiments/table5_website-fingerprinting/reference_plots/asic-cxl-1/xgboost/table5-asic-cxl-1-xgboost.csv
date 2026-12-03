@@ -1,2 +1,0 @@
-device,model,test_samples,top1_accuracy_pct,top3_accuracy_pct,f1_weighted_pct,f1_macro_pct
-ASIC-CXL-1,XGBoost,2000,55.400000000000006,78.5,55.193625884112954,54.32013448438372
