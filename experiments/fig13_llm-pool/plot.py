@@ -27,7 +27,8 @@ SCENARIOS = [
 
 
 def filename(model, device, contention):
-    return f'{model}.{device}.contention.{contention}.csv'
+    scenario = 'no-contention' if not contention else 'cross-machine' if device == 'Pool' else 'intra-machine'
+    return f'{model}/{scenario}.csv'
 
 
 def load_points(data):

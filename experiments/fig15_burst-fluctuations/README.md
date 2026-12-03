@@ -93,6 +93,10 @@ python3 plot.py --scope all
 
 ### Reference data
 
+Reference traces are grouped by panel in `reference_data/burst/` and
+`reference_data/variation/`, then by `dimm/`, `asic-cxl-1/`, and `asic-cxl-2/`.
+Each variation dataset further groups its five trials by amplifier thread count.
+
 To redraw both panels entirely from the original paper data
 (about 5–10 seconds):
 

@@ -5,11 +5,11 @@
   "source_commit": "0b78dbfed465df48b0b778b271737a6a47ec04e4",
   "archived_display_offset_ns": 340,
   "files": {
-    "reference_data/baidu.com.csv": {
+    "reference_data/baidu.com/trace.csv": {
       "sha256": "85b2b1f4b66e18e49bb198989cac8c5d5279eabdfd35baee975c502cd4c7355b",
       "bytes": 227804
     },
-    "reference_data/google.com.csv": {
+    "reference_data/google.com/trace.csv": {
       "sha256": "2b8cecf6d4098e2ca8a7aceb36fcde1630c135569f4c4875865d9348cab72bef",
       "bytes": 228151
     },
@@ -25,11 +25,11 @@
       "sha256": "9ec10919fb04808aa3b6293a0faa4ad751ea2f11d2a2b367019e8a0bc2a3b4c2",
       "bytes": 2392
     },
-    "reference_data/tiktok.com.csv": {
+    "reference_data/tiktok.com/trace.csv": {
       "sha256": "0dffba11251ba02a4ca922e0f7d5bcfd493f7e84b66ac5f3cf2ee837dd6bf432",
       "bytes": 227180
     },
-    "reference_data/youtube.com.csv": {
+    "reference_data/youtube.com/trace.csv": {
       "sha256": "7abfe5f9e5e2d63b6a727dba2f7fe79ed3b9730b6b95a1b9762fc8227308291f",
       "bytes": 228328
     },

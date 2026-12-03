@@ -3,7 +3,7 @@
   "origin": "Completed author measurements on Titan",
   "runs": [
     {
-      "path": "runs/all-devices",
+      "path": ".",
       "source": "fig4_prefetching/results/all-run1",
       "sha256": {
         "asic-cxl-1/write-bw-read-lat-off/logs/bw_0.log": "454df01ddfd7734769ccbbec6fedbabca1352e9b761df2710ef8778c22995323",

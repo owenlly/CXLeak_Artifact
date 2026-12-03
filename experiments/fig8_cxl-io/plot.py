@@ -6,7 +6,7 @@ from pathlib import Path
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from reviewer_common import select_results, plot_output
+from reviewer_common import select_results, plot_output, case_directory
 from plot_traffic import COUNTERS, DURATIONS, load_bar_series, plot as plot_traffic
 from plot_latency import load_bar_rows, plot as plot_latency
 
@@ -45,7 +45,7 @@ def read_summary(path, scope):
 
 
 def render_scope(scope, source, output):
-    path = source / scope / "summary.csv"
+    path = case_directory(source, scope) / "summary.csv"
     read_summary(path, scope)
     name = SCOPES[scope]
     if scope == "traffic":
@@ -72,7 +72,7 @@ def main():
     scopes = list(SCOPES) if args.scope == "all" else [args.scope]
     inputs = {scope: select_results(ROOT, args.results, scope=scope) for scope in scopes}
     for scope, source in inputs.items():
-        read_summary(source / scope / "summary.csv", scope)
+        read_summary(case_directory(source, scope) / "summary.csv", scope)
     out = plot_output(ROOT, args.output, inputs)
     for scope, source in inputs.items():
         render_scope(scope, source, out)

@@ -4,17 +4,17 @@
   "source_directory": "figures/covert_channel",
   "source_directory_status": "",
   "files": {
-    "reference_data/single_bit_trace.csv": {
+    "reference_data/single-bit/trace.csv": {
       "source": "figures/covert_channel/data/single_bit_trace.csv",
       "sha256": "b5ca118d8c36743ab9aeb60468f92ffb920a3029e6e4d33a5c07aad0cf83c64d",
       "bytes": 927
     },
-    "reference_data/sender_buffer_trials.csv": {
+    "reference_data/buffer-size/trials.csv": {
       "source": "figures/covert_channel/data/sender_buffer_trials.csv",
       "sha256": "67f1059a9bff63380c3fa0819d304bc36765f846620252de8f244216be1e5729",
       "bytes": 872
     },
-    "reference_data/sender_buffer_summary.csv": {
+    "reference_data/buffer-size/summary.csv": {
       "source": "figures/covert_channel/data/sender_buffer_summary.csv",
       "sha256": "9dcc427dc6270ec2df9720a0da55b2442f3c7d4dfe218f0550b57b6334f32e4e",
       "bytes": 357

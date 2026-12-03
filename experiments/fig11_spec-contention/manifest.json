@@ -4,36 +4,36 @@
   "source_directory": "figures/dos/spec2017",
   "source_directory_status": "",
   "files": {
-    "reference_data/intspeed.ASIC-CXL-1.contention.0.csv": {
+    "reference_data/asic-cxl-1/no-contention.csv": {
       "source": "figures/dos/spec2017/data/intspeed.ASIC-CXL-1.contention.0.csv",
       "sha256": "5870d6a4b837d3512814f845e95e8cf794d72f38c7c66b7f93e3564871bbe176",
       "bytes": 1222,
       "source_path_is_alias": true
     },
-    "reference_data/intspeed.ASIC-CXL-1.contention.1.csv": {
+    "reference_data/asic-cxl-1/contention.csv": {
       "source": "figures/dos/spec2017/data/intspeed.ASIC-CXL-1.contention.1.csv",
       "sha256": "dace6fc33bb8123321013fe4bd9c4015dcd065a1cf634c55fb0c5351679bcfb8",
       "bytes": 1244,
       "source_path_is_alias": true
     },
-    "reference_data/intspeed.ASIC-CXL-2.contention.0.csv": {
+    "reference_data/asic-cxl-2/no-contention.csv": {
       "source": "figures/dos/spec2017/data/intspeed.ASIC-CXL-2.contention.0.csv",
       "sha256": "4d048908caae14e40345dcb0f98898a54d1fc38673a3657eb20e4059250add7a",
       "bytes": 880,
       "source_path_is_alias": true
     },
-    "reference_data/intspeed.ASIC-CXL-2.contention.1.csv": {
+    "reference_data/asic-cxl-2/contention.csv": {
       "source": "figures/dos/spec2017/data/intspeed.ASIC-CXL-2.contention.1.csv",
       "sha256": "ac5b2328f2d0b4153587ee23c749c65ef29cfce03e6d27d75fa93eaeb5c8d4e2",
       "bytes": 883,
       "source_path_is_alias": true
     },
-    "reference_data/intspeed.DIMM.contention.0.csv": {
+    "reference_data/dimm/no-contention.csv": {
       "source": "figures/dos/spec2017/data/intspeed.DIMM.contention.0.csv",
       "sha256": "ee6669bcb7a694d72639392de5af892715d0eaa2d8e74a50c2f14077bdcc7d8b",
       "bytes": 883
     },
-    "reference_data/intspeed.DIMM.contention.1.csv": {
+    "reference_data/dimm/contention.csv": {
       "source": "figures/dos/spec2017/data/intspeed.DIMM.contention.1.csv",
       "sha256": "e9cc2a9ee113a1339627d72a745cbb0c764f2ac4f65fcae24ea5621e372e8163",
       "bytes": 879

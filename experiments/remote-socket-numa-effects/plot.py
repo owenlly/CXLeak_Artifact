@@ -6,7 +6,7 @@ import math
 from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from reviewer_common import select_results, plot_output
+from reviewer_common import select_results, plot_output, case_directory
 
 ROOT = Path(__file__).resolve().parent
 
@@ -84,13 +84,17 @@ def main():
     parser.add_argument("--output", type=Path, help="New plot directory (default: timestamp under plots/)")
     args = parser.parse_args()
     source = select_results(ROOT, args.results, devices=[args.device])
-    bundled_local = source / "local-figure3"
+    bundled_local = source / "local"
+    if not bundled_local.is_dir():
+        bundled_local = source / "local-figure3"
     local = (args.local_results or (bundled_local if bundled_local.is_dir() else
              Path(json.loads((source / "environment.json").read_text())["local_figure3_results"])))
-    read_sweep(local / args.device / "summary.csv")
-    read_sweep(source / args.device / "summary.csv")
-    out = plot_output(ROOT, args.output, {"local": local.resolve(), "remote": source})
-    draw_comparison(local / args.device / "summary.csv", source / args.device / "summary.csv",
+    local_data = local if (local / "summary.csv").is_file() else case_directory(local, args.device)
+    remote_data = source / "remote" if (source / "remote").is_dir() else case_directory(source, args.device)
+    read_sweep(local_data / "summary.csv")
+    read_sweep(remote_data / "summary.csv")
+    out = plot_output(ROOT, args.output, {"local": local_data.resolve(), "remote": remote_data})
+    draw_comparison(local_data / "summary.csv", remote_data / "summary.csv",
                     out / f"{args.device}-remote-socket.pdf", args.device)
 
 

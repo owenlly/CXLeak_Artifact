@@ -13,7 +13,31 @@ import unittest
 
 EXPERIMENTS = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(EXPERIMENTS))
-from reviewer_common import select_results, restore_file, plot_output
+from reviewer_common import select_results, restore_file, plot_output, case_directory
+
+
+class CaseDirectory(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root = Path(self.temp.name)
+
+    def test_live_run_selects_the_requested_device(self):
+        for device in ("dimm", "asic-cxl-1", "asic-cxl-2"):
+            (self.root / device).mkdir()
+        self.assertEqual(case_directory(self.root, "asic-cxl-2"), self.root / "asic-cxl-2")
+
+    def test_categorized_reference_does_not_need_a_duplicate_device_layer(self):
+        device = self.root / "asic-cxl-1"
+        device.mkdir()
+        self.assertEqual(case_directory(device, "asic-cxl-1"), device)
+        with self.assertRaises(FileNotFoundError):
+            case_directory(device, "asic-cxl-2")
+
+    def test_existing_nested_layout_remains_readable(self):
+        directory = self.root / "traffic"
+        (directory / "traffic").mkdir(parents=True)
+        self.assertEqual(case_directory(directory, "traffic"), directory / "traffic")
 
 
 class ResultSelection(unittest.TestCase):

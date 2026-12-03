@@ -5,6 +5,17 @@ from pathlib import Path
 import platform
 
 
+def case_directory(directory, case):
+    """Locate a case in a live run or its categorized reference directory."""
+    directory = Path(directory)
+    nested = directory / case
+    if nested.is_dir():
+        return nested
+    if directory.name == case and directory.is_dir():
+        return directory
+    raise FileNotFoundError(f"No {case} measurements in {directory}")
+
+
 def _runs(root, completed):
     for directory in (Path(root) / "results").glob("*"):
         if not directory.is_dir():

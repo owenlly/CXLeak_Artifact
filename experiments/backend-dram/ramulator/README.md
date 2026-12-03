@@ -113,7 +113,8 @@ The exact inputs are recorded in `plot-inputs.json`.
 
 ### Reference data
 
-Bundled measurements use fixed names under `reference_data/runs/`: `mixed/`, `page-migration/`.
+Reference simulations are grouped by workload in `reference_data/mixed/`
+and `reference_data/page-migration/`; each contains the linear and XOR results.
 Their plots are in `reference_plots/`. Redraw them without hardware access or sudo (a few
 seconds), using the commands below. New output goes to `plots/`.
 

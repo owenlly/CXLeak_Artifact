@@ -119,7 +119,7 @@ def main():
             data = archive
             print(f'Using archived burst traces: {data}', flush=True)
             burst, changes, bins = burst_points(data)
-            paths = [*data.glob('burst/raw/*.csv.gz'), data / 'burst/victim_burst_latency.csv',
+            paths = [*data.glob('burst/*/trace.csv.gz'), data / 'burst/victim_burst_latency.csv',
                      data / 'burst/plot_filter_log.csv']
         else:
             data = select_results(ROOT, explicit, devices=DEVICES, scope='burst')
@@ -140,7 +140,7 @@ def main():
         cv, per_run = cv_points(archive)
         inputs['cv'] = archive
         panels['b'] = {'live_measurement': False, 'input': str(archive)}
-        paths = [*archive.glob('variation/raw/*/threads_*/run_*.csv.gz'), archive / 'variation/cv_tail_summary.csv']
+        paths = [*archive.glob('variation/*/threads_*/run_*.csv.gz'), archive / 'variation/cv_tail_summary.csv']
         files.update({f'cv/{p.relative_to(archive)}': p for p in paths})
         summary.update(cv_points=len(cv), cv_traces=len(per_run),
                        cv_samples=sum(r['samples'] for r in per_run), matches_archived_cv=True,

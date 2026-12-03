@@ -4,30 +4,30 @@
   "source_directory": "figures/mitigation/spec2017_cxlguard",
   "source_directory_status": "",
   "files": {
-    "reference_data/mitigation_mba.csv": {
+    "reference_data/mba-cpu-cap/results.csv": {
       "source": "figures/mitigation/spec2017_cxlguard/data/mitigation_mba.csv",
       "sha256": "3835e8d50b8ddaf509b2c6d5a62b55e30e6e475312b5dd17f9f94334c3b62b3a",
       "bytes": 812
     },
-    "reference_data/mitigation_pm.csv": {
+    "reference_data/page-migration/results.csv": {
       "source": "figures/mitigation/spec2017_cxlguard/data/mitigation_pm.csv",
       "sha256": "0e18fcde8bf4224b1bb0b2ac978411818212fc9188525c16f1fb4d70b6d4c7b2",
       "bytes": 812
     },
-    "reference_data/no_mitigation.csv": {
+    "reference_data/no-aggressor/results.csv": {
       "source": "figures/mitigation/spec2017_cxlguard/data/no_mitigation.csv",
       "sha256": "14d0f316dfbcad75813f3c617e2d0db4059510114527d8ada64ecd48cd5bb50e",
       "bytes": 813
     },
     "reference_data/spec2017_cxlguard_combined.csv": {
       "source": "figures/mitigation/spec2017_cxlguard/data/spec2017_cxlguard_combined.csv",
-      "sha256": "09c449f0e8b84643c33ce02dea0264c22280a3a9a346a0109c657c22e7c462de",
-      "bytes": 870
+      "sha256": "6724d45cdae9f5b295f93753f992fab5b869104b5f9c6d6c6e4e1dde21f05a67",
+      "bytes": 975
     },
     "reference_data/spec2017_cxlguard_points.csv": {
       "source": "figures/mitigation/spec2017_cxlguard/data/spec2017_cxlguard_points.csv",
-      "sha256": "78a28341b21a663ab732c6037e5538ba15fb55f3b58a4c103adc5fdeb030d049",
-      "bytes": 1287
+      "sha256": "64e49984a041c7f5f36f7a4326015aa2ccffd9e9682ce3e4d579010593c9289c",
+      "bytes": 1392
     },
     "reference_data/original_plot.py": {
       "source": "figures/mitigation/spec2017_cxlguard/plot_src/plot_spec2017_cxlguard.py",

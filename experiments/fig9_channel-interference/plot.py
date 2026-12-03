@@ -15,7 +15,7 @@ import matplotlib.ticker as ticker
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from reviewer_common import select_results, plot_output
+from reviewer_common import select_results, plot_output, case_directory
 ROOT = Path(__file__).resolve().parent
 DEVICES = ("dimm", "asic-cxl-1")
 
@@ -215,9 +215,9 @@ def main():
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     results = select_results(ROOT, args.results, devices=[args.device], snc2=args.device == "dimm")
-    validate_run(results / args.device, args.device)
+    validate_run(case_directory(results, args.device), args.device)
     out = plot_output(ROOT, args.output, {args.device: results})
-    plot_device(results / args.device, args.device, out)
+    plot_device(case_directory(results, args.device), args.device, out)
 
 
 if __name__ == "__main__":

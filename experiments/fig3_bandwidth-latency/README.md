@@ -113,7 +113,8 @@ python3 plot.py --device asic-cxl-2
 
 ### Reference data
 
-Bundled measurements use fixed names under `reference_data/runs/`: `dimm/`, `asic-cxl-1/`, `asic-cxl-2/`.
+Reference measurements are grouped by device in `reference_data/dimm/`,
+`reference_data/asic-cxl-1/`, and `reference_data/asic-cxl-2/`.
 Their plots are in `reference_plots/`. Redraw them without hardware access or sudo (a few
 seconds), using the commands below. New output goes to `plots/`.
 

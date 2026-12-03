@@ -29,7 +29,7 @@
       "compression": null,
       "device_labels_normalized": true
     },
-    "reference_data/burst/dimm-summary.csv": {
+    "reference_data/burst/dimm/summary.csv": {
       "source": "/home/luyi/research/MICRO2026_CXLeak/figures/side_channel/victim_burst/data/dimm/summary.csv",
       "sha256": "78128dd45551896769a827c2380585088a5c741802b42bcad34f3dad74ea527c",
       "bytes": 730,
@@ -37,7 +37,7 @@
       "source_bytes": 730,
       "compression": null
     },
-    "reference_data/burst/raw/dimm.csv.gz": {
+    "reference_data/burst/dimm/trace.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/bandwidth-latency_burst_drain/results_paper/marginal_pulse_stride64_dimm24_1t_100ms_20260616_203027/dimm_bg24t_pulse1t/latency_timeseries.csv",
       "sha256": "c9ed6291cfb01813cc9d870e221a361b7976626bce9502c239691454db026937",
       "bytes": 5184319,
@@ -45,7 +45,7 @@
       "source_bytes": 18775890,
       "compression": "gzip"
     },
-    "reference_data/burst/raw/dimm.log": {
+    "reference_data/burst/dimm/run.log": {
       "source": "/home/luyi/research/cxl_contention_security/bandwidth-latency_burst_drain/results_paper/marginal_pulse_stride64_dimm24_1t_100ms_20260616_203027/dimm_bg24t_pulse1t/logs/run.log",
       "sha256": "efee967b3e40e284b5236bf56a8339003ee5fb4ebda08d7e9f13de3b80a1ad3e",
       "bytes": 3609,
@@ -53,7 +53,7 @@
       "source_bytes": 3609,
       "compression": null
     },
-    "reference_data/burst/asic-cxl-1-summary.csv": {
+    "reference_data/burst/asic-cxl-1/summary.csv": {
       "source": "/home/luyi/research/MICRO2026_CXLeak/figures/side_channel/victim_burst/data/asic-cxl-1/summary.csv",
       "sha256": "bcbdc3d8bf0cd807aabaa24ff1f59e76b6d8a02d5b3fd768d6d76245b8fc7d55",
       "bytes": 754,
@@ -63,7 +63,7 @@
       "source_path_is_alias": true,
       "device_labels_normalized": true
     },
-    "reference_data/burst/raw/asic-cxl-1.csv.gz": {
+    "reference_data/burst/asic-cxl-1/trace.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/bandwidth-latency_burst_drain/results_paper/marginal_pulse_stride64_dimm24_1t_100ms_20260616_203027/asic-cxl-1_bg12t_pulse1t/latency_timeseries.csv",
       "sha256": "db8e1bfd370ea29f8d4d3586033ca64003d82411177956f0b9f7c6aac81ae691",
       "bytes": 5143427,
@@ -72,7 +72,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/burst/raw/asic-cxl-1.log": {
+    "reference_data/burst/asic-cxl-1/run.log": {
       "source": "/home/luyi/research/cxl_contention_security/bandwidth-latency_burst_drain/results_paper/marginal_pulse_stride64_dimm24_1t_100ms_20260616_203027/asic-cxl-1_bg12t_pulse1t/logs/run.log",
       "sha256": "91995186ad900986e4fa6c2e6383bc3b6d87c05a62ef403835e4916fb081ba01",
       "bytes": 2672,
@@ -82,7 +82,7 @@
       "source_path_is_alias": true,
       "device_labels_normalized": true
     },
-    "reference_data/burst/asic-cxl-2-summary.csv": {
+    "reference_data/burst/asic-cxl-2/summary.csv": {
       "source": "/home/luyi/research/MICRO2026_CXLeak/figures/side_channel/victim_burst/data/asic-cxl-2/summary.csv",
       "sha256": "2f48de6c65d4448fed4087ed5d0f93dbcf0027805407bcb4324315a75d3535d6",
       "bytes": 756,
@@ -92,7 +92,7 @@
       "source_path_is_alias": true,
       "device_labels_normalized": true
     },
-    "reference_data/burst/raw/asic-cxl-2.csv.gz": {
+    "reference_data/burst/asic-cxl-2/trace.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/bandwidth-latency_burst_drain/results_paper/marginal_pulse_stride64_dimm24_1t_100ms_20260616_203027/asic-cxl-2_bg12t_pulse1t/latency_timeseries.csv",
       "sha256": "343430476dcbbcc3816c9d91f549aa0464ab9d21eb7fa373534f7e629957700a",
       "bytes": 4826083,
@@ -101,7 +101,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/burst/raw/asic-cxl-2.log": {
+    "reference_data/burst/asic-cxl-2/run.log": {
       "source": "/home/luyi/research/cxl_contention_security/bandwidth-latency_burst_drain/results_paper/marginal_pulse_stride64_dimm24_1t_100ms_20260616_203027/asic-cxl-2_bg12t_pulse1t/logs/run.log",
       "sha256": "0d547c207a383132d7ae2b40589e32411757332cb4d2a7e1ef1c2d7398d7305e",
       "bytes": 2682,
@@ -170,7 +170,7 @@
       "source_bytes": 7532,
       "compression": null
     },
-    "reference_data/variation/raw/dimm/threads_0/run_0.csv.gz": {
+    "reference_data/variation/dimm/threads_0/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_0/run_0.csv",
       "sha256": "545f8275c8bdcf899b7b4b9f81ce84db5a0961e327073e039401e74bd374bd06",
       "bytes": 103407,
@@ -178,7 +178,7 @@
       "source_bytes": 278206,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_0/run_1.csv.gz": {
+    "reference_data/variation/dimm/threads_0/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_0/run_1.csv",
       "sha256": "7ab765ac8cc292e23050a0cd7ff0d6d978489d30cf9024fb017fb5facae690ec",
       "bytes": 103453,
@@ -186,7 +186,7 @@
       "source_bytes": 278266,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_0/run_2.csv.gz": {
+    "reference_data/variation/dimm/threads_0/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_0/run_2.csv",
       "sha256": "c9c772d0532188fb78752eff39781fc5526b0e76cd6132bfc90ca6bb2ecaaee0",
       "bytes": 103260,
@@ -194,7 +194,7 @@
       "source_bytes": 278188,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_0/run_3.csv.gz": {
+    "reference_data/variation/dimm/threads_0/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_0/run_3.csv",
       "sha256": "ff08c3024025d4f49e5c168734bf489592e84f793984180ee9248d3ce988ecfa",
       "bytes": 103450,
@@ -202,7 +202,7 @@
       "source_bytes": 278156,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_0/run_4.csv.gz": {
+    "reference_data/variation/dimm/threads_0/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_0/run_4.csv",
       "sha256": "92a4430afabbaffa02266365d8983ebd5d01618ea3fc6f3c37be149854c04f9f",
       "bytes": 103350,
@@ -210,7 +210,7 @@
       "source_bytes": 278947,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_1/run_0.csv.gz": {
+    "reference_data/variation/dimm/threads_1/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_1/run_0.csv",
       "sha256": "efb9b318e1c0c8bde2b86b47c641296ac6b1e0e170777c1d425933aaa61d6a68",
       "bytes": 104309,
@@ -218,7 +218,7 @@
       "source_bytes": 280616,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_1/run_1.csv.gz": {
+    "reference_data/variation/dimm/threads_1/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_1/run_1.csv",
       "sha256": "919e35a2cc028b4bb1bc57c8260bf6159c3cea817ec18948ece708527ae74959",
       "bytes": 103233,
@@ -226,7 +226,7 @@
       "source_bytes": 281420,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_1/run_2.csv.gz": {
+    "reference_data/variation/dimm/threads_1/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_1/run_2.csv",
       "sha256": "822c56a13b95005956bcd6beb189608524171f8452db89e633ac64d42d458ee5",
       "bytes": 103532,
@@ -234,7 +234,7 @@
       "source_bytes": 281573,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_1/run_3.csv.gz": {
+    "reference_data/variation/dimm/threads_1/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_1/run_3.csv",
       "sha256": "4b9ad08607bd212735cd8cce3607c1e00a488f633233be9d20b61f41f05f0a3c",
       "bytes": 103973,
@@ -242,7 +242,7 @@
       "source_bytes": 281096,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_1/run_4.csv.gz": {
+    "reference_data/variation/dimm/threads_1/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_1/run_4.csv",
       "sha256": "5969b858278e6222628b3c65066d55f7c95840831afca8a8f6ebba7b8ce9eafb",
       "bytes": 103770,
@@ -250,7 +250,7 @@
       "source_bytes": 281297,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_2/run_0.csv.gz": {
+    "reference_data/variation/dimm/threads_2/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_2/run_0.csv",
       "sha256": "17906e9f52e31b48307ed494226ce3dc67af8eb8a84e8d64fff766072e7bc827",
       "bytes": 104107,
@@ -258,7 +258,7 @@
       "source_bytes": 279580,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_2/run_1.csv.gz": {
+    "reference_data/variation/dimm/threads_2/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_2/run_1.csv",
       "sha256": "591ccea0b661bae6fc9d7590dfd5a5cd7c01ac4bb68979905c597e082991aacb",
       "bytes": 104586,
@@ -266,7 +266,7 @@
       "source_bytes": 279858,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_2/run_2.csv.gz": {
+    "reference_data/variation/dimm/threads_2/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_2/run_2.csv",
       "sha256": "5320deb90010950f3fb2fd91c731937ef6f935f767738189eb7c2a1ffc1d6560",
       "bytes": 104022,
@@ -274,7 +274,7 @@
       "source_bytes": 279627,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_2/run_3.csv.gz": {
+    "reference_data/variation/dimm/threads_2/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_2/run_3.csv",
       "sha256": "2f25b35da87480f69c104a4079df8d8982453101990ab1e22744e764ad24dd96",
       "bytes": 104332,
@@ -282,7 +282,7 @@
       "source_bytes": 279765,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_2/run_4.csv.gz": {
+    "reference_data/variation/dimm/threads_2/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_2/run_4.csv",
       "sha256": "5c9f4e11ba27a0f70ad1a7caece3e0cdfcf7be7daf3f2dfd19c85daca632e277",
       "bytes": 103739,
@@ -290,7 +290,7 @@
       "source_bytes": 279409,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_3/run_0.csv.gz": {
+    "reference_data/variation/dimm/threads_3/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_3/run_0.csv",
       "sha256": "4a83ad016009f1bd6b7253e9886deabf353f6841313058b6274cf4369eec6616",
       "bytes": 103929,
@@ -298,7 +298,7 @@
       "source_bytes": 278406,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_3/run_1.csv.gz": {
+    "reference_data/variation/dimm/threads_3/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_3/run_1.csv",
       "sha256": "7996878fece6e098d59097332bca9919c157bf072eb8436fc2ae4b601fb907a0",
       "bytes": 103806,
@@ -306,7 +306,7 @@
       "source_bytes": 278467,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_3/run_2.csv.gz": {
+    "reference_data/variation/dimm/threads_3/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_3/run_2.csv",
       "sha256": "b6a0cf1f66c72bd04a93e32f17bb01044115724bbb2781a6c90490665cb25eb5",
       "bytes": 104225,
@@ -314,7 +314,7 @@
       "source_bytes": 278066,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_3/run_3.csv.gz": {
+    "reference_data/variation/dimm/threads_3/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_3/run_3.csv",
       "sha256": "cd85d1d685395075c41152b017a05718cfc635bd7f4924e96bffd0d99975c77d",
       "bytes": 103871,
@@ -322,7 +322,7 @@
       "source_bytes": 278251,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_3/run_4.csv.gz": {
+    "reference_data/variation/dimm/threads_3/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_3/run_4.csv",
       "sha256": "331ec1238e52a60367a7c8360d58aca1da3675acad423098ad9385b4d8356277",
       "bytes": 103423,
@@ -330,7 +330,7 @@
       "source_bytes": 278437,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_4/run_0.csv.gz": {
+    "reference_data/variation/dimm/threads_4/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_4/run_0.csv",
       "sha256": "1a319cc113c9aab4239196456a132914ade5ff85f5ed7d3af0ed0358654714ab",
       "bytes": 103018,
@@ -338,7 +338,7 @@
       "source_bytes": 276706,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_4/run_1.csv.gz": {
+    "reference_data/variation/dimm/threads_4/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_4/run_1.csv",
       "sha256": "63c8575b742aec4812c03ed211f2af7775b6c8555513ddf4d23344fd615e8407",
       "bytes": 102303,
@@ -346,7 +346,7 @@
       "source_bytes": 276907,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_4/run_2.csv.gz": {
+    "reference_data/variation/dimm/threads_4/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_4/run_2.csv",
       "sha256": "74d75226da84eb6d51fef202a0570e75f8f1aae8ba3ad76cbd5c7cbb075591e9",
       "bytes": 100191,
@@ -354,7 +354,7 @@
       "source_bytes": 276551,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_4/run_3.csv.gz": {
+    "reference_data/variation/dimm/threads_4/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_4/run_3.csv",
       "sha256": "34b9b63e762421835feb63da4807693db85160b090e05dcde859e6fb0395f673",
       "bytes": 101722,
@@ -362,7 +362,7 @@
       "source_bytes": 276613,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_4/run_4.csv.gz": {
+    "reference_data/variation/dimm/threads_4/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_4/run_4.csv",
       "sha256": "fd2284315535d30375a83ed9ec95a75e2f04695f64bf97f1a8a43b2506992074",
       "bytes": 98930,
@@ -370,7 +370,7 @@
       "source_bytes": 276598,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_5/run_0.csv.gz": {
+    "reference_data/variation/dimm/threads_5/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_5/run_0.csv",
       "sha256": "b7d6693dcb065ac0bf27166e226b754d8a82e664832e67a4dad0db77a90dff25",
       "bytes": 102573,
@@ -378,7 +378,7 @@
       "source_bytes": 275038,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_5/run_1.csv.gz": {
+    "reference_data/variation/dimm/threads_5/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_5/run_1.csv",
       "sha256": "de5a3ff67acc09726b92a1b3ad4c09ce61c54a1e4d2faf54bc7bf8f6c5ae5c01",
       "bytes": 103424,
@@ -386,7 +386,7 @@
       "source_bytes": 275409,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_5/run_2.csv.gz": {
+    "reference_data/variation/dimm/threads_5/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_5/run_2.csv",
       "sha256": "17fad394759258cc0c94f59b241ca651b2dce8555422f71bf0b0f46024e7ad25",
       "bytes": 103263,
@@ -394,7 +394,7 @@
       "source_bytes": 274930,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_5/run_3.csv.gz": {
+    "reference_data/variation/dimm/threads_5/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_5/run_3.csv",
       "sha256": "7ac0de716be58b44937dc470fa9b28be9faeb7158bdf5b48dfb8926cef0b03ef",
       "bytes": 102471,
@@ -402,7 +402,7 @@
       "source_bytes": 275270,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_5/run_4.csv.gz": {
+    "reference_data/variation/dimm/threads_5/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_5/run_4.csv",
       "sha256": "7aa2cb6f409309b9c4b479452b1e3b5c6f36085b1b8c932afd64865de9455008",
       "bytes": 102375,
@@ -410,7 +410,7 @@
       "source_bytes": 275053,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_6/run_0.csv.gz": {
+    "reference_data/variation/dimm/threads_6/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_6/run_0.csv",
       "sha256": "524e2044b51d9edd6a0fcc38664d7dc9070288e93b775cd3f345ed01283a7f61",
       "bytes": 102328,
@@ -418,7 +418,7 @@
       "source_bytes": 273137,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_6/run_1.csv.gz": {
+    "reference_data/variation/dimm/threads_6/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_6/run_1.csv",
       "sha256": "44459acc4b606206fd5cde46527c94189a719df9d11226eee64558f36740bdf0",
       "bytes": 102312,
@@ -426,7 +426,7 @@
       "source_bytes": 273154,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_6/run_2.csv.gz": {
+    "reference_data/variation/dimm/threads_6/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_6/run_2.csv",
       "sha256": "a476285292fd32dd553677ed63611b872fb40b0fce923cef615ff1d5e92b8d5b",
       "bytes": 102766,
@@ -434,7 +434,7 @@
       "source_bytes": 273354,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_6/run_3.csv.gz": {
+    "reference_data/variation/dimm/threads_6/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_6/run_3.csv",
       "sha256": "691a936a012e85330f0cdf20c97413d0de637e0b323ebd1b3f435ec92ab9fbdc",
       "bytes": 102232,
@@ -442,7 +442,7 @@
       "source_bytes": 273047,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_6/run_4.csv.gz": {
+    "reference_data/variation/dimm/threads_6/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_6/run_4.csv",
       "sha256": "a04225bbeca7ab9e9423feaab26770fa324779a1bb09a9a1fdc32cb278a9e89b",
       "bytes": 102774,
@@ -450,7 +450,7 @@
       "source_bytes": 272968,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_7/run_0.csv.gz": {
+    "reference_data/variation/dimm/threads_7/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_7/run_0.csv",
       "sha256": "a1729ec07c45a18897fd3074040b10895e85cf2089fa5a2b440b8b255d89907c",
       "bytes": 101994,
@@ -458,7 +458,7 @@
       "source_bytes": 270960,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_7/run_1.csv.gz": {
+    "reference_data/variation/dimm/threads_7/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_7/run_1.csv",
       "sha256": "ffddff07ae8a7d90e9f702cd4053a590fc4284dddf61f1383b6d1b27148021ad",
       "bytes": 102104,
@@ -466,7 +466,7 @@
       "source_bytes": 271099,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_7/run_2.csv.gz": {
+    "reference_data/variation/dimm/threads_7/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_7/run_2.csv",
       "sha256": "397c1b5103dc98a971d217e369c3490e34b8ff2a1178f783d9e69f7550cac87a",
       "bytes": 102024,
@@ -474,7 +474,7 @@
       "source_bytes": 270959,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_7/run_3.csv.gz": {
+    "reference_data/variation/dimm/threads_7/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_7/run_3.csv",
       "sha256": "3e89b7bc413946bc79ed2bf698e3448ecaeb926e4ccd0dd33f693526e42ea9ad",
       "bytes": 102234,
@@ -482,7 +482,7 @@
       "source_bytes": 270790,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_7/run_4.csv.gz": {
+    "reference_data/variation/dimm/threads_7/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_7/run_4.csv",
       "sha256": "5ddbae387c21d3c6f362ddaf7b50504182b4328f98f596fb54b93124c369d4cd",
       "bytes": 102026,
@@ -490,7 +490,7 @@
       "source_bytes": 271129,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_8/run_0.csv.gz": {
+    "reference_data/variation/dimm/threads_8/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_8/run_0.csv",
       "sha256": "41c96f412f811706d6a8b55195065db396a660c0161cec592084bb0e898429bb",
       "bytes": 98870,
@@ -498,7 +498,7 @@
       "source_bytes": 268796,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_8/run_1.csv.gz": {
+    "reference_data/variation/dimm/threads_8/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_8/run_1.csv",
       "sha256": "42dfeea796dc516462d7718c54236fdc37efe45a509b73cf6cfcc83969be6343",
       "bytes": 98416,
@@ -506,7 +506,7 @@
       "source_bytes": 268829,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_8/run_2.csv.gz": {
+    "reference_data/variation/dimm/threads_8/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_8/run_2.csv",
       "sha256": "931ec90d34ce497d09891944255874fa9ab689b906e6bfbd7a8dcedf83ecd1f4",
       "bytes": 99073,
@@ -514,7 +514,7 @@
       "source_bytes": 268751,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_8/run_3.csv.gz": {
+    "reference_data/variation/dimm/threads_8/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_8/run_3.csv",
       "sha256": "c9c85400490a6b77a2b8733ea3b43907cfb6810413ca9a31f79dfd04f01558b5",
       "bytes": 98818,
@@ -522,7 +522,7 @@
       "source_bytes": 268782,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_8/run_4.csv.gz": {
+    "reference_data/variation/dimm/threads_8/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_8/run_4.csv",
       "sha256": "90ea59a1bdcc6082e8e9e9eec7a2a56124518669676c5b011542c52039d24ddb",
       "bytes": 101271,
@@ -530,7 +530,7 @@
       "source_bytes": 268814,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_9/run_0.csv.gz": {
+    "reference_data/variation/dimm/threads_9/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_9/run_0.csv",
       "sha256": "a57ea359461276e83ee51c88c2f1fca96c3830a4fe1008157dcff11ba18ad9e2",
       "bytes": 100718,
@@ -538,7 +538,7 @@
       "source_bytes": 266109,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_9/run_1.csv.gz": {
+    "reference_data/variation/dimm/threads_9/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_9/run_1.csv",
       "sha256": "b249b58dbef0d044a158734de0e69e120f235334998dca8d0a7dd60e1124bd54",
       "bytes": 100570,
@@ -546,7 +546,7 @@
       "source_bytes": 265878,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_9/run_2.csv.gz": {
+    "reference_data/variation/dimm/threads_9/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_9/run_2.csv",
       "sha256": "4e7bd9b144e666e076152caf606f43848544e0047291c6f3c0706365b5367c5c",
       "bytes": 100785,
@@ -554,7 +554,7 @@
       "source_bytes": 266078,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_9/run_3.csv.gz": {
+    "reference_data/variation/dimm/threads_9/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_9/run_3.csv",
       "sha256": "6a4376df4a09c2b40fb34a8955c481bd539b6b8d0daa14152a8a964e8220ada3",
       "bytes": 100756,
@@ -562,7 +562,7 @@
       "source_bytes": 266125,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_9/run_4.csv.gz": {
+    "reference_data/variation/dimm/threads_9/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_9/run_4.csv",
       "sha256": "f375388fbe7f59df57036c306470e8e3b69bfb27558c3efcda3f98b1e011f2e0",
       "bytes": 100748,
@@ -570,7 +570,7 @@
       "source_bytes": 266062,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_10/run_0.csv.gz": {
+    "reference_data/variation/dimm/threads_10/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_10/run_0.csv",
       "sha256": "463e5a3caec22ceb03569dd86a445245097af06ec5f2d6e11eba598e73ead470",
       "bytes": 99729,
@@ -578,7 +578,7 @@
       "source_bytes": 263359,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_10/run_1.csv.gz": {
+    "reference_data/variation/dimm/threads_10/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_10/run_1.csv",
       "sha256": "961bb647d734073dd343ab293d98c686fd7ef949f2892b7f32781f2b7cd26b23",
       "bytes": 99366,
@@ -586,7 +586,7 @@
       "source_bytes": 263266,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_10/run_2.csv.gz": {
+    "reference_data/variation/dimm/threads_10/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_10/run_2.csv",
       "sha256": "9c0255a736ace544be117034ca9b2c2030339351e877e0e54cc39ad123b51190",
       "bytes": 99735,
@@ -594,7 +594,7 @@
       "source_bytes": 263251,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_10/run_3.csv.gz": {
+    "reference_data/variation/dimm/threads_10/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_10/run_3.csv",
       "sha256": "8334b9ade26e6f84b5d514c64b3988e8a6416dd5bcbfff92a07cfae6fc1c7c68",
       "bytes": 99569,
@@ -602,7 +602,7 @@
       "source_bytes": 263190,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_10/run_4.csv.gz": {
+    "reference_data/variation/dimm/threads_10/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_10/run_4.csv",
       "sha256": "485baf5583196398129f4d69499134d80bfa68276873b5c8519b37c2ec6e1533",
       "bytes": 100237,
@@ -610,7 +610,7 @@
       "source_bytes": 263901,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_11/run_0.csv.gz": {
+    "reference_data/variation/dimm/threads_11/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_11/run_0.csv",
       "sha256": "8d089d1586edce1dca5fb44cf2a3ca944b9f5109ee173bb010e23d803e600f9a",
       "bytes": 98870,
@@ -618,7 +618,7 @@
       "source_bytes": 260160,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_11/run_1.csv.gz": {
+    "reference_data/variation/dimm/threads_11/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_11/run_1.csv",
       "sha256": "7f1763e35a1cedb322e0d81c7fe56ce76d8435bfa6eb554072c90cd8c6ee5434",
       "bytes": 98674,
@@ -626,7 +626,7 @@
       "source_bytes": 260084,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_11/run_2.csv.gz": {
+    "reference_data/variation/dimm/threads_11/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_11/run_2.csv",
       "sha256": "c9bd2ada12d3f5f0502c46120a03061bf3f4ba1973ae6d58f26948a8f385e073",
       "bytes": 99007,
@@ -634,7 +634,7 @@
       "source_bytes": 260502,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_11/run_3.csv.gz": {
+    "reference_data/variation/dimm/threads_11/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_11/run_3.csv",
       "sha256": "2554e10bedad5b0374a180ce74a2b881e2653130f82f1402fabaf69c0b653559",
       "bytes": 98859,
@@ -642,7 +642,7 @@
       "source_bytes": 260255,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_11/run_4.csv.gz": {
+    "reference_data/variation/dimm/threads_11/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_11/run_4.csv",
       "sha256": "27bb577af0f2d356a36db383a27963bd03a791c7d0f8a909e53826bb3afec90d",
       "bytes": 98753,
@@ -650,7 +650,7 @@
       "source_bytes": 260115,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_12/run_0.csv.gz": {
+    "reference_data/variation/dimm/threads_12/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_12/run_0.csv",
       "sha256": "d4068429ee31939152b776b9b0ee3548650321b4ea43c1c63d4c57189205b9fd",
       "bytes": 98234,
@@ -658,7 +658,7 @@
       "source_bytes": 256731,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_12/run_1.csv.gz": {
+    "reference_data/variation/dimm/threads_12/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_12/run_1.csv",
       "sha256": "2b202a89fd7b95fc9baac28a63fccb51dff5065702fa07cc99d0541bd95a4877",
       "bytes": 98167,
@@ -666,7 +666,7 @@
       "source_bytes": 256762,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_12/run_2.csv.gz": {
+    "reference_data/variation/dimm/threads_12/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_12/run_2.csv",
       "sha256": "aec52b20d26b1478588958725fd2fbadc18d13bdfba0f0955cfc4ddc4bfc4e74",
       "bytes": 98119,
@@ -674,7 +674,7 @@
       "source_bytes": 256809,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_12/run_3.csv.gz": {
+    "reference_data/variation/dimm/threads_12/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_12/run_3.csv",
       "sha256": "75992df94836cb47b213fff2e82387a9234fc2258f3e62160e4e7cc420213234",
       "bytes": 98181,
@@ -682,7 +682,7 @@
       "source_bytes": 256855,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/dimm/threads_12/run_4.csv.gz": {
+    "reference_data/variation/dimm/threads_12/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/dimm_dual_channel/threads_12/run_4.csv",
       "sha256": "5168c55870466cc815b720598c75c1dd8912d1bd495295dca29b9cd081c267d7",
       "bytes": 97955,
@@ -690,7 +690,7 @@
       "source_bytes": 256700,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_0/run_0.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_0/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_0/run_0.csv",
       "sha256": "b95b621ea76e8aaf0663af7be3df05900a29a75b0553bd2b1c66de6f54119a90",
       "bytes": 74037,
@@ -698,7 +698,7 @@
       "source_bytes": 199425,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_0/run_1.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_0/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_0/run_1.csv",
       "sha256": "a218ecad41a0b71a02fa32c30ed616f8f977e63f13c37fb38221d2e33b1ccc35",
       "bytes": 75065,
@@ -706,7 +706,7 @@
       "source_bytes": 200523,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_0/run_2.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_0/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_0/run_2.csv",
       "sha256": "e0de81f2b992a0336e410de829fe64ea47917b6a4653c72ce8ffd14a935d8ed2",
       "bytes": 73910,
@@ -714,7 +714,7 @@
       "source_bytes": 199580,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_0/run_3.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_0/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_0/run_3.csv",
       "sha256": "efd2e9190b5a9d488501405cfc19f4b633e40870203e19013d33c132cdf8e84a",
       "bytes": 73589,
@@ -722,7 +722,7 @@
       "source_bytes": 199425,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_0/run_4.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_0/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_0/run_4.csv",
       "sha256": "b9782b4cb21e71e600db855ab08c285bff1ad6da807e5c0f89f2ebc7fe4c5c80",
       "bytes": 72989,
@@ -730,7 +730,7 @@
       "source_bytes": 199409,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_1/run_0.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_1/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_1/run_0.csv",
       "sha256": "a9201375fe3f9dd2232524783dbcbe2ce84c06419b09266490d6007fb0aa5d3f",
       "bytes": 75730,
@@ -738,7 +738,7 @@
       "source_bytes": 198223,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_1/run_1.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_1/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_1/run_1.csv",
       "sha256": "1f36f85ef9659c0fa13500868b0f8378383592088b3687b3655700b4c3ec41d2",
       "bytes": 75960,
@@ -746,7 +746,7 @@
       "source_bytes": 197974,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_1/run_2.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_1/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_1/run_2.csv",
       "sha256": "19c89a3f6824295bc221121d4d165b937eea1691b8a9647c2afc10c6f53f2aad",
       "bytes": 75680,
@@ -754,7 +754,7 @@
       "source_bytes": 198406,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_1/run_3.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_1/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_1/run_3.csv",
       "sha256": "86795c104fe06eb0a2b24f75ded6f7881294921a4fa8d3ec8789817afbfcc94b",
       "bytes": 76230,
@@ -762,7 +762,7 @@
       "source_bytes": 197819,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_1/run_4.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_1/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_1/run_4.csv",
       "sha256": "cc0c2d13429b2e7e7f74b27174446fc9c8c5aba96a89b89c34dc44e6021d5518",
       "bytes": 75672,
@@ -770,7 +770,7 @@
       "source_bytes": 198421,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_2/run_0.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_2/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_2/run_0.csv",
       "sha256": "28c4c04e65abcefef33adb44c25d8843cef16f3ea25a3fea970f78205376cdf2",
       "bytes": 75818,
@@ -778,7 +778,7 @@
       "source_bytes": 194614,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_2/run_1.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_2/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_2/run_1.csv",
       "sha256": "74af9e17a4e07db87b4f9d305c9786b299b198181ebda72285461665f05ba683",
       "bytes": 75877,
@@ -786,7 +786,7 @@
       "source_bytes": 194728,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_2/run_2.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_2/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_2/run_2.csv",
       "sha256": "ad2449779be5b55f503a46570d2609f08dcb8a33e6ebf9d8bd7aeea9abea7c6c",
       "bytes": 75924,
@@ -794,7 +794,7 @@
       "source_bytes": 194760,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_2/run_3.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_2/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_2/run_3.csv",
       "sha256": "47c4ea226d38e68e3a16b09af23508b76e243fb33e6ba61c56f788979fa4862f",
       "bytes": 75649,
@@ -802,7 +802,7 @@
       "source_bytes": 194713,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_2/run_4.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_2/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_2/run_4.csv",
       "sha256": "96e3bd6790f5cba0ebd13cca48951e094ac951ff8a9001f59356b69164f55bb1",
       "bytes": 76805,
@@ -810,7 +810,7 @@
       "source_bytes": 194791,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_3/run_0.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_3/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_3/run_0.csv",
       "sha256": "d2ad96da00a159ef2560c060cbe69327e5816b08dcc3ce9fa57c72f8b879f67a",
       "bytes": 73814,
@@ -818,7 +818,7 @@
       "source_bytes": 190219,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_3/run_1.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_3/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_3/run_1.csv",
       "sha256": "5951d6e9611bb866b67ecc649dc103b7971081abba72f1229468749a8c2053e5",
       "bytes": 77163,
@@ -826,7 +826,7 @@
       "source_bytes": 187808,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_3/run_2.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_3/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_3/run_2.csv",
       "sha256": "c19f12cdaef0509153ac5ee96643a27fb0f33823029c61720827a52f4fdfc291",
       "bytes": 73778,
@@ -834,7 +834,7 @@
       "source_bytes": 190026,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_3/run_3.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_3/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_3/run_3.csv",
       "sha256": "8ebb1bf56a4f76983050eb3e2f1cf945b2ae66246f12ad231baa2ad5ff52791d",
       "bytes": 73825,
@@ -842,7 +842,7 @@
       "source_bytes": 190218,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_3/run_4.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_3/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_3/run_4.csv",
       "sha256": "256f3c5c5e055d28e877713a875d458a357685de9d35d4f30812a79276d7c856",
       "bytes": 73619,
@@ -850,7 +850,7 @@
       "source_bytes": 190218,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_4/run_0.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_4/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_4/run_0.csv",
       "sha256": "8138624dacc2d369d8022f059f776cc653ea7f18f31ab04866f5dcf63ae8ea02",
       "bytes": 74537,
@@ -858,7 +858,7 @@
       "source_bytes": 184627,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_4/run_1.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_4/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_4/run_1.csv",
       "sha256": "78b56b99e0333569ee73e9b9357670f9a680264e3a7d23fcb743d01e01364c14",
       "bytes": 74244,
@@ -866,7 +866,7 @@
       "source_bytes": 183344,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_4/run_2.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_4/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_4/run_2.csv",
       "sha256": "b0f405f4d39a887cd2b3c44ef294d27e0b10456becf1855360ee0178722d9385",
       "bytes": 74443,
@@ -874,7 +874,7 @@
       "source_bytes": 184657,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_4/run_3.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_4/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_4/run_3.csv",
       "sha256": "c001089c2db4f67a254f51bb840edfc5d659f095ee4d2b591f3c0b3fc6487582",
       "bytes": 76165,
@@ -882,7 +882,7 @@
       "source_bytes": 184858,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_4/run_4.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_4/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_4/run_4.csv",
       "sha256": "7b7e8e9621effb05c558c08da01f28249bc18f60de924df73ede0b316d98618e",
       "bytes": 74456,
@@ -890,7 +890,7 @@
       "source_bytes": 184436,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_5/run_0.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_5/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_5/run_0.csv",
       "sha256": "22c7ad77c3f782b3310e460f817248b9c17ca4ebe14cb910d7f23d1bcd62a322",
       "bytes": 73034,
@@ -898,7 +898,7 @@
       "source_bytes": 174027,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_5/run_1.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_5/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_5/run_1.csv",
       "sha256": "cf86a792b1213521330e17044d010683501663682baadc20a214c042f201d3e2",
       "bytes": 73298,
@@ -906,7 +906,7 @@
       "source_bytes": 177428,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_5/run_2.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_5/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_5/run_2.csv",
       "sha256": "d855a5f2772b424d47446203b0e5620e982ed6a31d5129dd36671a1d9bee1e32",
       "bytes": 73769,
@@ -914,7 +914,7 @@
       "source_bytes": 177890,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_5/run_3.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_5/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_5/run_3.csv",
       "sha256": "6ad203969af3d6675bac517c3ae5c08dce4a800da66ab4228194bad45d46caaa",
       "bytes": 73023,
@@ -922,7 +922,7 @@
       "source_bytes": 174028,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_5/run_4.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_5/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_5/run_4.csv",
       "sha256": "8c0fe64a532066232ef0a475a70dd557fe53879c4c44c194fad3285fef978f4d",
       "bytes": 73300,
@@ -930,7 +930,7 @@
       "source_bytes": 177381,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_6/run_0.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_6/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_6/run_0.csv",
       "sha256": "cac168311673962c933a5d882fd84ff1b157b6c361427c281689ef1fd358072b",
       "bytes": 71257,
@@ -938,7 +938,7 @@
       "source_bytes": 167426,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_6/run_1.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_6/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_6/run_1.csv",
       "sha256": "081cb89f20307b35a61a790b3b4d22749dddbb4ed543d28388a7bd0d4faed526",
       "bytes": 71646,
@@ -946,7 +946,7 @@
       "source_bytes": 167552,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_6/run_2.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_6/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_6/run_2.csv",
       "sha256": "c78399e15510a8985f1729e69762274c3dfd56b0527520e10a5396f333e178bd",
       "bytes": 71424,
@@ -954,7 +954,7 @@
       "source_bytes": 167663,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_6/run_3.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_6/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_6/run_3.csv",
       "sha256": "1d6d0389c7db4488ccfc773e43d296058af0da96a37c372aad51d5d24f43878a",
       "bytes": 71787,
@@ -962,7 +962,7 @@
       "source_bytes": 167571,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_6/run_4.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_6/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_6/run_4.csv",
       "sha256": "4fa1b5e7ca14a0e4b044055bef9d4b869eed6dc08c562b71f0a22d467fdcb426",
       "bytes": 71678,
@@ -970,7 +970,7 @@
       "source_bytes": 167431,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_7/run_0.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_7/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_7/run_0.csv",
       "sha256": "aa9cf6764fd96d24a1c960697e7e949d08c8d3350f26e6b6bc06e152732a2c05",
       "bytes": 63110,
@@ -978,7 +978,7 @@
       "source_bytes": 149262,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_7/run_1.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_7/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_7/run_1.csv",
       "sha256": "94574dc784f8a2c0b6f5b3a6423a6247ef7282a02e6794485bbb505d7b107df4",
       "bytes": 64620,
@@ -986,7 +986,7 @@
       "source_bytes": 150950,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_7/run_2.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_7/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_7/run_2.csv",
       "sha256": "ae70f97afd213996fc4ffcc43a01a0dffa087d965b6bb7acac9ddcebc5191e97",
       "bytes": 65414,
@@ -994,7 +994,7 @@
       "source_bytes": 151106,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_7/run_3.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_7/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_7/run_3.csv",
       "sha256": "ef7622e04e215d4ae58e83b3b21d639189aedbe77d9f26eeccb8805df86978be",
       "bytes": 62141,
@@ -1002,7 +1002,7 @@
       "source_bytes": 148016,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_7/run_4.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_7/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_7/run_4.csv",
       "sha256": "e683d385166dca2dc8ae3d0003f660e508cb11dede78f1d2c037ef5bc300ba9c",
       "bytes": 62928,
@@ -1010,7 +1010,7 @@
       "source_bytes": 148333,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_8/run_0.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_8/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_8/run_0.csv",
       "sha256": "d7cf12c83f534cd00f2a8408a5577bcccfe8685ecf0b49e849ee42d0f96dce56",
       "bytes": 56884,
@@ -1018,7 +1018,7 @@
       "source_bytes": 134446,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_8/run_1.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_8/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_8/run_1.csv",
       "sha256": "1c9127bd562244eb1a083337d11b04fa93cb1a962a07472e0da6a2b893f2d6af",
       "bytes": 56720,
@@ -1026,7 +1026,7 @@
       "source_bytes": 134477,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_8/run_2.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_8/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_8/run_2.csv",
       "sha256": "a9b3dde97764fc1d089d74e2b9d61f958092f3f415a05af065f45ec39ba00515",
       "bytes": 58933,
@@ -1034,7 +1034,7 @@
       "source_bytes": 137109,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_8/run_3.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_8/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_8/run_3.csv",
       "sha256": "5a2db4edf8082793b96695b5dee6a59d2b21bd8f09b43bb99aa4fb1fd312c7e4",
       "bytes": 56793,
@@ -1042,7 +1042,7 @@
       "source_bytes": 134432,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_8/run_4.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_8/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_8/run_4.csv",
       "sha256": "448022c494db7c26ce7f878f76f4109a1a5a6ab6d9176f1bf5785c072983f64c",
       "bytes": 58673,
@@ -1050,7 +1050,7 @@
       "source_bytes": 136935,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_9/run_0.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_9/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_9/run_0.csv",
       "sha256": "a1ec71002736439e14175102c8aa13452ccf2b0a5453bcedc3d0b5da25567f85",
       "bytes": 53025,
@@ -1058,7 +1058,7 @@
       "source_bytes": 124019,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_9/run_1.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_9/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_9/run_1.csv",
       "sha256": "857ff1c66509a78702eeddf6b0e752582e3ccb29b58fd6534759343e0a3a61eb",
       "bytes": 51929,
@@ -1066,7 +1066,7 @@
       "source_bytes": 121977,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_9/run_2.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_9/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_9/run_2.csv",
       "sha256": "4bfb0668bb9204bb8db2554bc0aa11adc9d533359e44e3e6998815f3cf75f45f",
       "bytes": 51834,
@@ -1074,7 +1074,7 @@
       "source_bytes": 122479,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_9/run_3.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_9/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_9/run_3.csv",
       "sha256": "ef4a633f45cc534f58999feb28cf32fac2f93c30644b09b69e99addc3e4e7312",
       "bytes": 51918,
@@ -1082,7 +1082,7 @@
       "source_bytes": 122488,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_9/run_4.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_9/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_9/run_4.csv",
       "sha256": "62898b3904a80120656f1b8ab9b02f221b6b770bc78529346133e139d1b85897",
       "bytes": 52428,
@@ -1090,7 +1090,7 @@
       "source_bytes": 123710,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_10/run_0.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_10/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_10/run_0.csv",
       "sha256": "d6f6091260c6f05d2601bbe5f4097d5b7f2c45adc07b8365a83e24a7fc9182ff",
       "bytes": 47371,
@@ -1098,7 +1098,7 @@
       "source_bytes": 111503,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_10/run_1.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_10/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_10/run_1.csv",
       "sha256": "416ec444db9524047f30b81d88ba33cb2c3986c5a75c41bd801ada6e8973a4e8",
       "bytes": 49344,
@@ -1106,7 +1106,7 @@
       "source_bytes": 113494,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_10/run_2.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_10/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_10/run_2.csv",
       "sha256": "83b152898d36a4dda11f77503324a0130a2db957aab73dd55a56502526891bd4",
       "bytes": 47432,
@@ -1114,7 +1114,7 @@
       "source_bytes": 111519,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_10/run_3.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_10/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_10/run_3.csv",
       "sha256": "e89c89540641f90ae899c1193914e60f2e7ad9035cae552c853841f0bafc52e8",
       "bytes": 49257,
@@ -1122,7 +1122,7 @@
       "source_bytes": 113499,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_10/run_4.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_10/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_10/run_4.csv",
       "sha256": "ef6bf69f0e87723dcce7c9cde6979ee67add1ebf127f21a8295ce4bafc0f07b5",
       "bytes": 47406,
@@ -1130,7 +1130,7 @@
       "source_bytes": 111518,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_11/run_0.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_11/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_11/run_0.csv",
       "sha256": "de977e77e32d48f780011f651f811d2f30c66ad34097b4f5b00f8b8d4e9879c4",
       "bytes": 45779,
@@ -1138,7 +1138,7 @@
       "source_bytes": 105150,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_11/run_1.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_11/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_11/run_1.csv",
       "sha256": "b5ed76d53b5f94d6f71b31acd822f8ce9493b7189f71221093403a02cd141b7a",
       "bytes": 44985,
@@ -1146,7 +1146,7 @@
       "source_bytes": 103823,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_11/run_2.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_11/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_11/run_2.csv",
       "sha256": "961e81472e7bd867186ee16bafe47a792db129be99ad8ffdf370eb0aacde611f",
       "bytes": 45074,
@@ -1154,7 +1154,7 @@
       "source_bytes": 104149,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_11/run_3.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_11/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_11/run_3.csv",
       "sha256": "254cb6f5571de96d31b6db16a17689ec7d62701297f4db20579b01b06314d8e6",
       "bytes": 45080,
@@ -1162,7 +1162,7 @@
       "source_bytes": 104225,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_11/run_4.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_11/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_11/run_4.csv",
       "sha256": "7011ae0b0a20954207b823768082c9490ffbf55a70985efbaba002d0237757b5",
       "bytes": 45272,
@@ -1170,7 +1170,7 @@
       "source_bytes": 104210,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_12/run_0.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_12/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_12/run_0.csv",
       "sha256": "6db2d62413a944e3098a799230980b2b874fff0aa087da5b86b12a3d573aba9c",
       "bytes": 42018,
@@ -1178,7 +1178,7 @@
       "source_bytes": 96285,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_12/run_1.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_12/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_12/run_1.csv",
       "sha256": "01029d2587d95a71cfab6b696efcd1355afc5cffafec913b54ffdcd3f023870d",
       "bytes": 40835,
@@ -1186,7 +1186,7 @@
       "source_bytes": 95027,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_12/run_2.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_12/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_12/run_2.csv",
       "sha256": "2ec269ba592e543e5967cf49e706fd6cb270211bf47b8ffc79c0a4aacda50d21",
       "bytes": 41800,
@@ -1194,7 +1194,7 @@
       "source_bytes": 96300,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_12/run_3.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_12/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_12/run_3.csv",
       "sha256": "55cd1b8496ddf5b0573aabe037c22d45db1b98e1d52528330d5392dc88f83837",
       "bytes": 41859,
@@ -1202,7 +1202,7 @@
       "source_bytes": 96237,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-1/threads_12/run_4.csv.gz": {
+    "reference_data/variation/asic-cxl-1/threads_12/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/cxl_single_channel/threads_12/run_4.csv",
       "sha256": "ab057c6deccaa0c4a51eb18fa0e21b40bdf44a3e468bd6e20178c37788748806",
       "bytes": 41544,
@@ -1210,7 +1210,7 @@
       "source_bytes": 95964,
       "compression": "gzip"
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_0/run_0.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_0/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_0/run_0.csv",
       "sha256": "80bb8a7a54ebcf07225f509b467df9f775714cc372e43ca99574a33284a258ae",
       "bytes": 69547,
@@ -1219,7 +1219,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_0/run_1.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_0/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_0/run_1.csv",
       "sha256": "c2050d467096f8e6feb7dc375a854812fbed0ea087f3e8f0d4aeb14c9663ba48",
       "bytes": 69114,
@@ -1228,7 +1228,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_0/run_2.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_0/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_0/run_2.csv",
       "sha256": "514226259d7092177241317ab350c0f66dc6eff3155b620ad4630ccf81f2fea6",
       "bytes": 68890,
@@ -1237,7 +1237,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_0/run_3.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_0/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_0/run_3.csv",
       "sha256": "d765c61b975d7c85dda8ce72b7ea64c5de3df27688baff873ca7d03a6c8e8f80",
       "bytes": 69181,
@@ -1246,7 +1246,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_0/run_4.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_0/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_0/run_4.csv",
       "sha256": "dc1e3b056ee2052dbf3909c2e91f60c6388bb0906bbb874ec9bce279b2a600ae",
       "bytes": 68809,
@@ -1255,7 +1255,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_1/run_0.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_1/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_1/run_0.csv",
       "sha256": "e08c68a734e9f870b2903292d22d5d1aad4ee2c6edf75f1ffb5a23f9dd5740f5",
       "bytes": 67697,
@@ -1264,7 +1264,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_1/run_1.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_1/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_1/run_1.csv",
       "sha256": "db29dd13d6bfed2dc26509067c1d56314bed8b2280c32305a922e1735a590a71",
       "bytes": 67622,
@@ -1273,7 +1273,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_1/run_2.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_1/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_1/run_2.csv",
       "sha256": "34f2168ac0d1c27d284f14c687053304e732d4ae7349567231a8a2c4d360f02c",
       "bytes": 67736,
@@ -1282,7 +1282,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_1/run_3.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_1/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_1/run_3.csv",
       "sha256": "ec7aaacfcee45adf8d95edc764298db3cc57c9d7b0fe85db7be9fe697e785202",
       "bytes": 68275,
@@ -1291,7 +1291,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_1/run_4.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_1/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_1/run_4.csv",
       "sha256": "d4299c4d7a35610ab6879c0fe71d7aa925d8bd3c72ec39944dc6c4367ce85f10",
       "bytes": 66633,
@@ -1300,7 +1300,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_2/run_0.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_2/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_2/run_0.csv",
       "sha256": "59105f487f13ca70b0c67432dce1e697214559821738c5b2a03b20b28f224d70",
       "bytes": 67887,
@@ -1309,7 +1309,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_2/run_1.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_2/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_2/run_1.csv",
       "sha256": "58cd0c129b819d2ecf26a8d52de4febb8f8ca04d035457aef125845fd4fa4376",
       "bytes": 67655,
@@ -1318,7 +1318,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_2/run_2.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_2/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_2/run_2.csv",
       "sha256": "0feace2bde1f62236133f20dafce21d5851db49d57810f817c3a3015b50e961b",
       "bytes": 68162,
@@ -1327,7 +1327,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_2/run_3.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_2/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_2/run_3.csv",
       "sha256": "cd5b0c88bacaae23ac480d1d3832409b8daf1b6248d6afd8f18cbff27147b3e1",
       "bytes": 68045,
@@ -1336,7 +1336,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_2/run_4.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_2/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_2/run_4.csv",
       "sha256": "ccc56026198eac8d2a742b5260d684514763684cd2b5359364c40742925883e1",
       "bytes": 67920,
@@ -1345,7 +1345,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_3/run_0.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_3/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_3/run_0.csv",
       "sha256": "340d7a089b63c23b51ea47eaf865b520b0ce83f63332b657d50a96373a57d3f9",
       "bytes": 67841,
@@ -1354,7 +1354,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_3/run_1.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_3/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_3/run_1.csv",
       "sha256": "4436c3e957f88a08aa386377a79488d638040b427cfefa12548619623f3d9513",
       "bytes": 67863,
@@ -1363,7 +1363,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_3/run_2.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_3/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_3/run_2.csv",
       "sha256": "d04ff1f955f72e5b656aa1eb5d31660bb92eabcefbf1a0a9c25c570313cef898",
       "bytes": 68234,
@@ -1372,7 +1372,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_3/run_3.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_3/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_3/run_3.csv",
       "sha256": "240b44f546e7c8ccf63fcff758eac6169f52d156cdc8e79251a5f420bbe3f8c5",
       "bytes": 67702,
@@ -1381,7 +1381,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_3/run_4.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_3/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_3/run_4.csv",
       "sha256": "949e7eaff6db85ec244972941a7f6307ca6bb848841db2634568a0a7ff55f11d",
       "bytes": 68065,
@@ -1390,7 +1390,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_4/run_0.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_4/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_4/run_0.csv",
       "sha256": "224f30b6884fdca981e585ca82711181af1f1c820e505e424d52aaa826032c78",
       "bytes": 68265,
@@ -1399,7 +1399,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_4/run_1.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_4/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_4/run_1.csv",
       "sha256": "2179ddedb076b8973f910d68666f97cf8526a853f4e7aca239331cd47ee8686b",
       "bytes": 68510,
@@ -1408,7 +1408,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_4/run_2.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_4/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_4/run_2.csv",
       "sha256": "461b20cec2a02128d323335c14b1bfda7abd680f74b5cb7cfe0ccc1832f3e3e7",
       "bytes": 68364,
@@ -1417,7 +1417,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_4/run_3.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_4/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_4/run_3.csv",
       "sha256": "3b84083ba6e9d3ad6c48049c79566c5894d4595a34d69b9da61ce2541c8ee1bb",
       "bytes": 68550,
@@ -1426,7 +1426,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_4/run_4.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_4/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_4/run_4.csv",
       "sha256": "33d1820cb35d7b595eda794a099f55099d3105a9920ecfc504243d7588abd7b0",
       "bytes": 68544,
@@ -1435,7 +1435,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_5/run_0.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_5/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_5/run_0.csv",
       "sha256": "6a518464ba9362a1138d5c038d4e16fe433f2400bc338d0f8e64867ff76c0f27",
       "bytes": 68003,
@@ -1444,7 +1444,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_5/run_1.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_5/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_5/run_1.csv",
       "sha256": "b64551fae90eea5906b16e209a2dcea19dff679ce38627d189975260e065379a",
       "bytes": 67807,
@@ -1453,7 +1453,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_5/run_2.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_5/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_5/run_2.csv",
       "sha256": "23aacd8f3fb83a858eea8eae96ef14946ac51438def2362ccd4d83a38be74026",
       "bytes": 67851,
@@ -1462,7 +1462,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_5/run_3.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_5/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_5/run_3.csv",
       "sha256": "2d8bd58cddfa7a7b662553ab772d330333bd4efb9e3c5f04f73c804a6895684f",
       "bytes": 67491,
@@ -1471,7 +1471,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_5/run_4.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_5/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_5/run_4.csv",
       "sha256": "8ef37dcdb6e9b3576fa3717200d6d941fb7bd4274cb4a1685d6efc8591143de8",
       "bytes": 67663,
@@ -1480,7 +1480,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_6/run_0.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_6/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_6/run_0.csv",
       "sha256": "ab6232470b99f565f354a1f1b40ac630c26df977fca79b53a2cf30a66bb56220",
       "bytes": 67508,
@@ -1489,7 +1489,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_6/run_1.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_6/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_6/run_1.csv",
       "sha256": "d7adc9f12219ca4bb95cff2d4a360ff2c240f3b54d09eca22280cbbd94ffd757",
       "bytes": 67906,
@@ -1498,7 +1498,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_6/run_2.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_6/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_6/run_2.csv",
       "sha256": "3dc1b5aa1111beb27dcf7cbaa38e57495e986c875443dc9795ef6c759803873d",
       "bytes": 67950,
@@ -1507,7 +1507,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_6/run_3.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_6/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_6/run_3.csv",
       "sha256": "4e1439ebe919e7bf8467e1d3563a0ecd7af01d2398a1425347524f066ba39796",
       "bytes": 67990,
@@ -1516,7 +1516,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_6/run_4.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_6/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_6/run_4.csv",
       "sha256": "89e20d63b6e3957d8961ceaf88c65f74f7be5a2c8fbba8477b07bc8e73d065c7",
       "bytes": 67882,
@@ -1525,7 +1525,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_7/run_0.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_7/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_7/run_0.csv",
       "sha256": "e433991d6b90b66aff16b18456043719b1971408dd2f968d886aed23f9cbad14",
       "bytes": 66811,
@@ -1534,7 +1534,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_7/run_1.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_7/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_7/run_1.csv",
       "sha256": "fa7065875f2ef4e235afcb5d41b82ac7c93ac9e6addfea2e2edb1c564cbfd74b",
       "bytes": 66768,
@@ -1543,7 +1543,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_7/run_2.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_7/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_7/run_2.csv",
       "sha256": "1df28e385c1b4086589145612ebd9a08defae9a481f978199ea092f7971c405f",
       "bytes": 66476,
@@ -1552,7 +1552,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_7/run_3.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_7/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_7/run_3.csv",
       "sha256": "744dd76b4057a479f527aa9ebc494dd7c641ec2cb73522e7af076eaebf9b7eeb",
       "bytes": 66940,
@@ -1561,7 +1561,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_7/run_4.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_7/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_7/run_4.csv",
       "sha256": "f011e0f8ea0f571e12ac9e00ec7069e44c0fc4a0070206cd9912c9392c1ca116",
       "bytes": 66853,
@@ -1570,7 +1570,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_8/run_0.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_8/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_8/run_0.csv",
       "sha256": "5956fa49bd69cb2a65dd91ffc8baa0e6e4b2cbfae8ba59e17a26bee8af38b433",
       "bytes": 64451,
@@ -1579,7 +1579,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_8/run_1.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_8/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_8/run_1.csv",
       "sha256": "d4868de226a342080ca29f57c2887952dbf5e0459d9c6a9cf78ef1b84714fbbd",
       "bytes": 64039,
@@ -1588,7 +1588,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_8/run_2.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_8/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_8/run_2.csv",
       "sha256": "ef9341022c09733edc466d7a8430803b371cdc44926ef4d6af9c1065aa1bf407",
       "bytes": 64631,
@@ -1597,7 +1597,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_8/run_3.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_8/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_8/run_3.csv",
       "sha256": "85852c2c456e202badb87dea74a1e94d8399b09d3308d6608bc2b3a51a869346",
       "bytes": 64290,
@@ -1606,7 +1606,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_8/run_4.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_8/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_8/run_4.csv",
       "sha256": "bf71bbc61c77812aa02e5e248869d7a86b8fa0731a9844e2e7fa7f74fb0758e8",
       "bytes": 64571,
@@ -1615,7 +1615,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_9/run_0.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_9/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_9/run_0.csv",
       "sha256": "e1423faee7d76f9098ab9da643f201d7d4e77fd8786aa131503ce8c199b7720e",
       "bytes": 60136,
@@ -1624,7 +1624,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_9/run_1.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_9/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_9/run_1.csv",
       "sha256": "106a1ecb0bc2b2bb078802a3e67cd42f25c90b3850f56a2bddecb12f0c8ba461",
       "bytes": 59483,
@@ -1633,7 +1633,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_9/run_2.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_9/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_9/run_2.csv",
       "sha256": "475226763cdb5626f64ffb32fecb7bbb078e590fd0c1d9fec986094e7b330e90",
       "bytes": 60095,
@@ -1642,7 +1642,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_9/run_3.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_9/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_9/run_3.csv",
       "sha256": "7008ecfeb4f342d723c8bfe30a166d3c9aa336a4f468ed2fca2b1fc15ed92400",
       "bytes": 59844,
@@ -1651,7 +1651,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_9/run_4.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_9/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_9/run_4.csv",
       "sha256": "ba2f7a4531eb4f6b0220ba945fdc023ce587e2373841a71fa93a1ab9b878eb2a",
       "bytes": 59988,
@@ -1660,7 +1660,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_10/run_0.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_10/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_10/run_0.csv",
       "sha256": "8990998df4247884c57ccc9618f3f8861abe56286d8da096ae2ee9dbdc635eb8",
       "bytes": 56780,
@@ -1669,7 +1669,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_10/run_1.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_10/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_10/run_1.csv",
       "sha256": "3e7e586f55935241af9cc63e53a595ab58aa937004055c70cbfd13e4e376508f",
       "bytes": 56595,
@@ -1678,7 +1678,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_10/run_2.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_10/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_10/run_2.csv",
       "sha256": "eb7dc35d2d36ddca24be106c0ed8f1cf290181e33ab853db63864cb55bc0125c",
       "bytes": 57001,
@@ -1687,7 +1687,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_10/run_3.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_10/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_10/run_3.csv",
       "sha256": "fc0226a07c93782925f83709d8a15c2dba9954b46753c1862685c681bde0a7f1",
       "bytes": 56809,
@@ -1696,7 +1696,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_10/run_4.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_10/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_10/run_4.csv",
       "sha256": "402fe4a4ce139b4477a0818b3ba75fe4c4581233cbe1624c3d1831ce03d24d93",
       "bytes": 56703,
@@ -1705,7 +1705,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_11/run_0.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_11/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_11/run_0.csv",
       "sha256": "79f80c13961cb844f095bb4608d9476daf4d7ac6e9501f7b3ba5abfde5e381b7",
       "bytes": 55044,
@@ -1714,7 +1714,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_11/run_1.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_11/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_11/run_1.csv",
       "sha256": "4625ed151be08deb37fdc5fa7224a3af9464cbb5977d31c30613c6307667f3b0",
       "bytes": 54047,
@@ -1723,7 +1723,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_11/run_2.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_11/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_11/run_2.csv",
       "sha256": "3b06019a9d184a2a4583a7696d0b0aff05a04617ac2f621d947ae218e9db0f0c",
       "bytes": 53544,
@@ -1732,7 +1732,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_11/run_3.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_11/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_11/run_3.csv",
       "sha256": "7d9fd1b06f35b38afcd48f5d6224846abafd57548b7f9f27412e4ad293b354d8",
       "bytes": 53205,
@@ -1741,7 +1741,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_11/run_4.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_11/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_11/run_4.csv",
       "sha256": "0f3b4a0e694959b44710b5f84dc4e43be4b8fde7e13ef5619eadf49c09f2b6e6",
       "bytes": 53673,
@@ -1750,7 +1750,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_12/run_0.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_12/run_0.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_12/run_0.csv",
       "sha256": "a4d03c9f06cd1bc3cfccfd69b87cbbdadd76b9eb30ffb2f3f2dbcec1ce9ccc82",
       "bytes": 50684,
@@ -1759,7 +1759,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_12/run_1.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_12/run_1.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_12/run_1.csv",
       "sha256": "6041d8c7a0a9a44bffa8b2cdd897ed23a8886bcfef8ca507ddd69feba0f0dc0c",
       "bytes": 50376,
@@ -1768,7 +1768,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_12/run_2.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_12/run_2.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_12/run_2.csv",
       "sha256": "f372f9fa0977b7858b7ada44ad6fff04b9fc7d4a21fc6c47188a964898b327ae",
       "bytes": 50087,
@@ -1777,7 +1777,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_12/run_3.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_12/run_3.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_12/run_3.csv",
       "sha256": "e04cee65954e78f0212427c19449e3d50a54f8070a7cfa13c68b9ef08e3beb82",
       "bytes": 49959,
@@ -1786,7 +1786,7 @@
       "compression": "gzip",
       "source_path_is_alias": true
     },
-    "reference_data/variation/raw/asic-cxl-2/threads_12/run_4.csv.gz": {
+    "reference_data/variation/asic-cxl-2/threads_12/run_4.csv.gz": {
       "source": "/home/luyi/research/cxl_contention_security/side_channel/website_fingerprinting_test/titan/tail_ratio_measurement/sequential/asic-cxl-2_stride64/threads_12/run_4.csv",
       "sha256": "f3bb136d52e2753840331c2309019a00bef3d3f259b14fa8f24ff794bad8bc6d",
       "bytes": 49817,

@@ -94,7 +94,8 @@ python3 plot.py --bw-mode read
 
 ### Reference data
 
-Bundled measurements use fixed names under `reference_data/runs/`: `write/`, `read/`.
+Reference measurements are grouped by bandwidth mode in `reference_data/read/`
+and `reference_data/write/`, each with `same-socket/` and `remote-socket/` comparisons.
 Their plots are in `reference_plots/`. Redraw them without hardware access or sudo (a few
 seconds), using the commands below. New output goes to `plots/`.
 

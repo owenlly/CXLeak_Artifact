@@ -75,12 +75,12 @@ def main():
     args = parser.parse_args()
     scopes = list(SITES) if args.scope == 'all' else [args.scope]
     explicit = args.results.resolve() if args.results else None
-    archived = explicit is not None and (explicit / 'google.com.csv').is_file()
+    archived = explicit is not None and (explicit / 'google.com/trace.csv').is_file()
     if archived: verify_archive(ROOT)
     inputs, traces, paths = {}, {}, {}
     for scope in scopes:
         data = select_results(ROOT, explicit, devices=['asic-cxl-1'], scope=scope)
-        path = data / f'{SITES[scope]}.csv' if archived else data / scope / 'trace.csv'
+        path = data / SITES[scope] / 'trace.csv' if archived else data / scope / 'trace.csv'
         if not archived and not (data / 'completed.json').is_file():
             raise ValueError('Select a completed live measurement')
         inputs[scope], paths[scope] = data, path

@@ -5,7 +5,7 @@ import math
 from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from reviewer_common import select_results, plot_output
+from reviewer_common import select_results, plot_output, case_directory
 
 ROOT = Path(__file__).resolve().parent
 
@@ -50,7 +50,7 @@ def main():
     args = parser.parse_args()
     devices = list(DEVICES) if args.device == "all" else [args.device]
     sources = {device: select_results(ROOT, args.results, devices=[device]) for device in devices}
-    panels = [(read_sweep(sources[device] / device / "summary.csv"), DEVICES[device][2])
+    panels = [(read_sweep(case_directory(sources[device], device) / "summary.csv"), DEVICES[device][2])
               for device in devices]
     out = plot_output(ROOT, args.output, sources)
     setup_style()

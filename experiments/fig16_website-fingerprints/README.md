@@ -90,6 +90,9 @@ python3 plot.py --scope tiktok
 
 ### Reference data
 
+Reference traces are grouped by website under `reference_data/`: `google.com/`,
+`baidu.com/`, `youtube.com/`, and `tiktok.com/`, each containing `trace.csv`.
+
 Redraw the original archived traces without CXL hardware or Internet access
 (about 1–5 seconds):
 

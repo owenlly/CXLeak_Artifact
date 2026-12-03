@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT.parent))
 from archive_common import archive_output, positive, read_csv, verify_archive, verify_points, write_csv
 
-INPUTS = ('single_bit_trace.csv', 'sender_buffer_trials.csv', 'sender_buffer_summary.csv')
+INPUTS = ('single-bit/trace.csv', 'buffer-size/trials.csv', 'buffer-size/summary.csv')
 BUFFER_SIZES = (2, 4, 8, 16)
 BLUE, RED = '#456990', '#D95F66'
 AXIS_BLUE, AXIS_RED = '#244B73', '#C84E55'

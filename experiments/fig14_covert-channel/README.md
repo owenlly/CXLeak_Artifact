@@ -36,6 +36,9 @@ It prints a new timestamped directory under `plots/`, containing:
 Repeating the command creates a new directory. This workflow uses archived
 measurements and needs no CXL hardware, BIOS change or machine-setting changes.
 
+Reference data separates the two panels: `reference_data/single-bit/trace.csv`
+for (a), and `reference_data/buffer-size/trials.csv` and `summary.csv` for (b).
+
 The three original CSVs and original plotting script are in `reference_data/`;
 the two original paper PDFs are in `reference_plots/`. Source paths and
 checksums are recorded in `manifest.json`.

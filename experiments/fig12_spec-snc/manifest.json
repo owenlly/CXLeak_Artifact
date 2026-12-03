@@ -4,46 +4,46 @@
   "source_directory": "figures/dos/spec2017",
   "source_directory_status": "",
   "files": {
-    "reference_data/snc2_off/intspeed.ASIC-CXL-2.contention.0.csv": {
+    "reference_data/non-snc/asic-cxl-2/no-contention.csv": {
       "source": "figures/dos/spec2017/data/snc2_off/intspeed.ASIC-CXL-2.contention.0.csv",
       "sha256": "5af50fcb71d61c053713bc290ef93f874d8c5cfb19750cd0b374026b66fd90cd",
       "bytes": 882,
       "source_path_is_alias": true
     },
-    "reference_data/snc2_off/intspeed.ASIC-CXL-2.contention.1.csv": {
+    "reference_data/non-snc/asic-cxl-2/contention.csv": {
       "source": "figures/dos/spec2017/data/snc2_off/intspeed.ASIC-CXL-2.contention.1.csv",
       "sha256": "b55147ac9ab777503a87e61f371e96a4294d9ab2117174b91746053b25d1b046",
       "bytes": 884,
       "source_path_is_alias": true
     },
-    "reference_data/snc2_off/intspeed.DIMM.contention.0.csv": {
+    "reference_data/non-snc/dimm/no-contention.csv": {
       "source": "figures/dos/spec2017/data/snc2_off/intspeed.DIMM.contention.0.csv",
       "sha256": "ee6669bcb7a694d72639392de5af892715d0eaa2d8e74a50c2f14077bdcc7d8b",
       "bytes": 883
     },
-    "reference_data/snc2_off/intspeed.DIMM.contention.1.csv": {
+    "reference_data/non-snc/dimm/contention.csv": {
       "source": "figures/dos/spec2017/data/snc2_off/intspeed.DIMM.contention.1.csv",
       "sha256": "e9cc2a9ee113a1339627d72a745cbb0c764f2ac4f65fcae24ea5621e372e8163",
       "bytes": 879
     },
-    "reference_data/snc2_on/intspeed.ASIC-CXL-2.contention.0.csv": {
+    "reference_data/snc2/asic-cxl-2/no-contention.csv": {
       "source": "figures/dos/spec2017/data/snc2_on/intspeed.ASIC-CXL-2.contention.0.csv",
       "sha256": "4d048908caae14e40345dcb0f98898a54d1fc38673a3657eb20e4059250add7a",
       "bytes": 880,
       "source_path_is_alias": true
     },
-    "reference_data/snc2_on/intspeed.ASIC-CXL-2.contention.1.csv": {
+    "reference_data/snc2/asic-cxl-2/contention.csv": {
       "source": "figures/dos/spec2017/data/snc2_on/intspeed.ASIC-CXL-2.contention.1.csv",
       "sha256": "ac5b2328f2d0b4153587ee23c749c65ef29cfce03e6d27d75fa93eaeb5c8d4e2",
       "bytes": 883,
       "source_path_is_alias": true
     },
-    "reference_data/snc2_on/intspeed.DIMM.contention.0.csv": {
+    "reference_data/snc2/dimm/no-contention.csv": {
       "source": "figures/dos/spec2017/data/snc2_on/intspeed.DIMM.contention.0.csv",
       "sha256": "4b28f9801c028bdca8972234198672113f738e24848e2c2d13ff3a4299e88b14",
       "bytes": 882
     },
-    "reference_data/snc2_on/intspeed.DIMM.contention.1.csv": {
+    "reference_data/snc2/dimm/contention.csv": {
       "source": "figures/dos/spec2017/data/snc2_on/intspeed.DIMM.contention.1.csv",
       "sha256": "bb2e08e5bea7975533735e78eef5d750a1457a979199c3fff884e7f76d5813ac",
       "bytes": 883
@@ -65,18 +65,18 @@
       "origin": "derived during AE packaging; not an original paper data file",
       "generator": "reference_data/original_plot.py: load_results + normalized_runtime_by_category",
       "inputs": [
-        "reference_data/snc2_off/intspeed.ASIC-CXL-2.contention.0.csv",
-        "reference_data/snc2_off/intspeed.ASIC-CXL-2.contention.1.csv",
-        "reference_data/snc2_off/intspeed.DIMM.contention.0.csv",
-        "reference_data/snc2_off/intspeed.DIMM.contention.1.csv",
-        "reference_data/snc2_on/intspeed.ASIC-CXL-2.contention.0.csv",
-        "reference_data/snc2_on/intspeed.ASIC-CXL-2.contention.1.csv",
-        "reference_data/snc2_on/intspeed.DIMM.contention.0.csv",
-        "reference_data/snc2_on/intspeed.DIMM.contention.1.csv"
+        "reference_data/non-snc/asic-cxl-2/no-contention.csv",
+        "reference_data/non-snc/asic-cxl-2/contention.csv",
+        "reference_data/non-snc/dimm/no-contention.csv",
+        "reference_data/non-snc/dimm/contention.csv",
+        "reference_data/snc2/asic-cxl-2/no-contention.csv",
+        "reference_data/snc2/asic-cxl-2/contention.csv",
+        "reference_data/snc2/dimm/no-contention.csv",
+        "reference_data/snc2/dimm/contention.csv"
       ],
       "created_utc": "2026-12-02T23:07:21.315089+00:00",
-      "sha256": "6e36251596aaaa5d8f6e6e8e9fcf6771d1ae40f9d244379e29110415b48cce92",
-      "bytes": 7191,
+      "sha256": "05555a70c0f368633d60c894762d963c6de97880ad9c194297bfcf9a97e46c95",
+      "bytes": 6135,
       "device_labels_normalized": true
     }
   },

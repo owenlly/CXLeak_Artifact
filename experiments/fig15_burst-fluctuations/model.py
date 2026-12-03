@@ -70,7 +70,7 @@ def burst_points(data):
         raise ValueError('Expected three complete archived burst curves')
     points, changes, input_bins = [], [], {}
     for device, (label, source, _, _, _) in DEVICES.items():
-        raw, input_bins[device] = rebin(data / 'burst/raw' / f'{device}.csv.gz')
+        raw, input_bins[device] = rebin(data / 'burst' / device / 'trace.csv.gz')
         plotted = filter_spikes(raw)
         saved = [row for row in archive if row['device'] == source]
         if len(saved) != 1500:
@@ -135,7 +135,7 @@ def cv_points(data):
         for threads in range(13):
             runs = []
             for index in range(5):
-                path = data / 'variation/raw' / device / f'threads_{threads}' / f'run_{index}.csv.gz'
+                path = data / 'variation' / device / f'threads_{threads}' / f'run_{index}.csv.gz'
                 with gzip.open(path, 'rt') as stream:
                     if stream.readline().strip() != 'time_ns,latency_ns':
                         raise ValueError('Incorrect CV trace columns')

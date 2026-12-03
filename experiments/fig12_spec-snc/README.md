@@ -40,6 +40,10 @@ timestamped directory under `plots/`, containing:
 Repeating the command creates a new directory. No SPEC installation, CXL
 hardware, BIOS change or particular SNC2 configuration is needed.
 
+Reference CSVs are grouped by BIOS configuration in `reference_data/non-snc/`
+and `reference_data/snc2/`, then by `dimm/` and `asic-cxl-2/`. Each device
+contains `no-contention.csv` and `contention.csv`.
+
 The original CSVs and plotting source are in `reference_data/`; the combined
 paper figure is `reference_plots/spec2017_intspeed_snc2_compare.pdf`.
 

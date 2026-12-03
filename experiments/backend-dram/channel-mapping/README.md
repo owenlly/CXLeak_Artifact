@@ -98,7 +98,8 @@ The selected input is printed and recorded in `plot-inputs.json`.
 
 ### Reference data
 
-Bundled measurements use fixed names under `reference_data/runs/`: `all-devices/`.
+Reference measurements are grouped by device in `reference_data/asic-cxl-1/`
+and `reference_data/asic-cxl-2/`.
 Their plots are in `reference_plots/`. Redraw them without hardware access or sudo (a few
 seconds), using the commands below. New output goes to `plots/`.
 

@@ -4,8 +4,11 @@ import json
 import math
 from pathlib import Path
 import re
+import sys
 
 ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT.parents[1]))
+from reviewer_common import case_directory
 VENDOR = ROOT / 'benchmark' / 'ramulator2'
 SCOPES = ('mixed', 'page-migration')
 MAPPERS = {'linear': 'ChRaBgCoBaRo', 'xor': 'MOP4CLXORRowBits'}
@@ -69,11 +72,12 @@ def load_scope(directory, scope):
     metadata = json.loads((directory / 'environment.json').read_text())
     if scope not in metadata['scopes']:
         raise ValueError(f'Run does not contain {scope}')
+    case = case_directory(directory, scope)
     rows = []
     for mapping in MAPPERS:
-        record = json.loads((directory / scope / f'{mapping}.json').read_text())
-        stats = directory / scope / f'{mapping}.stats'
-        config = directory / scope / f'{mapping}.yaml'
+        record = json.loads((case / f'{mapping}.json').read_text())
+        stats = case / f'{mapping}.stats'
+        config = case / f'{mapping}.yaml'
         if (record['returncode'] != 0 or record['stats_sha256'] != digest(stats)
                 or record['config_sha256'] != digest(config)
                 or record['trace_sha256'] != metadata['traces'][scope]['sha256']):

@@ -40,6 +40,10 @@ combined table, and prints a new timestamped directory under `plots/`, containin
 Repeating the command creates a new directory. No SPEC installation, CXL
 hardware, BIOS change or machine-setting changes are needed.
 
+Reference CSVs are grouped by device in `reference_data/dimm/`,
+`reference_data/asic-cxl-1/`, and `reference_data/asic-cxl-2/`. Each contains
+`no-contention.csv` and `contention.csv`.
+
 The six original result CSVs, combined table and original plotting script
 are in `reference_data/`; the original paper PDF is in `reference_plots/`.
 Source paths and checksums are recorded in `manifest.json`.

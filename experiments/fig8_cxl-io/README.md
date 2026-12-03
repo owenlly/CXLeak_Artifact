@@ -100,7 +100,8 @@ python3 plot.py --scope all
 
 ### Reference data
 
-Bundled measurements use fixed names under `reference_data/runs/`: `traffic/`, `latency/`.
+Reference measurements are grouped by scope in `reference_data/traffic/`
+and `reference_data/latency/`.
 Their plots are in `reference_plots/`. Redraw them without hardware access or sudo (a few
 seconds), using the commands below. New output goes to `plots/`.
 

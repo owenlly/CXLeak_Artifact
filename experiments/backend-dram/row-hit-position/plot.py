@@ -8,7 +8,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT.parents[1]))
-from reviewer_common import select_results, plot_output
+from reviewer_common import select_results, plot_output, case_directory
 DEVICES = {'asic-cxl-1': (18, 8, 18), 'asic-cxl-2': (22, 10, 16)}
 HUGE = 2**21
 
@@ -47,7 +47,7 @@ def analyze_device(source, device, destination):
     row, column, width = DEVICES[device]
     if (config['row_bit'], config['column_bit']) != (row, column):
         raise ValueError('Wrong device address mapping')
-    directory = source / device
+    directory = case_directory(source, device)
     frames = set()
     for record in read_csv(directory / 'allocation.csv'):
         pa, size = int(record['physical_base'], 0), int(record['bytes'])

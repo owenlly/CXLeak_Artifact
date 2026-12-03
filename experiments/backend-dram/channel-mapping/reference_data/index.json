@@ -3,7 +3,7 @@
   "origin": "Completed author measurements on Titan",
   "runs": [
     {
-      "path": "runs/all-devices",
+      "path": ".",
       "source": "backend-dram/channel-mapping/results/20261202-000100-802031",
       "sha256": {
         "asic-cxl-1/allocation.csv": "f0af6c9b2b058fe9566df0657e776a3983c03d33f86dc01b422508d371fc6780",

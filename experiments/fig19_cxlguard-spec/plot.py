@@ -15,9 +15,9 @@ from archive_common import archive_output, positive, read_csv, verify_archive, v
 
 BENCHMARKS = ['602.gcc_s', '605.mcf_s', '620.omnetpp_s', '631.deepsjeng_s', '657.xz_s']
 CONFIGURATIONS = [
-    ('no_mitigation.csv', 'No aggressor', '#9DB7D6'),
-    ('mitigation_mba.csv', 'MBA + CPU cap', '#D95F66'),
-    ('mitigation_pm.csv', 'Page migration', '#2FAE9B'),
+    ('no-aggressor/results.csv', 'No aggressor', '#9DB7D6'),
+    ('mba-cpu-cap/results.csv', 'MBA + CPU cap', '#D95F66'),
+    ('page-migration/results.csv', 'Page migration', '#2FAE9B'),
 ]
 
 
@@ -40,7 +40,7 @@ def load_points(data):
     rows = []
     for filename, label, _ in CONFIGURATIONS:
         for benchmark in BENCHMARKS:
-            baseline = runtime['no_mitigation.csv'][benchmark]
+            baseline = runtime['no-aggressor/results.csv'][benchmark]
             rows.append({'benchmark': benchmark, 'configuration': label, 'source': filename,
                          'runtime_s': runtime[filename][benchmark], 'baseline_runtime_s': baseline,
                          'normalized_runtime': runtime[filename][benchmark] / baseline})

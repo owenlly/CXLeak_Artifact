@@ -97,8 +97,8 @@ The two reference datasets are the required BIOS comparison:
 
 | Configuration | Reference measurements | Reference plot |
 |---|---|---|
-| SNC2 off | `reference_data/runs/non-snc/` | `reference_plots/non-snc/cache_capacity.pdf` |
-| SNC2 on | `reference_data/runs/snc2/` | `reference_plots/snc2/cache_capacity.pdf` |
+| SNC2 off | `reference_data/non-snc/` | `reference_plots/non-snc/cache_capacity.pdf` |
+| SNC2 on | `reference_data/snc2/` | `reference_plots/snc2/cache_capacity.pdf` |
 
 Each dataset contains DIMM and ASIC-CXL-2 measurements. Redraw them without hardware access or sudo (a few
 seconds), using the commands below. New output goes to `plots/`.

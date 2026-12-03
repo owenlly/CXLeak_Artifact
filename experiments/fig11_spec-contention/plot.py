@@ -26,7 +26,8 @@ CONFIGURATIONS = [
 
 
 def filename(device, contention):
-    return f'intspeed.{device}.contention.{contention}.csv'
+    condition = 'contention' if contention else 'no-contention'
+    return f'{device.lower()}/{condition}.csv'
 
 
 def load_points(data):

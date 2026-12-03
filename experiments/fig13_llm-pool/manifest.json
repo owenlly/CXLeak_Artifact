@@ -4,62 +4,62 @@
   "source_directory": "figures/dos/llm_inference",
   "source_directory_status": "",
   "files": {
-    "reference_data/gemma3-12b.CXL.contention.0.csv": {
+    "reference_data/gemma3-12b/no-contention.csv": {
       "source": "figures/dos/llm_inference/data/gemma3-12b.CXL.contention.0.csv",
       "sha256": "2c8f5cffa529578c8fa271805de80e1cbc909cffbce4e3c3e55398d0365b2717",
       "bytes": 1110
     },
-    "reference_data/gemma3-12b.CXL.contention.1.csv": {
+    "reference_data/gemma3-12b/intra-machine.csv": {
       "source": "figures/dos/llm_inference/data/gemma3-12b.CXL.contention.1.csv",
       "sha256": "2dfb27b640dd695382d4191f7a5462c3ad16e70e71fde7c0aefef0982f63ffe2",
       "bytes": 1113
     },
-    "reference_data/gemma3-12b.Pool.contention.1.csv": {
+    "reference_data/gemma3-12b/cross-machine.csv": {
       "source": "figures/dos/llm_inference/data/gemma3-12b.Pool.contention.1.csv",
       "sha256": "b74f21761bd66a7ee65d6ec76419c97d813a22b72392997a79866f7ae94c7f4f",
       "bytes": 1112
     },
-    "reference_data/llama3-8b.CXL.contention.0.csv": {
+    "reference_data/llama3-8b/no-contention.csv": {
       "source": "figures/dos/llm_inference/data/llama3-8b.CXL.contention.0.csv",
       "sha256": "0b88c5ae36f85db0eb5513cbb7ce2b8f0f7d1f5ff3ca434090c7a472ae8eed34",
       "bytes": 1103
     },
-    "reference_data/llama3-8b.CXL.contention.1.csv": {
+    "reference_data/llama3-8b/intra-machine.csv": {
       "source": "figures/dos/llm_inference/data/llama3-8b.CXL.contention.1.csv",
       "sha256": "c77db76ad12f3fe0f3c9dd2a41e39c93894d29a2dcc72ca53cf6df03c96b871f",
       "bytes": 1105
     },
-    "reference_data/llama3-8b.Pool.contention.1.csv": {
+    "reference_data/llama3-8b/cross-machine.csv": {
       "source": "figures/dos/llm_inference/data/llama3-8b.Pool.contention.1.csv",
       "sha256": "c8c6eb00e70ae9aaea1efaad1a7f1a26db18d0ce91f63a8facc0bf70f1b4dd9c",
       "bytes": 1104
     },
-    "reference_data/mistral-nemo-12b.CXL.contention.0.csv": {
+    "reference_data/mistral-nemo-12b/no-contention.csv": {
       "source": "figures/dos/llm_inference/data/mistral-nemo-12b.CXL.contention.0.csv",
       "sha256": "2136e11e622b4ad3abb3247fd28c4f88328fdf5bfaa06226c3e4f94d3168ede0",
       "bytes": 1152
     },
-    "reference_data/mistral-nemo-12b.CXL.contention.1.csv": {
+    "reference_data/mistral-nemo-12b/intra-machine.csv": {
       "source": "figures/dos/llm_inference/data/mistral-nemo-12b.CXL.contention.1.csv",
       "sha256": "ecdeb745ec7f679e06093747f92ff5e091e90220fd88690672adcdeda87606bc",
       "bytes": 1154
     },
-    "reference_data/mistral-nemo-12b.Pool.contention.1.csv": {
+    "reference_data/mistral-nemo-12b/cross-machine.csv": {
       "source": "figures/dos/llm_inference/data/mistral-nemo-12b.Pool.contention.1.csv",
       "sha256": "c268a006046787194be7aaee5761c6788dc157b524c8b7bf671e9052f19f2626",
       "bytes": 1154
     },
-    "reference_data/qwen3-14b.CXL.contention.0.csv": {
+    "reference_data/qwen3-14b/no-contention.csv": {
       "source": "figures/dos/llm_inference/data/qwen3-14b.CXL.contention.0.csv",
       "sha256": "0e9541e44f7fad3b9ddd79a566341e7e20ba3b21a7577e9b5cf42cf7056daa1b",
       "bytes": 1096
     },
-    "reference_data/qwen3-14b.CXL.contention.1.csv": {
+    "reference_data/qwen3-14b/intra-machine.csv": {
       "source": "figures/dos/llm_inference/data/qwen3-14b.CXL.contention.1.csv",
       "sha256": "a6825720ca3a85a808e60227cf3d9c88b036719e3ed591c7b3390111ddad0953",
       "bytes": 1097
     },
-    "reference_data/qwen3-14b.Pool.contention.1.csv": {
+    "reference_data/qwen3-14b/cross-machine.csv": {
       "source": "figures/dos/llm_inference/data/qwen3-14b.Pool.contention.1.csv",
       "sha256": "80f6bbc1140f9bb608383edb35478feec0d817d4dd5f6cce82cd5c0bcee1ec91",
       "bytes": 1098

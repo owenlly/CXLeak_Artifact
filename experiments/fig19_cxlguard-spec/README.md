@@ -38,6 +38,10 @@ under `plots/`, containing:
 Repeating the command creates a new directory. No SPEC installation, CXL
 hardware or machine-setting changes are needed.
 
+Reference CSVs are grouped by configuration in `reference_data/no-aggressor/`,
+`reference_data/mba-cpu-cap/`, and `reference_data/page-migration/`, each
+containing `results.csv`.
+
 The original CSVs and plotting source are in `reference_data/`; the original
 paper PDF is in `reference_plots/`. Source paths and checksums are recorded
 in `manifest.json`.

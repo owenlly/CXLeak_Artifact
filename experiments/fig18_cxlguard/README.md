@@ -129,7 +129,8 @@ the plotted measurements. Repeating commands does not overwrite earlier runs.
 
 ### Reference data
 
-Bundled measurements use fixed names under `reference_data/runs/`: `all-policies/`.
+Reference measurements are grouped by policy in `reference_data/mba-only/`,
+`reference_data/mba-cpu-cap/`, and `reference_data/page-migration/`.
 Their plots are in `reference_plots/`. Redraw them without hardware access or sudo (a few
 seconds), using the commands below. New output goes to `plots/`.
 

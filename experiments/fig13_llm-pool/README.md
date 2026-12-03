@@ -40,6 +40,10 @@ It prints a new timestamped directory under `plots/`, containing:
 Repeating the command creates a new directory. No CXL hardware, BIOS change
 or machine-setting changes are needed.
 
+Reference CSVs are grouped by model under `reference_data/`: `llama3-8b/`,
+`gemma3-12b/`, `mistral-nemo-12b/`, and `qwen3-14b/`. Each contains
+`no-contention.csv`, `intra-machine.csv`, and `cross-machine.csv`.
+
 The 12 original result CSVs, combined table, saved plotting points and original
 plotting script are in `reference_data/`; the original paper PDF is in
 `reference_plots/`. Source paths and checksums are recorded in `manifest.json`.

@@ -115,7 +115,9 @@ python3 plot.py --scope all
 
 ### Reference data
 
-Bundled measurements use fixed names under `reference_data/runs/`: `channel/`, `cpu/`, `device/dimm/`, `device/asic-cxl-1/`, `device/asic-cxl-2/`.
+Reference measurements are grouped by scope under `reference_data/`: `device/`
+contains DIMM and both ASIC-CXL devices; `channel/` contains `same-channel/` and
+`cross-channel/`; `cpu/` contains the `cross-device/` sweep.
 Their plots are in `reference_plots/`. Redraw them without hardware access or sudo (a few
 seconds), using the commands below. New output goes to `plots/`.
 

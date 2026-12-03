@@ -6,7 +6,7 @@ from pathlib import Path
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from reviewer_common import select_results, plot_output
+from reviewer_common import select_results, plot_output, case_directory
 from plot_panel import load_from_summary, setup_style, plot_panel, write_points_csv
 
 ROOT = Path(__file__).resolve().parent
@@ -35,7 +35,7 @@ def render_scope(scope, sources, output):
     title, name, labels = SCOPES[scope]
     series, points = [], []
     for label in labels:
-        csv_path = sources[label] / label / "summary.csv"
+        csv_path = case_directory(sources[label], label) / "summary.csv"
         read_sweep(csv_path)
         rows = load_from_summary(csv_path, scope, label)
         # Use the same displayed range as the paper; raw measurements retain 0–31.
@@ -68,7 +68,7 @@ def main():
             source = select_results(ROOT, args.results, scope=scope)
             inputs[scope] = {label: source for label in SCOPES[scope][2]}
         for label, source in inputs[scope].items():
-            read_sweep(source / label / "summary.csv")
+            read_sweep(case_directory(source, label) / "summary.csv")
     out = plot_output(ROOT, args.output, {f"{scope}/{label}": source
                       for scope, sources in inputs.items() for label, source in sources.items()})
     for scope in scopes:
