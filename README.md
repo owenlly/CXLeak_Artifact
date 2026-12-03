@@ -8,6 +8,12 @@ It includes benchmarks, archived measurements, and trained models for reproducin
 - [paper/](paper/) contains the paper PDF.
 - [experiments/](experiments/) contains the benchmarks, data, plotting scripts and a README for each experiment.
 
+## Artifact access
+
+We provide reviewers with remote access to selected CXL memory devices during artifact evaluation. Connection instructions are included in the AE submission PDF, and access is limited to the review period.
+
+Pool-CXL is a prototype owned by a third-party company, so we cannot provide access to it. SPEC CPU2017, including its workloads and executables, is not distributed with this artifact. Archived measurements are provided for these experiments.
+
 ## Prerequisites
 
 | Component | Configuration |
