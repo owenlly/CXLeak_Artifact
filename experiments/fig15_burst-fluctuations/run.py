@@ -21,7 +21,7 @@ from plot import draw
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT.parent))
 from archive_common import write_csv
-from reviewer_common import restore_file
+from reviewer_common import restore_file, run_name
 
 CASES = {
     'dimm': {'node': 0, 'latency_cpu': 0, 'background_threads': 24, 'bandwidth_cpus': '1-25'},
@@ -109,7 +109,7 @@ def main():
                 machine.restore_state(json.loads(path.read_text()))
             print('Original system settings restored'); return
         config = check()
-        out = (args.output or ROOT / 'results' / datetime.now().strftime('%Y%m%d-%H%M%S-%f')).resolve()
+        out = (args.output or ROOT / 'results' / run_name(args)).resolve()
         out.mkdir(parents=True, exist_ok=False)
         print('Results directory:', out, flush=True)
         started = time.monotonic()

@@ -17,7 +17,7 @@ import tempfile
 import time
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-from reviewer_common import restore_file
+from reviewer_common import restore_file, run_name
 from plot import analyze_device, draw
 
 ROOT = Path(__file__).resolve().parent
@@ -228,7 +228,7 @@ def main():
             if not shutil.which(executable):
                 parser.error(f'Missing executable: {executable}')
         configs = {device: row_topology(device) for device in devices}
-        out = (args.output or ROOT / 'results' / datetime.now().strftime('%Y%m%d-%H%M%S-%f')).resolve()
+        out = (args.output or ROOT / 'results' / run_name(args)).resolve()
         out.mkdir(parents=True, exist_ok=False)
         print(f'Results directory: {out}', flush=True)
         state = capture_state()

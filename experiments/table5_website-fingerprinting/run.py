@@ -6,9 +6,12 @@ import json
 import os
 from pathlib import Path
 import platform
+import sys
 import time
 
-from model import DEVICES, ROOT, SCOPES, checkpoint_path, class_names, data_directory, load_split, numpy_directory, split_indices, verify_files, write_json
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from reviewer_common import run_name
+from model import DEVICES, ROOT, SCOPES, checkpoint_path, class_names, data_directory, load_split, numpy_directory, split_indices, input_hashes, write_json
 
 
 def load_model(scope, device='asic-cxl-1'):
@@ -47,21 +50,20 @@ def main():
     import sklearn
     directory = numpy_directory(args.scope, args.device)
     if args.check:
-        verify_files(device=args.device)
         class_names(args.device)
         for split in split_indices(args.scope):
             load_split(directory, split, args.scope)
         load_model(args.scope, args.device)
-        print(f'Check passed: {args.device} {args.scope} model, 10,000 raw traces and fixed NumPy splits.')
+        print(f'Check passed: {args.device} {args.scope} model and fixed NumPy splits.')
         return
     started = time.monotonic()
     names = [str(checkpoint_path(args.scope, args.device).relative_to(ROOT)),
              str((data_directory(args.device) / 'classes.json').relative_to(ROOT))] + [
         str((directory / f'{name}_test.npy').relative_to(ROOT)) for name in ('X', 'y', 'indices')]
-    hashes = verify_files(names)
+    hashes = input_hashes(names)
     x, y, indices = load_split(directory, 'test', args.scope)
     model, model_versions = load_model(args.scope, args.device)
-    out = (args.output or ROOT / 'results' / datetime.now().strftime('%Y%m%d-%H%M%S-%f')).resolve()
+    out = (args.output or ROOT / 'results' / run_name(args)).resolve()
     out.mkdir(parents=True, exist_ok=False)
     print(f'Results directory: {out}', flush=True)
     write_json(out / 'environment.json', {

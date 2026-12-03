@@ -34,7 +34,7 @@
   },
   "traces": {
     "page-migration": {
-      "path": "/home/luyi/research/CXLeak_Artifact/experiments/backend-dram/ramulator/benchmark/ramulator2/experiments/mapping_compare/traces/page_migration/ls_page_migration_4k_batch8.trace",
+      "path": "experiments/backend-dram/ramulator/benchmark/ramulator2/experiments/mapping_compare/traces/page_migration/ls_page_migration_4k_batch8.trace",
       "sha256": "d094d08b0cb4dea0746e675641ea33184458f2191a83193d42492b819d9973f5"
     }
   },

@@ -91,7 +91,7 @@ def main():
     info = json.loads((source / "environment.json").read_text())
     if snc2 is not None and info["snc2"] is not snc2:
         parser.error("Saved results do not match the requested SNC2 state")
-    out = plot_output(ROOT, args.output, {device: source for device in devices})
+    out = plot_output(ROOT, args, {device: source for device in devices})
     plot_results(source, out, devices, info["llc_mib"])
 
 

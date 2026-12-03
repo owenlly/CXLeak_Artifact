@@ -17,7 +17,7 @@ import machine
 from model import POLICIES
 from plot import draw
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from reviewer_common import restore_file
+from reviewer_common import restore_file, run_name
 
 ROOT = Path(__file__).resolve().parent
 RESCTRL = Path('/sys/fs/resctrl')
@@ -142,7 +142,7 @@ def main():
             print('Original system and resource-control settings restored'); return
         config=check()
         policies=list(POLICIES) if args.scope=='all' else [args.scope]
-        out=(args.output or ROOT/'results'/datetime.now().strftime('%Y%m%d-%H%M%S-%f')).resolve()
+        out=(args.output or ROOT/'results'/run_name(args)).resolve()
         out.mkdir(parents=True,exist_ok=False)
         print('Results directory:',out,flush=True)
         started=time.monotonic()

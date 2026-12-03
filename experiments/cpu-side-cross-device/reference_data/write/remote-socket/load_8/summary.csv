@@ -1,2 +1,2 @@
 bw_threads,summary_line,latency_ns,latency_p90_ns,latency_p95_ns,latency_p99_ns,bandwidth_MBps,log_file
-8,"SUMMARY: bw_threads=8, latency=209.83 ns, bandwidth=6092.80 MB/s",209.83,223.82,226.68,290.49,6092.80,"/home/luyi/research/CXLeak_Artifact/experiments/cpu-side-cross-device/results/initial-run1/remote-socket/load_8/logs/bw_8.log"
+8,"SUMMARY: bw_threads=8, latency=209.83 ns, bandwidth=6092.80 MB/s",209.83,223.82,226.68,290.49,6092.80,"experiments/cpu-side-cross-device/results/initial-run1/remote-socket/load_8/logs/bw_8.log"

@@ -1,7 +1,7 @@
 Frontend:
   impl: LoadStoreTrace
   clock_ratio: 8
-  path: "/home/luyi/research/CXLeak_Artifact/experiments/backend-dram/ramulator/benchmark/ramulator2/experiments/mapping_compare/traces/page_migration/ls_page_migration_4k_batch8.trace"
+  path: "experiments/backend-dram/ramulator/benchmark/ramulator2/experiments/mapping_compare/traces/page_migration/ls_page_migration_4k_batch8.trace"
 
 MemorySystem:
   impl: GenericDRAM

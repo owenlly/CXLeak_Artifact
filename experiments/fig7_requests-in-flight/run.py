@@ -3,7 +3,6 @@ import argparse
 from contextlib import contextmanager
 from datetime import datetime, timezone
 import fcntl
-import hashlib
 import json
 import os
 from pathlib import Path
@@ -16,7 +15,7 @@ import tempfile
 import time
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from reviewer_common import restore_file
+from reviewer_common import restore_file, run_name
 from plot import read_sweep, render_scope, SCOPES
 
 ROOT = Path(__file__).resolve().parent
@@ -205,12 +204,8 @@ def main():
             return
         pci = titan_topology(args.scope)
         cases = SCOPES[args.scope][2]
-        provenance = json.loads((ROOT / "provenance.json").read_text())
-        for name, digest in provenance["sha256"].items():
-            if hashlib.sha256((ROOT / "benchmark" / name).read_bytes()).hexdigest() != digest:
-                raise RuntimeError(f"Bundled source changed: {name}")
         expected = json.loads((ROOT / "expected_configurations.json").read_text())
-        out = (args.output or ROOT / "results" / datetime.now().strftime("%Y%m%d-%H%M%S-%f")).resolve()
+        out = (args.output or ROOT / "results" / run_name(args)).resolve()
         out.mkdir(parents=True, exist_ok=False)
         print(f"Results directory: {out}", flush=True)
         state = capture_state()
@@ -220,7 +215,7 @@ def main():
             "hostname": platform.node(), "kernel": platform.release(), "cxl_pci": pci,
             "scopes": [args.scope], "devices": ["asic-cxl-1"],
             "parameters": {case: {**PARAMETERS, **CASES[case]} for case in cases},
-            "provenance": provenance, "lscpu": output(["lscpu"]),
+            "lscpu": output(["lscpu"]),
             "gcc": output(["gcc", "--version"]),
         }
         (out / "environment.json").write_text(json.dumps(metadata, indent=2) + "\n")

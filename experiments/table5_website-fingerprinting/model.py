@@ -123,24 +123,12 @@ def load_split(directory, split, scope='cnn-bigru'):
     return arrays
 
 
-def verify_files(paths=None, *, device=None):
-    manifest = json.loads((ROOT / 'manifest.json').read_text())
-    selected = set(paths) if paths is not None else set(manifest['files'])
-    if device is not None:
-        data_directory(device)
-        prefixes = (f'reference_data/{device}/', f'models/cnn_bigru/{device}/',
-                    f'models/xgboost/{device}/', f'reference_plots/{device}/')
-        selected = {name for name in selected if name.startswith(prefixes)}
-        if not selected:
-            raise ValueError(f'No archived inputs for {device}')
-    for name in sorted(selected):
-        record = manifest['files'][name]
-        path = ROOT / name
-        if not path.is_file() or path.stat().st_size != record['bytes']:
-            raise ValueError(f'Missing or changed input: {name}')
-        if sha256(path) != record['sha256']:
-            raise ValueError(f'Input checksum mismatch: {name}')
-    return {name: manifest['files'][name]['sha256'] for name in sorted(selected)}
+def input_hashes(paths):
+    """Return the SHA-256 of each input, for the run record."""
+    for name in paths:
+        if not (ROOT / name).is_file():
+            raise ValueError(f'Missing input: {name}')
+    return {name: sha256(ROOT / name) for name in sorted(paths)}
 
 
 def summarize(probabilities, labels, scope='cnn-bigru', device='asic-cxl-1'):

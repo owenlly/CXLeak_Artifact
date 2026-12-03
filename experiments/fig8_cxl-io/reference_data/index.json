@@ -8,7 +8,7 @@
       "sha256": {
         "build.log": "09a48813207fd928ead42ffe7d87f8372daefba907aeda5f21d4b746f732c495",
         "completed.json": "35083c78c22d599f34b998df186701a1a6edbcc3b6427957cfb9711fa6f8b8af",
-        "environment.json": "4efd1aa496780411d7381c760183986266ba46e2573f36d04349fb47c2c40351",
+        "environment.json": "0c67e4514f6bb26ed88a7559069f6515aea4662fd7a59bc5076b09ed61a395ce",
         "fig8a-traffic-points.csv": "f655687fd614603bf5260b63056ecd15853a641451ce27e1b9b376bfe26bea33",
         "system-state-before.json": "32939940beeb0454007d307b28b2fc533dec22cb020c81c903950e9bcfe905f8",
         "system-state-measuring.json": "e14b8657466321bc6eaeefa087724966016f8abf15595d9bfa9e44e8bd263a2a",
@@ -35,10 +35,10 @@
         "logs/bar_lat_5s__unc_m2p_rxc_inserts.all.stderr.log": "672d2f6f2f440e6a756a7bc77f650c4b07e0112de4175951501d0c24352e612f",
         "logs/bar_lat_5s__unc_m2p_rxc_inserts.all.stdout.log": "93859ed36f4d5f784820b29c2ae1244f93acb9ed57ad47ee60b387fe972aca2e",
         "perf_counters_used.log": "f2c6a3088b8a08fc03e086c77af187ed6c3e055ff04af1588432472f3bb02be4",
-        "run.log": "19c8b51cfe47de987526c39fdb4117ed3e0cd663c51bbe305db3c5e864b5b52c",
-        "summary.csv": "8ac1cf82630b499d4f804493ad9c44385c5154a09d3332511f0ceeb6eec9632c",
+        "run.log": "fe5ae415c38eb5a1150b8e2fd1045418f41a32b3a2714a1cefcf94c2e1cf66bc",
+        "summary.csv": "5eba28f0eba447c3e4869ee53b076c8b531beffd977d6dc6373849ae0d552b3c",
         "summary.md": "1a6cb72aa66fb19905936b9ca31374c24902c65aba7521198899c00c07a3a207",
-        "traffic-console.log": "3b4f700c664d31b4753fa06f2db047af40e9ad86bdb3bdaa9df854132d852b59"
+        "traffic-console.log": "3c6502be6b370648d6ba0e50b4106989eaea7dbad329951dd973d4eb4e95b514"
       }
     },
     {
@@ -47,7 +47,7 @@
       "sha256": {
         "build.log": "73cad9ae087816314ab564f0232d990ec8e96a11632b91bff7392c89c37dccca",
         "completed.json": "5e2b36ad1bf5d3ecdebfe5b2c3772d1092ea7372227cfd828c36aec9f7e8782f",
-        "environment.json": "d84b0e7e32b881b895ceeb3bb7ca96d930670bf681f5872b404d9064072884f4",
+        "environment.json": "da29794e974881ac106c6b0842deda799e905fb71893a33c9652cf8d35f50367",
         "fig8b-bar-latency-points.csv": "184c1f9d11891a928757a8ca0c2520ee30437c3a07f2e11ba18229d8f83ca123",
         "logs/bar_bw_0.log": "98ffa077e5879c1d73028be3dede2565b2dd187241ac64245196041f6cea590b",
         "logs/bar_bw_1.log": "6d41f60dda84118b658eb11e0467d458abf78314deda1a836b3591e449e1bf3b",
@@ -81,10 +81,10 @@
         "logs/bar_bw_7.log": "1d5cfc6382c2c2e743d705be13091d8bfa41d222f346a773f8826055a2c7e8d3",
         "logs/bar_bw_8.log": "3f35247caf09f58dc492fcf05bf2142c70bab137dce171aeabc8b35be1ebb00a",
         "logs/bar_bw_9.log": "0fe449a2744d1bbd32e50f2264d638da17c9f8f56f86add6c81aafd2191f9739",
-        "run.log": "57caa31e74b921f297619cc2880be0e26b1f4c53bc7b6b581ba131fd83dc374f",
-        "summary.csv": "e100471625e2b0eb5c6ca322df9eb4faf6ad26e91f736e03f4e592c0963d7365",
+        "run.log": "1868c7cc786561147eff5d6ec4f848921418409778cb825b7552e997fecc554b",
+        "summary.csv": "1306e970ceea4a4b93dad3a3f1b7188106d1f6706c6678880a2e4ce584fbc1c9",
         "summary.md": "8093e74e97f2876c27127db3082d94e59095d0c4907bc9bdedc8696b44fc0781",
-        "latency-console.log": "4d70dc1621b2cb9558cf495f43dfd0991cc7da44da170f0261449cffb510943b",
+        "latency-console.log": "de174998461e0c383e09334a8f61d0256d009fbbd2679aea6548ee37c70773f5",
         "system-state-before.json": "32939940beeb0454007d307b28b2fc533dec22cb020c81c903950e9bcfe905f8",
         "system-state-measuring.json": "e14b8657466321bc6eaeefa087724966016f8abf15595d9bfa9e44e8bd263a2a",
         "system-state-restored.json": "32939940beeb0454007d307b28b2fc533dec22cb020c81c903950e9bcfe905f8"

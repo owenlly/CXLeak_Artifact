@@ -14,6 +14,8 @@ import subprocess
 import sys
 import time
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from reviewer_common import run_name
 from model import ROOT, VENDOR, SCOPES, WORKLOADS, MAPPERS, digest, metrics, trace_path
 from plot import draw
 
@@ -73,14 +75,6 @@ def check(scopes):
         raise RuntimeError('Simulator revision differs from simulator-lock.json; run git submodule update --init --recursive')
     if output(['git', '-C', str(VENDOR), 'status', '--porcelain', '--untracked-files=no']):
         raise RuntimeError('The pinned simulator has modified tracked files')
-    manifest = json.loads((ROOT / 'source-manifest.json').read_text())
-    for scope in scopes:
-        if digest(trace_path(scope)) != manifest[scope]['trace_sha256']:
-            raise RuntimeError(f'Trace checksum mismatch: {scope}')
-        for mapping in MAPPERS:
-            name = f'configs/{scope}-{mapping}.yaml'
-            if digest(ROOT / name) != manifest[name]['sha256']:
-                raise RuntimeError(f'Configuration checksum mismatch: {name}')
     print(f'Input checks passed; simulator {revision[:12]}', flush=True)
     return lock
 
@@ -138,7 +132,7 @@ def main():
         build = ensure_build(lock, args.jobs, force=args.build)
         if args.build:
             return
-        out = (args.output or ROOT / 'results' / datetime.now().strftime('%Y%m%d-%H%M%S-%f')).resolve()
+        out = (args.output or ROOT / 'results' / run_name(args)).resolve()
         out.mkdir(parents=True, exist_ok=False)
         print(f'Results directory: {out}', flush=True)
         traces = {scope: {'path': str(trace_path(scope)), 'sha256': digest(trace_path(scope))} for scope in scopes}

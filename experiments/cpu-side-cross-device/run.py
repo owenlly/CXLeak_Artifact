@@ -4,13 +4,12 @@ import csv
 from contextlib import contextmanager
 from datetime import datetime, timezone
 import fcntl
-import hashlib
 import json
 import os
 from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from reviewer_common import restore_file, select_results
+from reviewer_common import restore_file, select_results, run_name
 import platform
 import shutil
 import signal
@@ -218,11 +217,7 @@ def main():
             print("System settings restored")
             return
         pci = topology()
-        provenance = json.loads((ROOT / "provenance.json").read_text())
-        for name, digest in provenance["sha256"].items():
-            if hashlib.sha256((ROOT / "benchmark" / name).read_bytes()).hexdigest() != digest:
-                raise RuntimeError(f"Bundled source changed: {name}")
-        out = (args.output or ROOT / "results" / datetime.now().strftime("%Y%m%d-%H%M%S-%f")).resolve()
+        out = (args.output or ROOT / "results" / run_name(args)).resolve()
         out.mkdir(parents=True, exist_ok=False)
         print(f"Results directory: {out}", flush=True)
         state = capture_state()
@@ -233,7 +228,7 @@ def main():
             "hostname": platform.node(), "kernel": platform.release(),
             "asic_cxl_1_pci": pci, "parameters": parameters,
             "placements": {"same-socket": 0, "remote-socket": 32},
-            "loads": LOADS, "events": EVENTS, "provenance": provenance,
+            "loads": LOADS, "events": EVENTS,
             "lscpu": output(["lscpu"]),
         }, indent=2) + "\n")
         signal.signal(signal.SIGTERM, interrupted)

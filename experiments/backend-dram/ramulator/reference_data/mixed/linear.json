@@ -1,13 +1,13 @@
 {
   "command": [
-    "/home/luyi/research/CXLeak_Artifact/experiments/backend-dram/ramulator/build/ramulator2",
+    "experiments/backend-dram/ramulator/build/ramulator2",
     "-f",
-    "/home/luyi/research/CXLeak_Artifact/experiments/backend-dram/ramulator/results/20261202-015137-062607/mixed/linear.yaml"
+    "experiments/backend-dram/ramulator/results/20261202-015137-062607/mixed/linear.yaml"
   ],
   "returncode": 0,
   "elapsed_seconds": 9.899577895004768,
-  "stats_sha256": "ba921652259e8d7c0eb45ffa026d777c0710feb090dfc295eb1686ec9f54bbee",
-  "config_sha256": "c3c97d446292e6dac5ecffe82e8b7baabd30a30ccede285d1aec7275e1a0ad74",
+  "stats_sha256": "eca109224601d15995d16f5c21a371fd532e461b8ebdb04df4580c5da49d66e9",
+  "config_sha256": "8d24e53336c653091e26b22e02f1bc967af0da298fe1d131625b30816629b0ea",
   "trace_sha256": "8d924f976b3c31fcfac6b7b2644053a2179c409d6c0cca5ab3385eb505d5d69e",
   "metrics": {
     "scope": "mixed",

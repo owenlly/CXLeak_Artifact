@@ -1,7 +1,7 @@
 make: Entering directory '/tmp/tmp1qcqzoaf/benchmark'
 make: Nothing to be done for 'all'.
 make: Leaving directory '/tmp/tmp1qcqzoaf/benchmark'
-[INFO] Output directory: /home/luyi/research/CXLeak_Artifact/experiments/fig7_requests-in-flight/results/20261201-194531-834473/cross-channel
+[INFO] Output directory: experiments/fig7_requests-in-flight/results/20261201-194531-834473/cross-channel
 [INFO] lat_node=2, bw_node=2, lat_core=32, bw_threads=0-31, duration=20s, buf_size=256MB
 [INFO] lat_pattern=seq, bw_pattern=seq, lat_rw=read, bw_rw=read
 [INFO] bw_seq_unroll=64, bw_chase_lanes=1
@@ -1944,5 +1944,5 @@ LATENCY_STATS: avg=1680.73 ns, p90=2311.60 ns, p95=2495.42 ns, p99=2804.01 ns, a
 [bw 31] LATENCY_STATS: avg=1680.73 ns, p90=2311.60 ns, p95=2495.42 ns, p99=2804.01 ns, accesses=4194304
 
 [DONE] All runs finished.
-[DONE] Summary CSV: /home/luyi/research/CXLeak_Artifact/experiments/fig7_requests-in-flight/results/20261201-194531-834473/cross-channel/summary.csv
-[DONE] Summary Markdown: /home/luyi/research/CXLeak_Artifact/experiments/fig7_requests-in-flight/results/20261201-194531-834473/cross-channel/summary.md
+[DONE] Summary CSV: experiments/fig7_requests-in-flight/results/20261201-194531-834473/cross-channel/summary.csv
+[DONE] Summary Markdown: experiments/fig7_requests-in-flight/results/20261201-194531-834473/cross-channel/summary.md

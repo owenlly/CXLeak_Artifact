@@ -34,7 +34,7 @@
   },
   "traces": {
     "mixed": {
-      "path": "/home/luyi/research/CXLeak_Artifact/experiments/backend-dram/ramulator/benchmark/ramulator2/experiments/mapping_compare/traces/mixed4/ls_hybrid50_mixed4_rw80_1M.trace",
+      "path": "experiments/backend-dram/ramulator/benchmark/ramulator2/experiments/mapping_compare/traces/mixed4/ls_hybrid50_mixed4_rw80_1M.trace",
       "sha256": "8d924f976b3c31fcfac6b7b2644053a2179c409d6c0cca5ab3385eb505d5d69e"
     }
   },

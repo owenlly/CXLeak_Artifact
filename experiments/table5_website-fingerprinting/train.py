@@ -5,7 +5,7 @@ from pathlib import Path
 import platform
 import time
 
-from model import DEVICES, ROOT, SCOPES, class_names, data_directory, numpy_directory, sha256, verify_files, write_json
+from model import DEVICES, ROOT, SCOPES, class_names, data_directory, numpy_directory, sha256, input_hashes, write_json
 
 
 def main():
@@ -26,7 +26,7 @@ def main():
     inputs = [str((data_directory(args.device) / 'classes.json').relative_to(ROOT))] + [
         str((directory / f'{name}_{split}.npy').relative_to(ROOT))
         for split in splits for name in ('X', 'y', 'indices')]
-    hashes = verify_files(inputs)
+    hashes = input_hashes(inputs)
     sites = class_names(args.device)
     out = (args.output or ROOT / 'training' / args.device / args.scope /
            datetime.now().strftime('%Y%m%d-%H%M%S-%f')).resolve()

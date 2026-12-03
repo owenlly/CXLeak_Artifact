@@ -3,7 +3,7 @@
     "threads": 1,
     "started_epoch": 1796185123.3274095,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0",
       "-n",
@@ -14,7 +14,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -36,7 +36,7 @@
     "threads": 2,
     "started_epoch": 1796185199.6816783,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1",
       "-n",
@@ -47,7 +47,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -69,7 +69,7 @@
     "threads": 3,
     "started_epoch": 1796185275.9418943,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2",
       "-n",
@@ -80,7 +80,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -102,7 +102,7 @@
     "threads": 4,
     "started_epoch": 1796185351.9007766,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3",
       "-n",
@@ -113,7 +113,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -135,7 +135,7 @@
     "threads": 5,
     "started_epoch": 1796185427.2583888,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4",
       "-n",
@@ -146,7 +146,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -168,7 +168,7 @@
     "threads": 6,
     "started_epoch": 1796185501.713562,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5",
       "-n",
@@ -179,7 +179,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -201,7 +201,7 @@
     "threads": 7,
     "started_epoch": 1796185575.6675153,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5,6",
       "-n",
@@ -212,7 +212,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -234,7 +234,7 @@
     "threads": 8,
     "started_epoch": 1796185651.7217612,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5,6,7",
       "-n",
@@ -245,7 +245,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -267,7 +267,7 @@
     "threads": 9,
     "started_epoch": 1796185727.076218,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5,6,7,8",
       "-n",
@@ -278,7 +278,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -300,7 +300,7 @@
     "threads": 10,
     "started_epoch": 1796185802.3304694,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5,6,7,8,9",
       "-n",
@@ -311,7 +311,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -333,7 +333,7 @@
     "threads": 11,
     "started_epoch": 1796185877.5836747,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5,6,7,8,9,10",
       "-n",
@@ -344,7 +344,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -366,7 +366,7 @@
     "threads": 12,
     "started_epoch": 1796185953.036489,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5,6,7,8,9,10,11",
       "-n",
@@ -377,7 +377,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -399,7 +399,7 @@
     "threads": 13,
     "started_epoch": 1796186028.6898937,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5,6,7,8,9,10,11,12",
       "-n",
@@ -410,7 +410,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -432,7 +432,7 @@
     "threads": 14,
     "started_epoch": 1796186104.4438937,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5,6,7,8,9,10,11,12,13",
       "-n",
@@ -443,7 +443,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -465,7 +465,7 @@
     "threads": 15,
     "started_epoch": 1796186179.296271,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14",
       "-n",
@@ -476,7 +476,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -498,7 +498,7 @@
     "threads": 16,
     "started_epoch": 1796186254.04872,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15",
       "-n",
@@ -509,7 +509,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -531,7 +531,7 @@
     "threads": 17,
     "started_epoch": 1796186328.4034042,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16",
       "-n",
@@ -542,7 +542,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -564,7 +564,7 @@
     "threads": 18,
     "started_epoch": 1796186402.5560656,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17",
       "-n",
@@ -575,7 +575,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -597,7 +597,7 @@
     "threads": 19,
     "started_epoch": 1796186476.3084788,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18",
       "-n",
@@ -608,7 +608,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -630,7 +630,7 @@
     "threads": 20,
     "started_epoch": 1796186550.3612652,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19",
       "-n",
@@ -641,7 +641,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -663,7 +663,7 @@
     "threads": 21,
     "started_epoch": 1796186624.3165405,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
       "-n",
@@ -674,7 +674,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -696,7 +696,7 @@
     "threads": 22,
     "started_epoch": 1796186698.6705682,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21",
       "-n",
@@ -707,7 +707,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -729,7 +729,7 @@
     "threads": 23,
     "started_epoch": 1796186773.1278653,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22",
       "-n",
@@ -740,7 +740,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -762,7 +762,7 @@
     "threads": 24,
     "started_epoch": 1796186847.6878998,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23",
       "-n",
@@ -773,7 +773,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -795,7 +795,7 @@
     "threads": 25,
     "started_epoch": 1796186922.647568,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24",
       "-n",
@@ -806,7 +806,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -828,7 +828,7 @@
     "threads": 26,
     "started_epoch": 1796186997.5087225,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25",
       "-n",
@@ -839,7 +839,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -861,7 +861,7 @@
     "threads": 27,
     "started_epoch": 1796187072.6717393,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26",
       "-n",
@@ -872,7 +872,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -894,7 +894,7 @@
     "threads": 28,
     "started_epoch": 1796187148.1319633,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27",
       "-n",
@@ -905,7 +905,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -927,7 +927,7 @@
     "threads": 29,
     "started_epoch": 1796187223.5982678,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28",
       "-n",
@@ -938,7 +938,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -960,7 +960,7 @@
     "threads": 30,
     "started_epoch": 1796187299.452548,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29",
       "-n",
@@ -971,7 +971,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -993,7 +993,7 @@
     "threads": 31,
     "started_epoch": 1796187377.4081414,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30",
       "-n",
@@ -1004,7 +1004,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",
@@ -1026,7 +1026,7 @@
     "threads": 32,
     "started_epoch": 1796187456.1648538,
     "bandwidth_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/bandwidth/bandwidth",
       "-B",
       "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31",
       "-n",
@@ -1037,7 +1037,7 @@
       "256"
     ],
     "latency_command": [
-      "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
+      "experiments/fig18_cxlguard/results/20261202-033710-250141/build/latency/latency",
       "-c",
       "33",
       "-n",

@@ -1,4 +1,4 @@
-[INFO] Output directory: /home/luyi/research/CXLeak_Artifact/experiments/fig8_cxl-io/results/20261201-211728-080160/latency
+[INFO] Output directory: experiments/fig8_cxl-io/results/20261201-211728-080160/latency
 [INFO] BDF=0000:16:00.0
 [INFO] duration=cxl_io_test defaults
 [INFO] lat_core=32

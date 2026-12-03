@@ -1,6 +1,6 @@
 {
   "device": "asic-cxl-1",
-  "source": "/home/luyi/research/CXLeak_Artifact/experiments/backend-dram/row-hit-position/results/20261202-031118-197741",
+  "source": "experiments/backend-dram/row-hit-position/results/20261202-031118-197741",
   "parameters": {
     "pairs": 100,
     "repeats": 2000,

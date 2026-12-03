@@ -1,7 +1,7 @@
 [
   "/tmp/tmpdoya_aej/benchmark/row_hit",
   "--out",
-  "/home/luyi/research/CXLeak_Artifact/experiments/backend-dram/row-hit-position/results/20261202-030921-104402/asic-cxl-2",
+  "experiments/backend-dram/row-hit-position/results/20261202-030921-104402/asic-cxl-2",
   "--pairs",
   "100",
   "--repeats",

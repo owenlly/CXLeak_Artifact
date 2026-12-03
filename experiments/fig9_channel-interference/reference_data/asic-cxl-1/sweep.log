@@ -1,4 +1,4 @@
-[INFO] Output directory: /home/luyi/research/CXLeak_Artifact/experiments/fig9_channel-interference/results/20261202-003309-058135/asic-cxl-1
+[INFO] Output directory: experiments/fig9_channel-interference/results/20261202-003309-058135/asic-cxl-1
 [INFO] dual-channel sweep configuration
 [INFO] batch1: threads=16, cores=0-15, node=2, channel=0, stride=128, rw=read, pattern=seq
 [INFO] batch2: threads=0-16, core_start=16, node=2, channel=1, stride=128, rw=read, pattern=seq
@@ -1840,4 +1840,4 @@ PLACEMENT: phase=after, node=2, pages=65536, aligned_128=1
 SUMMARY: batch1_threads=16, batch1_channel=0, batch1_bw=11513.60 MB/s, batch2_threads=16, batch2_channel=1, batch2_bw=11622.39 MB/s, total_bw=23135.99 MB/s
 [DONE] SUMMARY: batch1_threads=16, batch1_channel=0, batch1_bw=11513.60 MB/s, batch2_threads=16, batch2_channel=1, batch2_bw=11622.39 MB/s, total_bw=23135.99 MB/s
 
-[DONE] Summary CSV: /home/luyi/research/CXLeak_Artifact/experiments/fig9_channel-interference/results/20261202-003309-058135/asic-cxl-1/summary.csv
+[DONE] Summary CSV: experiments/fig9_channel-interference/results/20261202-003309-058135/asic-cxl-1/summary.csv

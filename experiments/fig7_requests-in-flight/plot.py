@@ -69,7 +69,7 @@ def main():
             inputs[scope] = {label: source for label in SCOPES[scope][2]}
         for label, source in inputs[scope].items():
             read_sweep(case_directory(source, label) / "summary.csv")
-    out = plot_output(ROOT, args.output, {f"{scope}/{label}": source
+    out = plot_output(ROOT, args, {f"{scope}/{label}": source
                       for scope, sources in inputs.items() for label, source in sources.items()})
     for scope in scopes:
         render_scope(scope, inputs[scope], out)

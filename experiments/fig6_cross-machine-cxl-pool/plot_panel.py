@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-import argparse
 import csv
 from pathlib import Path
 
@@ -125,7 +124,7 @@ def plot_bw_contention(data_root: Path, output_root: Path):
         markevery=MARKEREVERY,
         linewidth=LINEWIDTH,
         markersize=MARKERSIZE,
-        label="H0 BW (64 threads)",
+        label="H0 BW (24 threads)",
     )
     ax.plot(x, h1_bw, color=RED, marker="x", markevery=MARKEREVERY, linewidth=LINEWIDTH, markersize=MARKERSIZE, label="H1 BW")
 
@@ -160,18 +159,3 @@ def plot_bw_contention(data_root: Path, output_root: Path):
     print(out_pdf)
 
 
-def main():
-    parser = argparse.ArgumentParser(description="Generate Pool-CXL cross-machine plots.")
-    script_dir = Path(__file__).resolve().parent
-    experiment_dir = script_dir.parent
-    parser.add_argument("--data-root", type=Path, default=experiment_dir / "data")
-    parser.add_argument("--output-root", type=Path, default=experiment_dir / "plots")
-    args = parser.parse_args()
-
-    setup_style()
-    plot_latency_vs_bw(args.data_root, args.output_root)
-    plot_bw_contention(args.data_root, args.output_root)
-
-
-if __name__ == "__main__":
-    main()

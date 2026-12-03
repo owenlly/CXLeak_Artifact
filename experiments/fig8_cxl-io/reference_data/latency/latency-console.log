@@ -1,4 +1,4 @@
-[INFO] Output directory: /home/luyi/research/CXLeak_Artifact/experiments/fig8_cxl-io/results/20261201-211728-080160/latency
+[INFO] Output directory: experiments/fig8_cxl-io/results/20261201-211728-080160/latency
 [INFO] BDF=0000:16:00.0
 [INFO] duration=cxl_io_test defaults
 [INFO] lat_core=32
@@ -1335,5 +1335,5 @@
 [bar bw=31] avg=45546 cycles, min=34394 cycles, max=8288010 cycles, accesses=454639, bw=22814.47 MB/s
 
 [DONE] All runs finished.
-[DONE] Summary CSV: /home/luyi/research/CXLeak_Artifact/experiments/fig8_cxl-io/results/20261201-211728-080160/latency/summary.csv
-[DONE] Summary Markdown: /home/luyi/research/CXLeak_Artifact/experiments/fig8_cxl-io/results/20261201-211728-080160/latency/summary.md
+[DONE] Summary CSV: experiments/fig8_cxl-io/results/20261201-211728-080160/latency/summary.csv
+[DONE] Summary Markdown: experiments/fig8_cxl-io/results/20261201-211728-080160/latency/summary.md

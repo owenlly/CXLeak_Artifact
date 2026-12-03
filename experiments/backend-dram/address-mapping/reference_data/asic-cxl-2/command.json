@@ -1,7 +1,7 @@
 [
   "/tmp/tmpfu7g28lo/benchmark/mapping",
   "--out",
-  "/home/luyi/research/CXLeak_Artifact/experiments/backend-dram/address-mapping/results/20261201-234101-218294/asic-cxl-2",
+  "experiments/backend-dram/address-mapping/results/20261201-234101-218294/asic-cxl-2",
   "--pairs",
   "100",
   "--repeats",

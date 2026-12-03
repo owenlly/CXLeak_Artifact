@@ -58,7 +58,7 @@ def main():
     mode = environment["parameters"]["BW_RW"]
     if args.bw_mode and mode != args.bw_mode:
         parser.error("The specified results use a different bandwidth mode")
-    out = plot_output(ROOT, args.output, {mode: source})
+    out = plot_output(ROOT, args, {mode: source})
     draw(source / "summary.csv", out / "cross_device_interference.pdf", mode)
 
 

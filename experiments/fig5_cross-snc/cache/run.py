@@ -8,11 +8,14 @@ import json
 import os
 from pathlib import Path
 import platform
+import sys
 import shutil
 import subprocess
 import tempfile
 import time
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from reviewer_common import run_name
 from plot import plot_results
 
 ROOT = Path(__file__).resolve().parent
@@ -149,7 +152,7 @@ def main():
             parser.error("--sizes-mib values must be positive")
     else:
         sizes = default_sizes(info["llc_mib"])
-    out = (args.output or ROOT / "results" / datetime.now().strftime("%Y%m%d-%H%M%S-%f")).resolve()
+    out = (args.output or ROOT / "results" / run_name(args)).resolve()
     out.mkdir(parents=True, exist_ok=False)
     print(f"Results directory: {out}", flush=True)
     metadata = {**info, "hostname": platform.node(), "kernel": platform.release(),

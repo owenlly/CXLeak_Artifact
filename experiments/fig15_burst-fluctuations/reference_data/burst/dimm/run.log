@@ -19,7 +19,7 @@
   Latency R/W mode   : read
   Bandwidth R/W mode : read
   Latency p95/p99    : disabled
-  Latency time-series: 10 us bins -> /home/luyi/research/cxl_contention_security/bandwidth-latency_burst_drain/results_paper/marginal_pulse_stride64_dimm24_1t_100ms_20260616_203027/dimm_bg24t_pulse1t/latency_timeseries.csv
+  Latency time-series: 10 us bins -> cxl_contention_security/bandwidth-latency_burst_drain/results_paper/marginal_pulse_stride64_dimm24_1t_100ms_20260616_203027/dimm_bg24t_pulse1t/latency_timeseries.csv
   Latency ISA path   : AVX disabled (scalar 64-bit load/store)
   Bandwidth ISA path : AVX disabled (scalar 64-bit load/store)
   Buffer size/thread : 256 MB
@@ -34,7 +34,7 @@ Starting test...
 
 === Results ===
   Latency (avg)       : 196.34 ns  (total accesses: 12582912)
-  Latency time-series : /home/luyi/research/cxl_contention_security/bandwidth-latency_burst_drain/results_paper/marginal_pulse_stride64_dimm24_1t_100ms_20260616_203027/dimm_bg24t_pulse1t/latency_timeseries.csv
+  Latency time-series : cxl_contention_security/bandwidth-latency_burst_drain/results_paper/marginal_pulse_stride64_dimm24_1t_100ms_20260616_203027/dimm_bg24t_pulse1t/latency_timeseries.csv
   BW thread  0 (core   1, mode read   ): 2633.33 MB/s  (13166.66 MB total)
   BW thread  1 (core   2, mode read   ): 2634.04 MB/s  (13170.20 MB total)
   BW thread  2 (core   3, mode read   ): 2635.41 MB/s  (13177.07 MB total)

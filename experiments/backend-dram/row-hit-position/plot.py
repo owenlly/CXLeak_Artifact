@@ -155,7 +155,7 @@ def main():
     args = parser.parse_args()
     devices = tuple(DEVICES) if args.device == 'all' else (args.device,)
     inputs = {device: select_results(ROOT, args.results, devices=[device]) for device in devices}
-    destination = plot_output(ROOT, args.output, inputs)
+    destination = plot_output(ROOT, args, inputs)
     for device, source in inputs.items():
         draw(analyze_device(source, device, destination), destination)
 

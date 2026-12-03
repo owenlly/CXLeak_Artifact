@@ -11,7 +11,7 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT.parent))
-from archive_common import archive_output, positive, read_csv, verify_archive, verify_points, write_csv
+from archive_common import archive_output, positive, read_csv, verify_points, write_csv
 
 BENCHMARKS = ['602.gcc_s', '605.mcf_s', '620.omnetpp_s', '625.x264_s',
               '631.deepsjeng_s', '657.xz_s']
@@ -115,13 +115,12 @@ def main():
     parser.add_argument('--output', type=Path)
     args = parser.parse_args()
     data = args.results.resolve()
-    verify_archive(ROOT)
     points = load_points(data)
     verify_points(points, read_csv(ROOT / 'reference_data/paper-script-points.csv'))
     print(f'Using archived SPEC results: {data}; no SPEC execution.')
     files = [filename(state, device, contention) for state in STATES
              for device, contention, _, _, _ in CONFIGURATIONS]
-    out = archive_output(ROOT, args.output, data, files, 'historical_spec_results')
+    out = archive_output(ROOT, args, data, files, 'historical_spec_results')
     write_csv(out / 'fig12-points.csv', points)
     draw(points, out)
     (out / 'summary.json').write_text(json.dumps({

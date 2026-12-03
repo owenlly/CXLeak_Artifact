@@ -13,7 +13,7 @@ import unittest
 
 EXPERIMENTS = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(EXPERIMENTS))
-from reviewer_common import select_results, restore_file, plot_output, case_directory
+from reviewer_common import select_results, restore_file, plot_output, case_directory, run_name
 
 
 class CaseDirectory(unittest.TestCase):
@@ -145,34 +145,83 @@ class ResultSelection(unittest.TestCase):
         record = json.loads((first / "plot-inputs.json").read_text())
         self.assertEqual(record["results"]["dimm"], str(source))
 
+    def test_directories_are_named_after_what_was_run(self):
+        from argparse import Namespace
+        stamp = r"-\d{8}-\d{6}-\d{6}$"
+        cases = [
+            (Namespace(device="dimm", output=None), "dimm"),
+            (Namespace(device="asic-cxl-1", scope="cross-vm", output=None), "asic-cxl-1-cross-vm"),
+            (Namespace(bw_mode="write", output=None), "bw-write"),
+            (Namespace(device="all", require_snc2=True, require_non_snc=False), "all-snc2"),
+            (Namespace(device="all", scope=None, results=Path("reference_data")),
+             "all-reference_data"),
+            (Namespace(results=self.root / "reference_data", output=None), "reference_data"),
+        ]
+        for args, label in cases:
+            with self.subTest(label=label):
+                self.assertRegex(run_name(args), "^" + re.escape(label) + stamp)
+        self.assertRegex(run_name(None), "^" + stamp[1:])
+        source = self.run_record("dimm", 1)
+        plots = plot_output(self.root, Namespace(device="dimm", output=None), {"dimm": source})
+        self.assertRegex(plots.name, "^dimm" + stamp)
+        self.assertEqual(plots.parent, (self.root / "plots").resolve())
+        chosen = self.root / "elsewhere"
+        self.assertEqual(plot_output(self.root, Namespace(device="dimm", output=chosen), {}),
+                         chosen.resolve())
+
 
 class DocumentedCommands(unittest.TestCase):
+    @staticmethod
+    def readmes():
+        """READMEs that give reviewer commands, as selected by the smoke test."""
+        import quick_check
+        return list(quick_check.experiment_readmes())
+
+    @staticmethod
+    def commands(readme):
+        """Shell-parsed command lines from the README's sh blocks, without comments."""
+        for block in re.findall(r"```sh\n(.*?)```", readme.read_text(), re.S):
+            for line in block.splitlines():
+                argv = shlex.split(line, comments=True)
+                if argv:
+                    yield line, argv
+
     def test_readmes_keep_the_shared_command_convention(self):
-        for readme in EXPERIMENTS.glob("**/README.md"):
-            if not (readme.parent / "run.py").is_file():
-                continue
+        readmes = self.readmes()
+        self.assertGreater(len(readmes), 20)
+        for readme in readmes:
             text = readme.read_text()
+            live = (readme.parent / "run.py").is_file()
+            changes_settings = "sudo python3 run.py" in text
+            headings = ["Plot", "Expected results"]
+            if live:
+                headings.append("Run")
+            if changes_settings:
+                headings.append("After a hard interruption")
             with self.subTest(readme=str(readme)):
-                for heading in ("Setup", "Check", "Run", "Plot saved measurements",
-                                "Restore after a hard interruption"):
+                for heading in headings:
                     self.assertIn(f"## {heading}\n", text)
-                self.assertNotRegex(text, r"your-|run1|\$[A-Z]")
-                for block in re.findall(r"```sh\n(.*?)```", text, re.S):
-                    for line in block.splitlines():
-                        argv = shlex.split(line)
-                        if "python3" not in argv:
-                            continue
-                        self.assertNotIn("--output", argv)
-                        self.assertNotIn("--remote-results", argv)
-                        if "--results" in argv:
-                            self.assertEqual(argv[argv.index("--results") + 1], "reference_data")
+                self.assertNotRegex(text, r"your-|run1|\$[A-Z]|/home/")
+                restores = 0
+                for _, argv in self.commands(readme):
+                    if "python3" not in argv:
+                        continue
+                    self.assertNotIn("--output", argv)
+                    self.assertNotIn("--remote-results", argv)
+                    if "--results" in argv:
+                        self.assertEqual(argv[argv.index("--results") + 1], "reference_data")
+                    restores += argv[-2:] == ["--restore", "latest"]
+                self.assertEqual(restores, 1 if changes_settings else 0)
 
     def test_every_python_command_parses_without_running_measurements(self):
-        # Stop immediately after argument parsing, before hardware or output changes.
-        wrapper = '''import argparse, runpy, sys
+        # Stop immediately after argument parsing, before hardware or output changes,
+        # and report the directory name the command would use.
+        wrapper = f'''import argparse, runpy, sys
+sys.path.insert(0, {str(EXPERIMENTS)!r})
+import reviewer_common
 original = argparse.ArgumentParser.parse_args
 def parse_only(self, *args, **kwargs):
-    original(self, *args, **kwargs)
+    print("DIRECTORY", reviewer_common.run_name(original(self, *args, **kwargs)))
     raise SystemExit(0)
 argparse.ArgumentParser.parse_args = parse_only
 sys.argv = sys.argv[1:]
@@ -180,25 +229,44 @@ sys.path.insert(0, ".")
 runpy.run_path(sys.argv[0], run_name="__main__")
 '''
         checked = 0
-        for readme in EXPERIMENTS.glob("**/README.md"):
-            if not (readme.parent / "run.py").is_file():
-                continue
-            for block in re.findall(r"```sh\n(.*?)```", readme.read_text(), re.S):
-                for line in block.splitlines():
-                    argv = shlex.split(line)
-                    if argv[:1] == ["sudo"]:
-                        argv = argv[1:]
-                    if not argv or argv[0] != "python3":
-                        continue
-                    # Environment setup is not an experiment entry point.
-                    if argv[1:3] in (["-m", "venv"], ["-m", "pip"]):
-                        continue
-                    with self.subTest(readme=str(readme), command=line):
-                        result = subprocess.run([sys.executable, "-c", wrapper, *argv[1:]],
-                                                cwd=readme.parent, capture_output=True, text=True)
-                        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
-                    checked += 1
-        self.assertGreater(checked, 40)
+        for readme in self.readmes():
+            for line, argv in self.commands(readme):
+                if argv[:1] == ["sudo"]:
+                    argv = argv[1:]
+                if argv[0] != "python3":
+                    continue
+                # Environment setup is not an experiment entry point.
+                if argv[1:3] in (["-m", "venv"], ["-m", "pip"]):
+                    continue
+                with self.subTest(readme=str(readme), command=line):
+                    result = subprocess.run([sys.executable, "-c", wrapper, *argv[1:]],
+                                            cwd=readme.parent, capture_output=True, text=True)
+                    self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+                    creates_directory = (argv[1] in ("run.py", "plot.py") and
+                                         not {"--check", "--restore", "--build"} & set(argv))
+                    if creates_directory:
+                        # The directory is named after the selected options, then the time.
+                        name = result.stdout.rsplit("DIRECTORY ", 1)[1].strip()
+                        self.assertRegex(name, r"^[A-Za-z0-9._-]+-\d{8}-\d{6}-\d{6}$")
+                        for option in ("--device", "--scope", "--results"):
+                            if option in argv:
+                                self.assertIn(argv[argv.index(option) + 1], name)
+                checked += 1
+        self.assertGreater(checked, 100)
+
+    def test_smoke_test_selects_only_commands_that_need_no_sudo(self):
+        import quick_check
+        selected = [(kind, argv) for readme in self.readmes()
+                    for kind, argv in quick_check.safe_commands(readme, True, True)]
+        self.assertGreater(sum(kind == "check" for kind, _ in selected), 20)
+        self.assertGreater(sum(kind == "plot" for kind, _ in selected), 30)
+        for kind, argv in selected:
+            with self.subTest(command=argv):
+                self.assertNotIn("--restore", argv)
+                if kind == "check":
+                    self.assertIn("--check", argv)
+                else:
+                    self.assertEqual(argv[0], "plot.py")
 
 
 if __name__ == "__main__":

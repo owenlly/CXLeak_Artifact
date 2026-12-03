@@ -3,6 +3,7 @@ from datetime import datetime, timezone
 import json
 from pathlib import Path
 import platform
+import re
 
 
 def case_directory(directory, case):
@@ -81,9 +82,30 @@ def select_results(root, explicit=None, *, devices=(), bw_mode=None, snc2=None, 
     return result
 
 
-def plot_output(root, explicit, inputs):
+def run_name(args=None):
+    """Name a new results or plots directory after what was run, then the time.
+
+    `--device dimm` gives `dimm-20261203-221847-652990`; a redraw of the archived data
+    (`--results reference_data`) gives `dimm-reference_data-20261203-221847-652990`.
+    """
+    parts = [getattr(args, option, None) for option in ("device", "scope")]
+    if getattr(args, "bw_mode", None):
+        parts.append(f"bw-{args.bw_mode}")
+    if getattr(args, "require_snc2", False):
+        parts.append("snc2")
+    if getattr(args, "require_non_snc", False):
+        parts.append("non-snc")
+    if getattr(args, "results", None):
+        parts.append(Path(args.results).name)
+    parts.append(datetime.now().strftime("%Y%m%d-%H%M%S-%f"))
+    return "-".join(re.sub(r"[^A-Za-z0-9._]+", "-", str(part)).strip("-") for part in parts if part)
+
+
+def plot_output(root, args, inputs):
+    """Create a new plots directory for the parsed command line and record its inputs."""
+    explicit = args.output if args is not None else None
     output = (Path(explicit) if explicit is not None else
-              Path(root) / "plots" / datetime.now().strftime("%Y%m%d-%H%M%S-%f"))
+              Path(root) / "plots" / run_name(args))
     output = output.resolve()
     output.mkdir(parents=True, exist_ok=False)
     (output / "plot-inputs.json").write_text(json.dumps({

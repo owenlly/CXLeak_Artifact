@@ -93,7 +93,7 @@ def main():
     remote_data = source / "remote" if (source / "remote").is_dir() else case_directory(source, args.device)
     read_sweep(local_data / "summary.csv")
     read_sweep(remote_data / "summary.csv")
-    out = plot_output(ROOT, args.output, {"local": local_data.resolve(), "remote": remote_data})
+    out = plot_output(ROOT, args, {"local": local_data.resolve(), "remote": remote_data})
     draw_comparison(local_data / "summary.csv", remote_data / "summary.csv",
                     out / f"{args.device}-remote-socket.pdf", args.device)
 

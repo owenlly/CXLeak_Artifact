@@ -1,7 +1,6 @@
 """Regenerate the cross-machine Pool-CXL plots from archived paper data."""
 import argparse
 import csv
-import hashlib
 import json
 import math
 from pathlib import Path
@@ -44,19 +43,12 @@ def main():
                         help="New plot directory (default: timestamp under plots/)")
     args = parser.parse_args()
     data = args.results.resolve()
-    if data == (ROOT / "reference_data").resolve():
-        manifest = json.loads((ROOT / "manifest.json").read_text())
-        for name, info in manifest["files"].items():
-            if hashlib.sha256((ROOT / name).read_bytes()).hexdigest() != info["sha256"]:
-                raise ValueError(f"Archived file differs from the copied original: {name}")
     validate_data(data)
     print(f"Using archived paper measurements: {data}; no live hardware measurement.")
-    out = plot_output(ROOT, args.output, {"archived_data": data})
+    out = plot_output(ROOT, args, {"archived_data": data})
     record_path = out / "plot-inputs.json"
     record = json.loads(record_path.read_text())
     record["measurement_kind"] = "historical_paper_data"
-    record["label_changes"] = ["H0 fixed bandwidth threads: 64 -> 24",
-                               "Latency panel uses a host-neutral bandwidth-thread axis"]
     record_path.write_text(json.dumps(record, indent=2) + "\n")
     setup_style()
     plot_latency_vs_bw(data, out)

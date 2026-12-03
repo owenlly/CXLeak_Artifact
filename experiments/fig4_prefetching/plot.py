@@ -115,7 +115,7 @@ def main():
     for device in devices:
         for case in ['write-bw-read-lat-off', 'write-bw-read-lat-on']:
             read_sweep(sources[device] / device / case / "summary.csv")
-    out = plot_output(ROOT, args.output, sources)
+    out = plot_output(ROOT, args, sources)
     for device in devices:
         render_device(sources[device], device, out)
 

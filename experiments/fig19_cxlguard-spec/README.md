@@ -1,55 +1,24 @@
-# Figure 19 — Memory DoS under CXLGuard
+# Figure 19 — CXLGuard with SPEC
 
-These plots compare SPEC CPU2017 runtimes without competing memory traffic
-and with two CXLGuard protection methods. The methods limit bandwidth and
-CPU time or move memory to another device. The figure is redrawn from
-archived results for five benchmarks without running SPEC.
+Compares SPEC runtimes without an aggressor and with CPU capping or page migration.
+Uses archived results; SPEC is not provided and a complete rerun takes many hours.
 
-## Setup
+## Plot
 
-Python 3, NumPy and Matplotlib are required. From the artifact root:
+From the artifact root; requires Python 3, NumPy and Matplotlib (1–3 s):
 
 ```sh
 cd experiments/fig19_cxlguard-spec
-```
-
-SPEC CPU2017, its inputs and executables are not distributed; a full live
-benchmark rerun takes many hours. This experiment uses archived results and
-requires no sudo, hardware/BIOS configuration, or machine-setting changes.
-
-## Plot saved measurements
-
-Regenerate the figure (about 1–3 seconds; no sudo):
-
-```sh
 python3 plot.py
 ```
 
-The command reads `602.gcc_s`, `605.mcf_s`, `620.omnetpp_s`, `631.deepsjeng_s`,
-and `657.xz_s`, each under three configurations: no aggressor, MBA plus CPU
-cap, and page migration. It verifies the archive, checks all 15 normalized runtime values
-against the paper's stored points, and prints a new timestamped directory
-under `plots/`, containing:
-
-- `fig19-cxlguard-spec.pdf` and `.png`;
-- `fig19-points.csv`, including runtime in seconds and normalized runtime;
-- `summary.json` and `plot-inputs.json`, recording the inputs and checksums.
-
-Repeating the command creates a new directory. No SPEC installation, CXL
-hardware or machine-setting changes are needed.
-
-Reference CSVs are grouped by configuration in `reference_data/no-aggressor/`,
-`reference_data/mba-cpu-cap/`, and `reference_data/page-migration/`, each
-containing `results.csv`.
-
-The original CSVs and plotting source are in `reference_data/`; the original
-paper PDF is in `reference_plots/`. Source paths and checksums are recorded
-in `manifest.json`.
+Reads `reference_data/` and writes `fig19-cxlguard-spec.pdf` plus plotted CSVs to
+`plots/<run>-<timestamp>/`.
 
 ## Expected results
 
-Runtime is divided by the same benchmark's no-aggressor runtime. A protected
-result near 1 indicates performance close to that baseline; values above 1
-show remaining slowdown. Compare `fig19-points.csv` with the saved points in
-`reference_data/`, and the figure with `reference_plots/`. The command neither
-runs SPEC nor applies resource controls to the host.
+Runtime is divided by the same benchmark's no-aggressor runtime, so a value near 1 means
+the mitigation recovers baseline performance. In the archived data, both policies bring
+runtime back toward the baseline: about 1.4× on average with MBA plus CPU capping and 1.2×
+with page migration. `fig19-points.csv` and the PDF should match `reference_data/` and
+`reference_plots/`.

@@ -72,7 +72,7 @@ def main():
     args = parser.parse_args()
     policies = tuple(POLICIES) if args.scope == 'all' else (args.scope,)
     inputs = {policy: select_results(ROOT, args.results, scope=policy) for policy in policies}
-    draw(inputs, plot_output(ROOT, args.output, inputs))
+    draw(inputs, plot_output(ROOT, args, inputs))
 
 
 if __name__ == '__main__':

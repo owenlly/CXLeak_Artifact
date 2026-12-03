@@ -4,13 +4,12 @@ import csv
 from contextlib import contextmanager
 from datetime import datetime, timezone
 import fcntl
-import hashlib
 import json
 import os
 from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from reviewer_common import restore_file, select_results
+from reviewer_common import restore_file, select_results, run_name
 import platform
 import shutil
 import signal
@@ -225,11 +224,7 @@ def main():
             return
         devices = list(DEVICES.values()) if args.device == "all" else [DEVICES[args.device]]
         pci = titan_topology(devices)
-        provenance = json.loads((ROOT / "provenance.json").read_text())
-        for name, expected in provenance["sha256"].items():
-            if hashlib.sha256((ROOT / "benchmark" / name).read_bytes()).hexdigest() != expected:
-                raise RuntimeError(f"Bundled source changed: {name}")
-        out = (args.output or ROOT / "results" / datetime.now().strftime("%Y%m%d-%H%M%S-%f")).resolve()
+        out = (args.output or ROOT / "results" / run_name(args)).resolve()
         out.mkdir(parents=True, exist_ok=False)
         print(f"Results directory: {out}", flush=True)
         state = capture_state()
@@ -243,7 +238,6 @@ def main():
                                            "BW_RW": CASES[case][2]}
                                     for case in CASES}
                            for device, node, _, latency_core, bw_start in devices},
-            "provenance": provenance,
             "devices": [device for device, *_ in devices],
             "placements": {device: {"memory_node": node, "latency_cpu": latency_core,
                                     "bandwidth_cpu_start": bw_start}

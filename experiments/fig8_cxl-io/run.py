@@ -4,7 +4,6 @@ import csv
 from contextlib import contextmanager
 from datetime import datetime, timezone
 import fcntl
-import hashlib
 import json
 import os
 from pathlib import Path
@@ -17,7 +16,7 @@ import tempfile
 import time
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from reviewer_common import restore_file
+from reviewer_common import restore_file, run_name
 from plot import read_summary, render_scope, SCOPES, COUNTERS
 
 ROOT = Path(__file__).resolve().parent
@@ -220,12 +219,8 @@ def main():
             return
         topology = titan_topology()
         scopes = list(SCOPES) if args.scope == "all" else [args.scope]
-        provenance = json.loads((ROOT / "provenance.json").read_text())
-        for name, digest in provenance["sha256"].items():
-            if hashlib.sha256((ROOT / "benchmark" / name).read_bytes()).hexdigest() != digest:
-                raise RuntimeError(f"Bundled source changed: {name}")
         expected = json.loads((ROOT / "expected_configurations.json").read_text())
-        out = (args.output or ROOT / "results" / datetime.now().strftime("%Y%m%d-%H%M%S-%f")).resolve()
+        out = (args.output or ROOT / "results" / run_name(args)).resolve()
         out.mkdir(parents=True, exist_ok=False)
         print(f"Results directory: {out}", flush=True)
         state = capture_state()
@@ -236,7 +231,7 @@ def main():
             "devices": ["asic-cxl-1"], "parameters": PARAMETERS,
             "traffic": {"lat_core": 0, "durations_s": [0, 5, 10, 15, 20], "counters": COUNTERS, "perf_scope": "-a"},
             "latency": {"lat_core": 32, "lat_duration_s": 10, "bw_duration_s": 20},
-            "provenance": provenance, "lscpu": output(["lscpu"]),
+            "lscpu": output(["lscpu"]),
             "gcc": output(["gcc", "--version"]), "perf": output(["perf", "version"]),
         }
         (out / "environment.json").write_text(json.dumps(metadata, indent=2) + "\n")

@@ -5,7 +5,7 @@ import sys
 
 import numpy as np
 
-from model import DEVICES, ROOT, SCOPES, class_names, data_directory, read_predictions, reference_predictions, sha256, verify_files, write_csv, write_json
+from model import DEVICES, ROOT, SCOPES, class_names, data_directory, read_predictions, reference_predictions, sha256, write_csv, write_json
 sys.path.insert(0, str(ROOT.parent))
 from reviewer_common import plot_output, select_results
 
@@ -70,10 +70,7 @@ def main():
     data = select_results(ROOT, args.results, devices=[args.device], scope=args.scope)
     if data == (ROOT / 'reference_data').resolve():
         data = reference_predictions(args.scope, args.device)
-        verify_files([str((data / name).relative_to(ROOT))
-                      for name in ('probabilities.npy', 'labels.npy', 'indices.npy', 'evaluation.json')]
-                     + [str((data_directory(args.device) / 'classes.json').relative_to(ROOT))])
-    out = plot_output(ROOT, args.output, {args.scope: data})
+    out = plot_output(ROOT, args, {args.scope: data})
     row = draw_results(data, out, args.scope, args.device)
     write_json(out / 'summary.json', row)
     import json

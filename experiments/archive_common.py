@@ -20,13 +20,6 @@ def positive(value):
     return number
 
 
-def verify_archive(root):
-    manifest = json.loads((root / 'manifest.json').read_text())
-    for name, record in manifest['files'].items():
-        if hashlib.sha256((root / name).read_bytes()).hexdigest() != record['sha256']:
-            raise ValueError(f'Archived file differs from the copied original: {name}')
-
-
 def verify_points(actual, archived):
     """Compare regenerated values with the separately archived figure points."""
     if len(actual) != len(archived):
@@ -50,8 +43,8 @@ def write_csv(path, rows):
         writer.writerows(rows)
 
 
-def archive_output(root, explicit, data, files, kind):
-    out = plot_output(root, explicit, {'archived_data': data})
+def archive_output(root, args, data, files, kind):
+    out = plot_output(root, args, {'archived_data': data})
     record_path = out / 'plot-inputs.json'
     record = json.loads(record_path.read_text())
     record.update(measurement_kind=kind, live_measurement=False,

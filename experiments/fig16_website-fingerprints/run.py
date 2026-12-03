@@ -18,7 +18,7 @@ from plot import draw
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT.parent))
-from reviewer_common import restore_file
+from reviewer_common import restore_file, run_name
 
 
 def check(scopes):
@@ -71,7 +71,7 @@ def main():
         uid, gid = int(os.environ.get('SUDO_UID', 0)), int(os.environ.get('SUDO_GID', 0))
         if uid == 0: parser.error('Run sudo from a normal user account so Chrome can keep its sandbox')
         config = check(scopes)
-        out = (args.output or ROOT / 'results' / datetime.now().strftime('%Y%m%d-%H%M%S-%f')).resolve()
+        out = (args.output or ROOT / 'results' / run_name(args)).resolve()
         out.mkdir(parents=True, exist_ok=False)
         print('Results directory:', out, flush=True)
         started = time.monotonic()

@@ -58,7 +58,7 @@ def main():
     inputs = {scope: select_results(ROOT, args.results, scope=scope) for scope in scopes}
     for scope, source in inputs.items():
         load_scope(source, scope)
-    out = plot_output(ROOT, args.output, inputs)
+    out = plot_output(ROOT, args, inputs)
     draw(inputs, out)
 
 

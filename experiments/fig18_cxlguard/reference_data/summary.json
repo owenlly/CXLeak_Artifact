@@ -1,6 +1,6 @@
 {
   "mba-only": {
-    "source": "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141",
+    "source": "experiments/fig18_cxlguard/results/20261202-033710-250141",
     "points": 32,
     "actions": {
       "mba": 71,
@@ -11,7 +11,7 @@
     "bandwidth_32_MBps": 22813.26
   },
   "mba-cpu-cap": {
-    "source": "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141",
+    "source": "experiments/fig18_cxlguard/results/20261202-033710-250141",
     "points": 32,
     "actions": {
       "mba": 53,
@@ -22,7 +22,7 @@
     "bandwidth_32_MBps": 19317.03
   },
   "page-migration": {
-    "source": "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141",
+    "source": "experiments/fig18_cxlguard/results/20261202-033710-250141",
     "points": 33,
     "actions": {
       "mba": 0,

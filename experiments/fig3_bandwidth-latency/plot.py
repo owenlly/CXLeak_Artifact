@@ -52,7 +52,7 @@ def main():
     sources = {device: select_results(ROOT, args.results, devices=[device]) for device in devices}
     panels = [(read_sweep(case_directory(sources[device], device) / "summary.csv"), DEVICES[device][2])
               for device in devices]
-    out = plot_output(ROOT, args.output, sources)
+    out = plot_output(ROOT, args, sources)
     setup_style()
     for rows, name in panels:
         draw_panel(rows, out, name, 30, list(range(0, 31, 5)))

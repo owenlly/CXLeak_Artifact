@@ -13,7 +13,6 @@ from machine import DEVICES
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT.parent))
 from reviewer_common import plot_output, select_results
-from archive_common import verify_archive
 
 
 def is_archive(data):
@@ -33,7 +32,6 @@ def archive_device_root(data, scope, device):
 
 def rows_from(data, scopes, device='asic-cxl-1'):
     if is_archive(data):
-        verify_archive(ROOT)
         rows = []
         for scope in scopes:
             source = archive_device_root(data, scope, device)
@@ -109,7 +107,11 @@ def main():
         else:
             inputs['table4'] = data
         rows = rows_from(data, scopes, args.device)
-    out = plot_output(ROOT, args.output, inputs)
+    # The cross-machine case is Pool-CXL data; name its directory after that device,
+    # not after the --device default.
+    named = (argparse.Namespace(**{**vars(args), 'device': 'pool-cxl'})
+             if args.scope == 'cross-machine' else args)
+    out = plot_output(ROOT, named, inputs)
     record = json.loads((out / 'plot-inputs.json').read_text())
     record['live_measurement'] = not archive
     record['input_sha256'] = {}

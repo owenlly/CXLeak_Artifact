@@ -1,7 +1,7 @@
 make: Entering directory '/tmp/tmpkj7o7pf2/benchmark'
 make: Nothing to be done for 'all'.
 make: Leaving directory '/tmp/tmpkj7o7pf2/benchmark'
-[INFO] Output directory: /home/luyi/research/CXLeak_Artifact/experiments/fig4_prefetching/results/all-run1/asic-cxl-1/write-bw-read-lat-off
+[INFO] Output directory: experiments/fig4_prefetching/results/all-run1/asic-cxl-1/write-bw-read-lat-off
 [INFO] lat_node=2, bw_node=2, lat_core=32, bw_threads=0-31, duration=20s, buf_size=256MB
 [INFO] lat_pattern=seq, bw_pattern=seq, lat_rw=read, bw_rw=write
 [INFO] bw_seq_unroll=16, bw_chase_lanes=1
@@ -1784,5 +1784,5 @@ SUMMARY: bw_threads=31, latency=1598.22 ns, bandwidth=10316.80 MB/s
 [bw 31] SUMMARY: bw_threads=31, latency=1598.22 ns, bandwidth=10316.80 MB/s
 
 [DONE] All runs finished.
-[DONE] Summary CSV: /home/luyi/research/CXLeak_Artifact/experiments/fig4_prefetching/results/all-run1/asic-cxl-1/write-bw-read-lat-off/summary.csv
-[DONE] Summary Markdown: /home/luyi/research/CXLeak_Artifact/experiments/fig4_prefetching/results/all-run1/asic-cxl-1/write-bw-read-lat-off/summary.md
+[DONE] Summary CSV: experiments/fig4_prefetching/results/all-run1/asic-cxl-1/write-bw-read-lat-off/summary.csv
+[DONE] Summary Markdown: experiments/fig4_prefetching/results/all-run1/asic-cxl-1/write-bw-read-lat-off/summary.md

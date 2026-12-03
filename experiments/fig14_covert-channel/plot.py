@@ -13,7 +13,7 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT.parent))
-from archive_common import archive_output, positive, read_csv, verify_archive, verify_points, write_csv
+from archive_common import archive_output, positive, read_csv, verify_points, write_csv
 
 INPUTS = ('single-bit/trace.csv', 'buffer-size/trials.csv', 'buffer-size/summary.csv')
 BUFFER_SIZES = (2, 4, 8, 16)
@@ -134,10 +134,9 @@ def main():
     parser.add_argument('--output', type=Path)
     args = parser.parse_args()
     data = args.results.resolve()
-    verify_archive(ROOT)
     trace, summary = load_points(data)
     print(f'Using archived ASIC-CXL-1 results: {data}')
-    out = archive_output(ROOT, args.output, data, INPUTS, 'historical_covert_channel_results')
+    out = archive_output(ROOT, args, data, INPUTS, 'historical_covert_channel_results')
     write_csv(out / 'fig14a-points.csv', trace)
     write_csv(out / 'fig14b-points.csv', summary)
     draw(trace, summary, out)

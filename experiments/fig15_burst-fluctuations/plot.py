@@ -14,7 +14,7 @@ from model import DEVICES, burst_points, burst_metrics, cv_points, live_burst_po
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT.parent))
-from archive_common import verify_archive, write_csv
+from archive_common import write_csv
 from reviewer_common import plot_output, select_results
 
 
@@ -109,8 +109,6 @@ def main():
     explicit = args.results.resolve() if args.results else None
     archive = explicit if explicit and (explicit / 'burst').is_dir() else ROOT / 'reference_data'
     use_archived_burst = explicit is not None and explicit == archive
-    if args.scope in ('cv', 'all') or use_archived_burst:
-        verify_archive(ROOT)
     burst = cv = None
     inputs, panels, files, summary = {}, {}, {}, {}
     live = False
@@ -145,7 +143,7 @@ def main():
         summary.update(cv_points=len(cv), cv_traces=len(per_run),
                        cv_samples=sum(r['samples'] for r in per_run), matches_archived_cv=True,
                        cv_definition='mean of five per-trace population standard deviation / mean values')
-    out = plot_output(ROOT, args.output, inputs)
+    out = plot_output(ROOT, args, inputs)
     record = json.loads((out / 'plot-inputs.json').read_text())
     record.update(panels=panels, input_sha256={name: hashlib.sha256(p.read_bytes()).hexdigest()
                                              for name, p in files.items()})

@@ -1,4 +1,4 @@
-[INFO] Output directory: /home/luyi/research/CXLeak_Artifact/experiments/fig8_cxl-io/results/20261201-211502-665556/traffic
+[INFO] Output directory: experiments/fig8_cxl-io/results/20261201-211502-665556/traffic
 [INFO] Binary: /tmp/tmppbif5_b5/benchmark/cxl_io_test
 [INFO] BDF: 0000:16:00.0
 [INFO] Lat core: 0
@@ -40,6 +40,6 @@
 [0] bar_lat_20s :: unc_cxlcm_rxc_pack_buf_inserts.mem_data :: count=27475
 
 [DONE] All runs finished.
-[DONE] Summary CSV: /home/luyi/research/CXLeak_Artifact/experiments/fig8_cxl-io/results/20261201-211502-665556/traffic/summary.csv
-[DONE] Summary Markdown: /home/luyi/research/CXLeak_Artifact/experiments/fig8_cxl-io/results/20261201-211502-665556/traffic/summary.md
-[DONE] Commands: /home/luyi/research/CXLeak_Artifact/experiments/fig8_cxl-io/results/20261201-211502-665556/traffic/commands.txt
+[DONE] Summary CSV: experiments/fig8_cxl-io/results/20261201-211502-665556/traffic/summary.csv
+[DONE] Summary Markdown: experiments/fig8_cxl-io/results/20261201-211502-665556/traffic/summary.md
+[DONE] Commands: experiments/fig8_cxl-io/results/20261201-211502-665556/traffic/commands.txt

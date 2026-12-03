@@ -18,7 +18,7 @@ from plot import draw, rows_from
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT.parent))
-from reviewer_common import restore_file
+from reviewer_common import restore_file, run_name
 def hugepage_directory(node):
     return machine.NODES / f'node{node}/hugepages/hugepages-2048kB'
 
@@ -103,7 +103,7 @@ def main():
             print('Original system settings restored'); return
         config = check(scopes, args.device)
         huge = hugepage_directory(config['device']['node'])
-        out = (args.output or ROOT / 'results' / datetime.now().strftime('%Y%m%d-%H%M%S-%f')).resolve()
+        out = (args.output or ROOT / 'results' / run_name(args)).resolve()
         out.mkdir(parents=True, exist_ok=False)
         print('Results directory:', out, flush=True)
         state = {'machine': machine.capture_state(), 'hugepages': (huge / 'nr_hugepages').read_text().strip(),

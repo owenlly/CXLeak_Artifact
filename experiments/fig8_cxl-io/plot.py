@@ -73,7 +73,7 @@ def main():
     inputs = {scope: select_results(ROOT, args.results, scope=scope) for scope in scopes}
     for scope, source in inputs.items():
         read_summary(case_directory(source, scope) / "summary.csv", scope)
-    out = plot_output(ROOT, args.output, inputs)
+    out = plot_output(ROOT, args, inputs)
     for scope, source in inputs.items():
         render_scope(scope, source, out)
 

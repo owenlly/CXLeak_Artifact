@@ -17,7 +17,7 @@ import tempfile
 import time
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from reviewer_common import restore_file
+from reviewer_common import restore_file, run_name
 from plot import validate_run, plot_device
 
 ROOT = Path(__file__).resolve().parent
@@ -243,7 +243,7 @@ def main():
         for executable in ("make", "gcc", "rdmsr", "wrmsr"):
             if not shutil.which(executable):
                 parser.error(f"Missing executable: {executable}")
-        out = (args.output or ROOT / "results" / datetime.now().strftime("%Y%m%d-%H%M%S-%f")).resolve()
+        out = (args.output or ROOT / "results" / run_name(args)).resolve()
         out.mkdir(parents=True, exist_ok=False)
         print(f"Results directory: {out}", flush=True)
         state = capture_state()

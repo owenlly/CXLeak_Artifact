@@ -1,7 +1,7 @@
 [
   "/tmp/tmpaa4ez8mx/benchmark/channel",
   "--out",
-  "/home/luyi/research/CXLeak_Artifact/experiments/backend-dram/channel-mapping/results/20261202-000100-802031/asic-cxl-1",
+  "experiments/backend-dram/channel-mapping/results/20261202-000100-802031/asic-cxl-1",
   "--bits",
   "6,7,17",
   "--seconds",

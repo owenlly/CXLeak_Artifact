@@ -1,4 +1,4 @@
-[INFO] Output directory: /home/luyi/research/CXLeak_Artifact/experiments/fig7_requests-in-flight/results/20261201-194531-834473/cross-channel
+[INFO] Output directory: experiments/fig7_requests-in-flight/results/20261201-194531-834473/cross-channel
 [INFO] lat_node=2, bw_node=2, lat_core=32, bw_threads=0-31, duration=20s, buf_size=256MB
 [INFO] lat_pattern=seq, bw_pattern=seq, lat_rw=read, bw_rw=read
 [INFO] bw_seq_unroll=64, bw_chase_lanes=1

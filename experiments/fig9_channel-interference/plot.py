@@ -216,7 +216,7 @@ def main():
     args = parser.parse_args()
     results = select_results(ROOT, args.results, devices=[args.device], snc2=args.device == "dimm")
     validate_run(case_directory(results, args.device), args.device)
-    out = plot_output(ROOT, args.output, {args.device: results})
+    out = plot_output(ROOT, args, {args.device: results})
     plot_device(case_directory(results, args.device), args.device, out)
 
 

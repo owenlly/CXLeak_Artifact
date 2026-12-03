@@ -1,6 +1,6 @@
 {
   "device": "asic-cxl-1",
-  "source": "/home/luyi/research/CXLeak_Artifact/experiments/backend-dram/address-mapping/results/20261201-234101-218294",
+  "source": "experiments/backend-dram/address-mapping/results/20261201-234101-218294",
   "allocation": {
     "allocated_gib": 6,
     "indexed_2m_blocks": 3072,

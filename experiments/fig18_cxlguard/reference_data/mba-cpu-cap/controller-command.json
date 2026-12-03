@@ -1,6 +1,6 @@
 [
   "/usr/bin/python3",
-  "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/controller/detector.py",
+  "experiments/fig18_cxlguard/controller/detector.py",
   "--node",
   "2",
   "--lat-core",
@@ -32,13 +32,13 @@
   "--interval",
   "0",
   "--probe-binary",
-  "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/build/probe/bandwidth-latency",
+  "experiments/fig18_cxlguard/results/20261202-033710-250141/build/probe/bandwidth-latency",
   "--workload-pgid",
   "297890",
   "--ready-file",
-  "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/mba-cpu-cap/controller-ready.json",
+  "experiments/fig18_cxlguard/results/20261202-033710-250141/mba-cpu-cap/controller-ready.json",
   "--events-file",
-  "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/mba-cpu-cap/controller-events.jsonl",
+  "experiments/fig18_cxlguard/results/20261202-033710-250141/mba-cpu-cap/controller-events.jsonl",
   "--mbm-directory",
-  "/home/luyi/research/CXLeak_Artifact/experiments/fig18_cxlguard/results/20261202-033710-250141/mba-cpu-cap/mbm"
+  "experiments/fig18_cxlguard/results/20261202-033710-250141/mba-cpu-cap/mbm"
 ]

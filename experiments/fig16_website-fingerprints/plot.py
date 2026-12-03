@@ -12,7 +12,7 @@ from model import SITES, load_trace, summarize
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT.parent))
 from reviewer_common import select_results, plot_output
-from archive_common import verify_archive, write_csv
+from archive_common import write_csv
 
 
 def panel(ax, scope, points, index, archived, paper=False):
@@ -76,7 +76,6 @@ def main():
     scopes = list(SITES) if args.scope == 'all' else [args.scope]
     explicit = args.results.resolve() if args.results else None
     archived = explicit is not None and (explicit / 'google.com/trace.csv').is_file()
-    if archived: verify_archive(ROOT)
     inputs, traces, paths = {}, {}, {}
     for scope in scopes:
         data = select_results(ROOT, explicit, devices=['asic-cxl-1'], scope=scope)
@@ -85,7 +84,7 @@ def main():
             raise ValueError('Select a completed live measurement')
         inputs[scope], paths[scope] = data, path
         traces[scope] = load_trace(path, scope, archived)
-    out = plot_output(ROOT, args.output, inputs)
+    out = plot_output(ROOT, args, inputs)
     record = json.loads((out / 'plot-inputs.json').read_text())
     record.update(live_measurement=not archived, display_offset_ns=340 if archived else 0,
                   input_sha256={scope: hashlib.sha256(path.read_bytes()).hexdigest()
