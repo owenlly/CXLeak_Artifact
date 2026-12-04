@@ -10,7 +10,7 @@ sys.path.insert(0, str(ROOT.parent))
 from reviewer_common import plot_output, select_results
 
 
-def draw_table(row, out, name='table5-asic-cxl-1'):
+def draw_table(row, out, name='table5-asic-cxl-1-cnn-bigru'):
     import matplotlib
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
@@ -42,7 +42,7 @@ def draw_results(data, out, scope='cnn-bigru', device='asic-cxl-1'):
     import matplotlib.pyplot as plt
     row, matrix = read_predictions(data, scope, device)
     sites = class_names(device)
-    draw_table(row, out, name=f'table5-{device}' + ('' if scope == 'cnn-bigru' else '-xgboost'))
+    draw_table(row, out, name=f'table5-{device}-{scope}')
     write_csv(out / 'confusion-counts.csv', [
         dict(true_site=site, **dict(zip(sites, map(int, counts))))
         for site, counts in zip(sites, matrix)])

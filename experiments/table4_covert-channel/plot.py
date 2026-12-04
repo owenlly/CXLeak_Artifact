@@ -54,10 +54,9 @@ def rows_from(data, scopes, device='asic-cxl-1'):
 
 def draw(rows, out):
     devices = {row['device'] for row in rows}
-    name = ('table4-pool-cxl' if devices == {'Pool-CXL'} else
-            'table4-asic-cxl-2' if devices == {'ASIC-CXL-2'} else
-            'table4-fpga-cxl' if devices == {'FPGA-CXL'} else
-            'table4-asic-cxl-1' if devices == {'ASIC-CXL-1'} else 'table4-covert-channel')
+    if len(devices) != 1:
+        raise ValueError('A Table IV redraw covers one device')
+    name = 'table4-' + devices.pop().lower()
     write_csv(out / f'{name}.csv', rows)
     plt.rcParams.update({'pdf.fonttype': 42, 'font.size': 10})
     fig, ax = plt.subplots(figsize=(8.2, 1.1 + .35 * len(rows)))
@@ -86,9 +85,7 @@ def main():
     parser.add_argument('--output', type=Path)
     args = parser.parse_args()
     archive = args.results is not None and is_archive(args.results)
-    include_pool = (archive and args.device == 'asic-cxl-1'
-                    and (args.results / 'pool-cxl/cross-machine/results.log').is_file())
-    scopes = list(ARCHIVED_SCOPES if include_pool else SCOPES) if args.scope == 'all' else [args.scope]
+    scopes = list(SCOPES) if args.scope == 'all' else [args.scope]
     if 'cross-machine' in scopes and args.device != 'asic-cxl-1':
         parser.error('The cross-machine scope is the Pool-CXL archived case')
     if 'cross-machine' in scopes and not archive:
