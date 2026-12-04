@@ -22,6 +22,10 @@ sudo python3 run.py --scope page-migration  # 40–45 min
 
 Total: about 2–2.25 hours. Run policies sequentially.
 
+If the check or a run reports that resctrl is still mounted in another service's mount
+namespace, run the `systemctl restart` command it prints, then start the run again. This
+happens when a system service restarts while a run has resctrl mounted.
+
 ## Plot
 
 Latest completed measurements (a few seconds; no sudo):

@@ -32,6 +32,33 @@ def rdt_mount():
     return None
 
 
+def resctrl_holders():
+    """Processes that still see a resctrl mount when this mount namespace has none.
+
+    The kernel allows a single resctrl mount. A service that starts while resctrl is
+    mounted (for example during an automatic package upgrade) copies the mount into its
+    private namespace; after our umount it keeps resctrl alive and new mounts fail.
+    """
+    if rdt_mount(): return []
+    holders=[]
+    for proc in Path('/proc').iterdir():
+        if not proc.name.isdigit(): continue
+        try:
+            if ' - resctrl ' not in (proc/'mountinfo').read_text(): continue
+            cgroup=(proc/'cgroup').read_text().strip().rsplit('/',1)[-1]
+            name=(proc/'comm').read_text().strip()
+        except OSError: continue
+        holders.append({'pid':int(proc.name),'name':name,'unit':cgroup if cgroup.endswith('.service') else None})
+    return holders
+
+
+def holder_message(holders):
+    names=', '.join(f"{h['unit'] or h['name']} (PID {h['pid']})" for h in holders)
+    fixes=sorted({f"sudo systemctl restart {h['unit']}" if h['unit'] else f"sudo kill {h['pid']}" for h in holders})
+    return ('resctrl is still mounted in the private mount namespace of '+names+
+            ', so it cannot be mounted here. Release it with: '+'; '.join(fixes))
+
+
 def check():
     for name in ('gcc','make','rdmsr','wrmsr','pqos','migratepages','mount','umount'):
         if not shutil.which(name):
@@ -58,6 +85,8 @@ def check():
         monitors = list((RESCTRL/'mon_groups').iterdir())
         if groups or monitors:
             raise RuntimeError('Existing resctrl groups are in use; run when RDT is idle')
+    holders=resctrl_holders()
+    if holders: raise RuntimeError(holder_message(holders))
     return {'monitored':first, 'migration_target':spare, 'detector_cpu':32, 'latency_cpu':33,
             'bandwidth_cpus':list(range(32)), 'resctrl_mount':mount}
 
@@ -94,6 +123,8 @@ def restore_resources(state):
     if rdt_mount():
         if state['mount'] is None:
             subprocess.run(['umount',str(RESCTRL)],check=True)
+            holders=resctrl_holders()
+            if holders: print('Warning: the next Figure 18 run will fail. '+holder_message(holders),file=sys.stderr,flush=True)
         else:
             for group in RESCTRL.iterdir():
                 if group.is_dir() and (group/'tasks').exists():
