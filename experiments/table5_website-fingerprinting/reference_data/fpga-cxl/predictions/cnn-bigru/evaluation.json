@@ -1,0 +1,18 @@
+{
+  "kind": "author-evaluation-of-original-checkpoint",
+  "device": "fpga-cxl",
+  "scope": "cnn-bigru",
+  "training": false,
+  "test_samples": 2000,
+  "source_checkpoint_sha256": "c3f062979df4abefe0c2d98717f15456f262fae8f8cd4647a0dc6af2c5d2fdb0",
+  "metrics": {
+    "device": "FPGA-CXL",
+    "model": "CNN+BiGRU",
+    "test_samples": 2000,
+    "top1_accuracy_pct": 97.95,
+    "top3_accuracy_pct": 99.45,
+    "f1_weighted_pct": 97.95358358092103,
+    "f1_macro_pct": 97.95358358092102,
+    "elapsed_seconds": 233.51000224299787
+  }
+}

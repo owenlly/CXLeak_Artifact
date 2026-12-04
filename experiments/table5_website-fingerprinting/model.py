@@ -11,7 +11,7 @@ CLASSES = 50
 TRACES_PER_CLASS = 200
 SEQUENCE_LENGTH = 8600
 SPLITS = {'train': 6400, 'val': 1600, 'test': 2000}
-DEVICES = ('asic-cxl-1', 'asic-cxl-2')
+DEVICES = ('asic-cxl-1', 'asic-cxl-2', 'fpga-cxl')
 SCOPES = ('cnn-bigru', 'xgboost')
 
 

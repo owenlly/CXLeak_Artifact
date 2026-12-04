@@ -1,8 +1,8 @@
 # Table IV — Covert channels
 
 Measures bandwidth and error rate for cross-process and cross-VM covert channels
-on ASIC-CXL-1/2. Pool-CXL cross-machine results use archived data because the
-third-party prototype cannot be provided for reviewer access.
+on ASIC-CXL-1/2. The Pool-CXL cross-machine results and the FPGA-CXL results use
+archived data because those devices cannot be provided for reviewer access.
 
 Use the prepared AE environment with SNC2 off. On the AE server, the VM base image and
 all dependencies are already installed; a fresh clone needs the extra step below.
@@ -55,6 +55,7 @@ Redraw archived data (1–3 s per command):
 ```sh
 python3 plot.py --device asic-cxl-1 --scope all --results reference_data
 python3 plot.py --device asic-cxl-2 --scope all --results reference_data
+python3 plot.py --device fpga-cxl --scope all --results reference_data
 python3 plot.py --scope cross-machine --results reference_data
 ```
 
@@ -72,10 +73,13 @@ it.
 | ASIC-CXL-1 | Cross-VM | 4.76 kbps | 3.74% |
 | ASIC-CXL-2 | Cross-process | 7.93 kbps | 4.85% |
 | ASIC-CXL-2 | Cross-VM | 6.96 kbps | 11.87% |
+| FPGA-CXL | Cross-process (archived only) | 5.81 kbps | 4.73% |
+| FPGA-CXL | Cross-VM (archived only) | 5.88 kbps | 6.80% |
 | Pool-CXL | Cross-machine (archived only) | 4.49 kbps | 8.12% |
 
-Redrawing the archived data reproduces these values, except that ASIC-CXL-1 cross-VM is
-rounded to 4.77 kbps. The trial summaries in each results directory list the
+Redrawing the archived data reproduces these values, except that the redraw rounds three
+bandwidths up where the paper truncates: ASIC-CXL-1 cross-VM is 4.77 kbps, and FPGA-CXL
+is 5.82 kbps (cross-process) and 5.89 kbps (cross-VM). The trial summaries in each results directory list the
 successful-trial count and total attempts; compare the tables with `reference_plots/`.
 
 ## After a hard interruption

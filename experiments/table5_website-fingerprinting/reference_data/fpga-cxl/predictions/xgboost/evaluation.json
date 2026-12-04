@@ -1,0 +1,18 @@
+{
+  "kind": "evaluation-of-author-rebuilt-checkpoint",
+  "device": "fpga-cxl",
+  "scope": "xgboost",
+  "training": false,
+  "test_samples": 2000,
+  "source_checkpoint_sha256": "52cd488f668a1121e3d516c0cd918f74f4972ece4a76e65bd7c14b5c0225e6cc",
+  "metrics": {
+    "device": "FPGA-CXL",
+    "model": "XGBoost",
+    "test_samples": 2000,
+    "top1_accuracy_pct": 91.75,
+    "top3_accuracy_pct": 98.75,
+    "f1_weighted_pct": 91.68456495075449,
+    "f1_macro_pct": 91.72107484035203,
+    "elapsed_seconds": 1.2349641689943383
+  }
+}

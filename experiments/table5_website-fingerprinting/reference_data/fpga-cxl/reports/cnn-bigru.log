@@ -1,0 +1,481 @@
+TensorFlow version: 2.20.0
+GPU available: []
+Using device: CPU
+Processing website: weather.com
+Processing website: paypal.com
+Processing website: globo.com
+Processing website: sohu.com
+Processing website: bilibili.com
+Processing website: roblox.com
+Processing website: yahoo.com
+Processing website: instagram.com
+Processing website: netflix.com
+Processing website: imdb.com
+Processing website: temu.com
+Processing website: aliexpress.com
+Processing website: github.com
+Processing website: fandom.com
+Processing website: twitch.tv
+Processing website: linkedin.com
+Processing website: spotify.com
+Processing website: ebay.com
+Processing website: yandex.ru
+Processing website: canva.com
+Processing website: reddit.com
+Processing website: duckduckgo.com
+Processing website: xiaohongshu.com
+Processing website: samsung.com
+Processing website: x.com
+Processing website: youtube.com
+Processing website: baidu.com
+Processing website: amazon.com
+Processing website: google.com
+Processing website: nytimes.com
+Processing website: naver.com
+Processing website: walmart.com
+Processing website: pinterest.com
+Processing website: vk.com
+Processing website: facebook.com
+Processing website: tiktok.com
+Processing website: microsoft.com
+Processing website: bbc.com
+Processing website: openai.com
+Processing website: wikipedia.org
+Processing website: bing.com
+Processing website: chatgpt.com
+Processing website: cnn.com
+Processing website: quora.com
+Processing website: whatsapp.com
+Processing website: leetcode.com
+Processing website: msn.com
+Processing website: apple.com
+Processing website: mail.ru
+Processing website: discord.com
+50
+Number of traces: 10000
+Number of labels: 10000
+Number of websites: 50
+Website mapping: {0: 'weather.com', 1: 'paypal.com', 2: 'globo.com', 3: 'sohu.com', 4: 'bilibili.com', 5: 'roblox.com', 6: 'yahoo.com', 7: 'instagram.com', 8: 'netflix.com', 9: 'imdb.com', 10: 'temu.com', 11: 'aliexpress.com', 12: 'github.com', 13: 'fandom.com', 14: 'twitch.tv', 15: 'linkedin.com', 16: 'spotify.com', 17: 'ebay.com', 18: 'yandex.ru', 19: 'canva.com', 20: 'reddit.com', 21: 'duckduckgo.com', 22: 'xiaohongshu.com', 23: 'samsung.com', 24: 'x.com', 25: 'youtube.com', 26: 'baidu.com', 27: 'amazon.com', 28: 'google.com', 29: 'nytimes.com', 30: 'naver.com', 31: 'walmart.com', 32: 'pinterest.com', 33: 'vk.com', 34: 'facebook.com', 35: 'tiktok.com', 36: 'microsoft.com', 37: 'bbc.com', 38: 'openai.com', 39: 'wikipedia.org', 40: 'bing.com', 41: 'chatgpt.com', 42: 'cnn.com', 43: 'quora.com', 44: 'whatsapp.com', 45: 'leetcode.com', 46: 'msn.com', 47: 'apple.com', 48: 'mail.ru', 49: 'discord.com'}
+
+Trace length statistics:
+Min length: 7627
+Max length: 8155
+Mean length: 7913.01
+Std length: 81.33
+
+First trace shape: (7908,)
+First trace sample: [457 459 461 458 459 459 460 461 462 460]
+Preparing sequences for neural network...
+X shape: (10000, 8600, 1)
+y shape: (10000, 50)
+Number of classes: 50
+Training set: (6400, 8600, 1)
+Validation set: (1600, 8600, 1)
+Test set: (2000, 8600, 1)
+Creating CNN model with input shape: (8600, 1)
+Number of classes: 50
+
+Model Architecture:
+Model: "sequential"
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Layer (type)                    ┃ Output Shape           ┃       Param # ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ conv1d (Conv1D)                 │ (None, 8600, 64)       │           256 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ batch_normalization             │ (None, 8600, 64)       │           256 │
+│ (BatchNormalization)            │                        │               │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ activation (Activation)         │ (None, 8600, 64)       │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv1d_1 (Conv1D)               │ (None, 8600, 64)       │        12,352 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ batch_normalization_1           │ (None, 8600, 64)       │           256 │
+│ (BatchNormalization)            │                        │               │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ activation_1 (Activation)       │ (None, 8600, 64)       │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ max_pooling1d (MaxPooling1D)    │ (None, 4300, 64)       │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dropout (Dropout)               │ (None, 4300, 64)       │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv1d_2 (Conv1D)               │ (None, 4300, 128)      │        24,704 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ batch_normalization_2           │ (None, 4300, 128)      │           512 │
+│ (BatchNormalization)            │                        │               │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ activation_2 (Activation)       │ (None, 4300, 128)      │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv1d_3 (Conv1D)               │ (None, 4300, 128)      │        49,280 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ batch_normalization_3           │ (None, 4300, 128)      │           512 │
+│ (BatchNormalization)            │                        │               │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ activation_3 (Activation)       │ (None, 4300, 128)      │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ max_pooling1d_1 (MaxPooling1D)  │ (None, 2150, 128)      │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dropout_1 (Dropout)             │ (None, 2150, 128)      │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv1d_4 (Conv1D)               │ (None, 2150, 256)      │        98,560 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ batch_normalization_4           │ (None, 2150, 256)      │         1,024 │
+│ (BatchNormalization)            │                        │               │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ activation_4 (Activation)       │ (None, 2150, 256)      │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ max_pooling1d_2 (MaxPooling1D)  │ (None, 1075, 256)      │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dropout_2 (Dropout)             │ (None, 1075, 256)      │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ bidirectional (Bidirectional)   │ (None, 256)            │       296,448 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense (Dense)                   │ (None, 512)            │       131,584 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ batch_normalization_5           │ (None, 512)            │         2,048 │
+│ (BatchNormalization)            │                        │               │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ activation_5 (Activation)       │ (None, 512)            │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dropout_3 (Dropout)             │ (None, 512)            │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense_1 (Dense)                 │ (None, 256)            │       131,328 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ batch_normalization_6           │ (None, 256)            │         1,024 │
+│ (BatchNormalization)            │                        │               │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ activation_6 (Activation)       │ (None, 256)            │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dropout_4 (Dropout)             │ (None, 256)            │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense_2 (Dense)                 │ (None, 50)             │        12,850 │
+└─────────────────────────────────┴────────────────────────┴───────────────┘
+ Total params: 762,994 (2.91 MB)
+ Trainable params: 760,178 (2.90 MB)
+ Non-trainable params: 2,816 (11.00 KB)
+Model compiled successfully!
+Callbacks configured:
+- EarlyStopping: Patience=10, monitoring val_loss
+- ReduceLROnPlateau: Factor=0.5, patience=5
+- ModelCheckpoint: Saving best model based on val_accuracy
+Starting model training...
+Training on 6400 samples
+Validating on 1600 samples
+This may take several minutes...
+Epoch 1/150
+
+Epoch 1: val_accuracy improved from None to 0.04062, saving model to ./stormbreaker/best_cnn3_model_64_dense512_dense256_BN_BiGRU128_channel_1_cxl.keras
+400/400 - 195s - 487ms/step - accuracy: 0.1138 - loss: 3.3185 - top_k_categorical_accuracy: 0.4212 - val_accuracy: 0.0406 - val_loss: 4.2239 - val_top_k_categorical_accuracy: 0.2281 - learning_rate: 1.0000e-03
+Epoch 2/150
+
+Epoch 2: val_accuracy improved from 0.04062 to 0.18688, saving model to ./stormbreaker/best_cnn3_model_64_dense512_dense256_BN_BiGRU128_channel_1_cxl.keras
+400/400 - 187s - 468ms/step - accuracy: 0.2383 - loss: 2.3545 - top_k_categorical_accuracy: 0.7328 - val_accuracy: 0.1869 - val_loss: 2.6644 - val_top_k_categorical_accuracy: 0.6288 - learning_rate: 1.0000e-03
+Epoch 3/150
+
+Epoch 3: val_accuracy improved from 0.18688 to 0.64625, saving model to ./stormbreaker/best_cnn3_model_64_dense512_dense256_BN_BiGRU128_channel_1_cxl.keras
+400/400 - 187s - 469ms/step - accuracy: 0.3770 - loss: 1.8661 - top_k_categorical_accuracy: 0.8555 - val_accuracy: 0.6463 - val_loss: 1.0461 - val_top_k_categorical_accuracy: 0.9731 - learning_rate: 1.0000e-03
+Epoch 4/150
+
+Epoch 4: val_accuracy improved from 0.64625 to 0.76187, saving model to ./stormbreaker/best_cnn3_model_64_dense512_dense256_BN_BiGRU128_channel_1_cxl.keras
+400/400 - 188s - 470ms/step - accuracy: 0.5519 - loss: 1.3309 - top_k_categorical_accuracy: 0.9420 - val_accuracy: 0.7619 - val_loss: 0.7317 - val_top_k_categorical_accuracy: 0.9787 - learning_rate: 1.0000e-03
+Epoch 5/150
+
+Epoch 5: val_accuracy improved from 0.76187 to 0.81063, saving model to ./stormbreaker/best_cnn3_model_64_dense512_dense256_BN_BiGRU128_channel_1_cxl.keras
+400/400 - 189s - 474ms/step - accuracy: 0.6616 - loss: 0.9879 - top_k_categorical_accuracy: 0.9670 - val_accuracy: 0.8106 - val_loss: 0.5827 - val_top_k_categorical_accuracy: 0.9806 - learning_rate: 1.0000e-03
+Epoch 6/150
+
+Epoch 6: val_accuracy improved from 0.81063 to 0.85062, saving model to ./stormbreaker/best_cnn3_model_64_dense512_dense256_BN_BiGRU128_channel_1_cxl.keras
+400/400 - 188s - 471ms/step - accuracy: 0.7478 - loss: 0.7621 - top_k_categorical_accuracy: 0.9759 - val_accuracy: 0.8506 - val_loss: 0.4338 - val_top_k_categorical_accuracy: 0.9881 - learning_rate: 1.0000e-03
+Epoch 7/150
+
+Epoch 7: val_accuracy did not improve from 0.85062
+400/400 - 189s - 473ms/step - accuracy: 0.7972 - loss: 0.6076 - top_k_categorical_accuracy: 0.9817 - val_accuracy: 0.8363 - val_loss: 0.4537 - val_top_k_categorical_accuracy: 0.9900 - learning_rate: 1.0000e-03
+Epoch 8/150
+
+Epoch 8: val_accuracy improved from 0.85062 to 0.89062, saving model to ./stormbreaker/best_cnn3_model_64_dense512_dense256_BN_BiGRU128_channel_1_cxl.keras
+400/400 - 189s - 473ms/step - accuracy: 0.8498 - loss: 0.4712 - top_k_categorical_accuracy: 0.9856 - val_accuracy: 0.8906 - val_loss: 0.3326 - val_top_k_categorical_accuracy: 0.9869 - learning_rate: 1.0000e-03
+Epoch 9/150
+
+Epoch 9: val_accuracy improved from 0.89062 to 0.91938, saving model to ./stormbreaker/best_cnn3_model_64_dense512_dense256_BN_BiGRU128_channel_1_cxl.keras
+400/400 - 189s - 473ms/step - accuracy: 0.8609 - loss: 0.4320 - top_k_categorical_accuracy: 0.9850 - val_accuracy: 0.9194 - val_loss: 0.2418 - val_top_k_categorical_accuracy: 0.9894 - learning_rate: 1.0000e-03
+Epoch 10/150
+
+Epoch 10: val_accuracy improved from 0.91938 to 0.92313, saving model to ./stormbreaker/best_cnn3_model_64_dense512_dense256_BN_BiGRU128_channel_1_cxl.keras
+400/400 - 189s - 474ms/step - accuracy: 0.8917 - loss: 0.3595 - top_k_categorical_accuracy: 0.9897 - val_accuracy: 0.9231 - val_loss: 0.2440 - val_top_k_categorical_accuracy: 0.9906 - learning_rate: 1.0000e-03
+Epoch 11/150
+
+Epoch 11: val_accuracy did not improve from 0.92313
+400/400 - 189s - 473ms/step - accuracy: 0.8992 - loss: 0.3064 - top_k_categorical_accuracy: 0.9903 - val_accuracy: 0.8888 - val_loss: 0.3585 - val_top_k_categorical_accuracy: 0.9912 - learning_rate: 1.0000e-03
+Epoch 12/150
+
+Epoch 12: val_accuracy improved from 0.92313 to 0.93437, saving model to ./stormbreaker/best_cnn3_model_64_dense512_dense256_BN_BiGRU128_channel_1_cxl.keras
+400/400 - 189s - 473ms/step - accuracy: 0.8986 - loss: 0.2992 - top_k_categorical_accuracy: 0.9922 - val_accuracy: 0.9344 - val_loss: 0.1964 - val_top_k_categorical_accuracy: 0.9925 - learning_rate: 1.0000e-03
+Epoch 13/150
+
+Epoch 13: val_accuracy did not improve from 0.93437
+400/400 - 188s - 471ms/step - accuracy: 0.9102 - loss: 0.2645 - top_k_categorical_accuracy: 0.9934 - val_accuracy: 0.9287 - val_loss: 0.2296 - val_top_k_categorical_accuracy: 0.9931 - learning_rate: 1.0000e-03
+Epoch 14/150
+
+Epoch 14: val_accuracy did not improve from 0.93437
+400/400 - 189s - 472ms/step - accuracy: 0.9167 - loss: 0.2455 - top_k_categorical_accuracy: 0.9947 - val_accuracy: 0.9269 - val_loss: 0.2162 - val_top_k_categorical_accuracy: 0.9950 - learning_rate: 1.0000e-03
+Epoch 15/150
+
+Epoch 15: val_accuracy improved from 0.93437 to 0.93625, saving model to ./stormbreaker/best_cnn3_model_64_dense512_dense256_BN_BiGRU128_channel_1_cxl.keras
+400/400 - 190s - 474ms/step - accuracy: 0.9139 - loss: 0.2481 - top_k_categorical_accuracy: 0.9933 - val_accuracy: 0.9362 - val_loss: 0.1973 - val_top_k_categorical_accuracy: 0.9931 - learning_rate: 1.0000e-03
+Epoch 16/150
+
+Epoch 16: val_accuracy did not improve from 0.93625
+400/400 - 189s - 473ms/step - accuracy: 0.9258 - loss: 0.2181 - top_k_categorical_accuracy: 0.9937 - val_accuracy: 0.9162 - val_loss: 0.2479 - val_top_k_categorical_accuracy: 0.9937 - learning_rate: 1.0000e-03
+Epoch 17/150
+
+Epoch 17: ReduceLROnPlateau reducing learning rate to 0.0005000000237487257.
+
+Epoch 17: val_accuracy did not improve from 0.93625
+400/400 - 188s - 471ms/step - accuracy: 0.9273 - loss: 0.2112 - top_k_categorical_accuracy: 0.9942 - val_accuracy: 0.9181 - val_loss: 0.2535 - val_top_k_categorical_accuracy: 0.9931 - learning_rate: 1.0000e-03
+Epoch 18/150
+
+Epoch 18: val_accuracy improved from 0.93625 to 0.94750, saving model to ./stormbreaker/best_cnn3_model_64_dense512_dense256_BN_BiGRU128_channel_1_cxl.keras
+400/400 - 190s - 474ms/step - accuracy: 0.9453 - loss: 0.1590 - top_k_categorical_accuracy: 0.9964 - val_accuracy: 0.9475 - val_loss: 0.1572 - val_top_k_categorical_accuracy: 0.9944 - learning_rate: 5.0000e-04
+Epoch 19/150
+
+Epoch 19: val_accuracy did not improve from 0.94750
+400/400 - 189s - 473ms/step - accuracy: 0.9545 - loss: 0.1343 - top_k_categorical_accuracy: 0.9962 - val_accuracy: 0.9469 - val_loss: 0.1535 - val_top_k_categorical_accuracy: 0.9950 - learning_rate: 5.0000e-04
+Epoch 20/150
+
+Epoch 20: val_accuracy improved from 0.94750 to 0.95312, saving model to ./stormbreaker/best_cnn3_model_64_dense512_dense256_BN_BiGRU128_channel_1_cxl.keras
+400/400 - 189s - 473ms/step - accuracy: 0.9608 - loss: 0.1174 - top_k_categorical_accuracy: 0.9981 - val_accuracy: 0.9531 - val_loss: 0.1556 - val_top_k_categorical_accuracy: 0.9944 - learning_rate: 5.0000e-04
+Epoch 21/150
+
+Epoch 21: val_accuracy improved from 0.95312 to 0.95938, saving model to ./stormbreaker/best_cnn3_model_64_dense512_dense256_BN_BiGRU128_channel_1_cxl.keras
+400/400 - 189s - 472ms/step - accuracy: 0.9630 - loss: 0.1084 - top_k_categorical_accuracy: 0.9981 - val_accuracy: 0.9594 - val_loss: 0.1513 - val_top_k_categorical_accuracy: 0.9944 - learning_rate: 5.0000e-04
+Epoch 22/150
+
+Epoch 22: val_accuracy did not improve from 0.95938
+400/400 - 189s - 472ms/step - accuracy: 0.9564 - loss: 0.1191 - top_k_categorical_accuracy: 0.9984 - val_accuracy: 0.9538 - val_loss: 0.1672 - val_top_k_categorical_accuracy: 0.9950 - learning_rate: 5.0000e-04
+Epoch 23/150
+
+Epoch 23: val_accuracy did not improve from 0.95938
+400/400 - 190s - 475ms/step - accuracy: 0.9656 - loss: 0.1046 - top_k_categorical_accuracy: 0.9989 - val_accuracy: 0.9500 - val_loss: 0.1825 - val_top_k_categorical_accuracy: 0.9944 - learning_rate: 5.0000e-04
+Epoch 24/150
+
+Epoch 24: val_accuracy improved from 0.95938 to 0.96438, saving model to ./stormbreaker/best_cnn3_model_64_dense512_dense256_BN_BiGRU128_channel_1_cxl.keras
+400/400 - 189s - 472ms/step - accuracy: 0.9642 - loss: 0.1055 - top_k_categorical_accuracy: 0.9978 - val_accuracy: 0.9644 - val_loss: 0.1420 - val_top_k_categorical_accuracy: 0.9944 - learning_rate: 5.0000e-04
+Epoch 25/150
+
+Epoch 25: val_accuracy did not improve from 0.96438
+400/400 - 189s - 473ms/step - accuracy: 0.9670 - loss: 0.0983 - top_k_categorical_accuracy: 0.9983 - val_accuracy: 0.9556 - val_loss: 0.1571 - val_top_k_categorical_accuracy: 0.9962 - learning_rate: 5.0000e-04
+Epoch 26/150
+
+Epoch 26: val_accuracy did not improve from 0.96438
+400/400 - 188s - 470ms/step - accuracy: 0.9681 - loss: 0.0953 - top_k_categorical_accuracy: 0.9986 - val_accuracy: 0.9625 - val_loss: 0.1463 - val_top_k_categorical_accuracy: 0.9944 - learning_rate: 5.0000e-04
+Epoch 27/150
+
+Epoch 27: val_accuracy improved from 0.96438 to 0.96500, saving model to ./stormbreaker/best_cnn3_model_64_dense512_dense256_BN_BiGRU128_channel_1_cxl.keras
+400/400 - 190s - 474ms/step - accuracy: 0.9670 - loss: 0.0975 - top_k_categorical_accuracy: 0.9991 - val_accuracy: 0.9650 - val_loss: 0.1416 - val_top_k_categorical_accuracy: 0.9937 - learning_rate: 5.0000e-04
+Epoch 28/150
+
+Epoch 28: val_accuracy improved from 0.96500 to 0.96812, saving model to ./stormbreaker/best_cnn3_model_64_dense512_dense256_BN_BiGRU128_channel_1_cxl.keras
+400/400 - 189s - 473ms/step - accuracy: 0.9716 - loss: 0.0869 - top_k_categorical_accuracy: 0.9989 - val_accuracy: 0.9681 - val_loss: 0.1241 - val_top_k_categorical_accuracy: 0.9950 - learning_rate: 5.0000e-04
+Epoch 29/150
+
+Epoch 29: val_accuracy improved from 0.96812 to 0.97250, saving model to ./stormbreaker/best_cnn3_model_64_dense512_dense256_BN_BiGRU128_channel_1_cxl.keras
+400/400 - 189s - 473ms/step - accuracy: 0.9752 - loss: 0.0787 - top_k_categorical_accuracy: 0.9987 - val_accuracy: 0.9725 - val_loss: 0.1231 - val_top_k_categorical_accuracy: 0.9962 - learning_rate: 5.0000e-04
+Epoch 30/150
+
+Epoch 30: val_accuracy did not improve from 0.97250
+400/400 - 189s - 473ms/step - accuracy: 0.9720 - loss: 0.0816 - top_k_categorical_accuracy: 0.9989 - val_accuracy: 0.9675 - val_loss: 0.1285 - val_top_k_categorical_accuracy: 0.9956 - learning_rate: 5.0000e-04
+Epoch 31/150
+
+Epoch 31: val_accuracy did not improve from 0.97250
+400/400 - 189s - 471ms/step - accuracy: 0.9783 - loss: 0.0730 - top_k_categorical_accuracy: 0.9989 - val_accuracy: 0.9725 - val_loss: 0.1341 - val_top_k_categorical_accuracy: 0.9944 - learning_rate: 5.0000e-04
+Epoch 32/150
+
+Epoch 32: val_accuracy did not improve from 0.97250
+400/400 - 189s - 473ms/step - accuracy: 0.9767 - loss: 0.0760 - top_k_categorical_accuracy: 0.9989 - val_accuracy: 0.9706 - val_loss: 0.1219 - val_top_k_categorical_accuracy: 0.9931 - learning_rate: 5.0000e-04
+Epoch 33/150
+
+Epoch 33: val_accuracy did not improve from 0.97250
+400/400 - 188s - 470ms/step - accuracy: 0.9756 - loss: 0.0833 - top_k_categorical_accuracy: 0.9992 - val_accuracy: 0.9663 - val_loss: 0.1513 - val_top_k_categorical_accuracy: 0.9931 - learning_rate: 5.0000e-04
+Epoch 34/150
+
+Epoch 34: val_accuracy improved from 0.97250 to 0.97500, saving model to ./stormbreaker/best_cnn3_model_64_dense512_dense256_BN_BiGRU128_channel_1_cxl.keras
+400/400 - 191s - 477ms/step - accuracy: 0.9797 - loss: 0.0598 - top_k_categorical_accuracy: 0.9991 - val_accuracy: 0.9750 - val_loss: 0.1247 - val_top_k_categorical_accuracy: 0.9937 - learning_rate: 5.0000e-04
+Epoch 35/150
+
+Epoch 35: val_accuracy improved from 0.97500 to 0.97562, saving model to ./stormbreaker/best_cnn3_model_64_dense512_dense256_BN_BiGRU128_channel_1_cxl.keras
+400/400 - 191s - 477ms/step - accuracy: 0.9817 - loss: 0.0549 - top_k_categorical_accuracy: 0.9995 - val_accuracy: 0.9756 - val_loss: 0.1140 - val_top_k_categorical_accuracy: 0.9956 - learning_rate: 5.0000e-04
+Epoch 36/150
+
+Epoch 36: val_accuracy did not improve from 0.97562
+400/400 - 189s - 473ms/step - accuracy: 0.9794 - loss: 0.0642 - top_k_categorical_accuracy: 0.9998 - val_accuracy: 0.9744 - val_loss: 0.1136 - val_top_k_categorical_accuracy: 0.9956 - learning_rate: 5.0000e-04
+Epoch 37/150
+
+Epoch 37: val_accuracy did not improve from 0.97562
+400/400 - 189s - 473ms/step - accuracy: 0.9820 - loss: 0.0581 - top_k_categorical_accuracy: 0.9997 - val_accuracy: 0.9625 - val_loss: 0.1641 - val_top_k_categorical_accuracy: 0.9950 - learning_rate: 5.0000e-04
+Epoch 38/150
+
+Epoch 38: val_accuracy did not improve from 0.97562
+400/400 - 190s - 476ms/step - accuracy: 0.9783 - loss: 0.0697 - top_k_categorical_accuracy: 0.9989 - val_accuracy: 0.9706 - val_loss: 0.1413 - val_top_k_categorical_accuracy: 0.9944 - learning_rate: 5.0000e-04
+Epoch 39/150
+
+Epoch 39: val_accuracy did not improve from 0.97562
+400/400 - 190s - 475ms/step - accuracy: 0.9772 - loss: 0.0710 - top_k_categorical_accuracy: 0.9998 - val_accuracy: 0.9737 - val_loss: 0.1334 - val_top_k_categorical_accuracy: 0.9950 - learning_rate: 5.0000e-04
+Epoch 40/150
+
+Epoch 40: val_accuracy did not improve from 0.97562
+400/400 - 189s - 473ms/step - accuracy: 0.9819 - loss: 0.0530 - top_k_categorical_accuracy: 0.9995 - val_accuracy: 0.9619 - val_loss: 0.1607 - val_top_k_categorical_accuracy: 0.9956 - learning_rate: 5.0000e-04
+Epoch 41/150
+
+Epoch 41: ReduceLROnPlateau reducing learning rate to 0.0002500000118743628.
+
+Epoch 41: val_accuracy improved from 0.97562 to 0.97625, saving model to ./stormbreaker/best_cnn3_model_64_dense512_dense256_BN_BiGRU128_channel_1_cxl.keras
+400/400 - 190s - 474ms/step - accuracy: 0.9820 - loss: 0.0599 - top_k_categorical_accuracy: 0.9995 - val_accuracy: 0.9762 - val_loss: 0.1173 - val_top_k_categorical_accuracy: 0.9956 - learning_rate: 5.0000e-04
+Epoch 42/150
+
+Epoch 42: val_accuracy improved from 0.97625 to 0.97812, saving model to ./stormbreaker/best_cnn3_model_64_dense512_dense256_BN_BiGRU128_channel_1_cxl.keras
+400/400 - 189s - 474ms/step - accuracy: 0.9870 - loss: 0.0395 - top_k_categorical_accuracy: 1.0000 - val_accuracy: 0.9781 - val_loss: 0.1137 - val_top_k_categorical_accuracy: 0.9950 - learning_rate: 2.5000e-04
+Epoch 43/150
+
+Epoch 43: val_accuracy did not improve from 0.97812
+400/400 - 189s - 472ms/step - accuracy: 0.9869 - loss: 0.0401 - top_k_categorical_accuracy: 1.0000 - val_accuracy: 0.9750 - val_loss: 0.1130 - val_top_k_categorical_accuracy: 0.9950 - learning_rate: 2.5000e-04
+Epoch 44/150
+
+Epoch 44: val_accuracy improved from 0.97812 to 0.97875, saving model to ./stormbreaker/best_cnn3_model_64_dense512_dense256_BN_BiGRU128_channel_1_cxl.keras
+400/400 - 201s - 503ms/step - accuracy: 0.9905 - loss: 0.0321 - top_k_categorical_accuracy: 0.9994 - val_accuracy: 0.9787 - val_loss: 0.1172 - val_top_k_categorical_accuracy: 0.9950 - learning_rate: 2.5000e-04
+Epoch 45/150
+
+Epoch 45: val_accuracy did not improve from 0.97875
+400/400 - 189s - 473ms/step - accuracy: 0.9898 - loss: 0.0338 - top_k_categorical_accuracy: 0.9997 - val_accuracy: 0.9775 - val_loss: 0.1129 - val_top_k_categorical_accuracy: 0.9950 - learning_rate: 2.5000e-04
+Epoch 46/150
+
+Epoch 46: val_accuracy did not improve from 0.97875
+400/400 - 190s - 475ms/step - accuracy: 0.9919 - loss: 0.0289 - top_k_categorical_accuracy: 0.9998 - val_accuracy: 0.9769 - val_loss: 0.1298 - val_top_k_categorical_accuracy: 0.9944 - learning_rate: 2.5000e-04
+Epoch 47/150
+
+Epoch 47: val_accuracy did not improve from 0.97875
+400/400 - 189s - 471ms/step - accuracy: 0.9897 - loss: 0.0297 - top_k_categorical_accuracy: 1.0000 - val_accuracy: 0.9781 - val_loss: 0.1218 - val_top_k_categorical_accuracy: 0.9956 - learning_rate: 2.5000e-04
+Epoch 48/150
+
+Epoch 48: val_accuracy did not improve from 0.97875
+400/400 - 189s - 473ms/step - accuracy: 0.9919 - loss: 0.0274 - top_k_categorical_accuracy: 0.9998 - val_accuracy: 0.9775 - val_loss: 0.1308 - val_top_k_categorical_accuracy: 0.9937 - learning_rate: 2.5000e-04
+Epoch 49/150
+
+Epoch 49: val_accuracy did not improve from 0.97875
+400/400 - 189s - 472ms/step - accuracy: 0.9916 - loss: 0.0273 - top_k_categorical_accuracy: 1.0000 - val_accuracy: 0.9775 - val_loss: 0.1297 - val_top_k_categorical_accuracy: 0.9944 - learning_rate: 2.5000e-04
+Epoch 50/150
+
+Epoch 50: ReduceLROnPlateau reducing learning rate to 0.0001250000059371814.
+
+Epoch 50: val_accuracy did not improve from 0.97875
+400/400 - 189s - 472ms/step - accuracy: 0.9911 - loss: 0.0277 - top_k_categorical_accuracy: 1.0000 - val_accuracy: 0.9781 - val_loss: 0.1297 - val_top_k_categorical_accuracy: 0.9950 - learning_rate: 2.5000e-04
+Epoch 51/150
+
+Epoch 51: val_accuracy did not improve from 0.97875
+400/400 - 189s - 474ms/step - accuracy: 0.9944 - loss: 0.0199 - top_k_categorical_accuracy: 0.9997 - val_accuracy: 0.9781 - val_loss: 0.1215 - val_top_k_categorical_accuracy: 0.9950 - learning_rate: 1.2500e-04
+Epoch 52/150
+
+Epoch 52: val_accuracy did not improve from 0.97875
+400/400 - 190s - 475ms/step - accuracy: 0.9944 - loss: 0.0186 - top_k_categorical_accuracy: 1.0000 - val_accuracy: 0.9769 - val_loss: 0.1312 - val_top_k_categorical_accuracy: 0.9950 - learning_rate: 1.2500e-04
+Epoch 53/150
+
+Epoch 53: val_accuracy improved from 0.97875 to 0.97938, saving model to ./stormbreaker/best_cnn3_model_64_dense512_dense256_BN_BiGRU128_channel_1_cxl.keras
+400/400 - 189s - 472ms/step - accuracy: 0.9950 - loss: 0.0173 - top_k_categorical_accuracy: 1.0000 - val_accuracy: 0.9794 - val_loss: 0.1290 - val_top_k_categorical_accuracy: 0.9956 - learning_rate: 1.2500e-04
+Epoch 54/150
+
+Epoch 54: val_accuracy did not improve from 0.97938
+400/400 - 188s - 471ms/step - accuracy: 0.9941 - loss: 0.0196 - top_k_categorical_accuracy: 1.0000 - val_accuracy: 0.9781 - val_loss: 0.1313 - val_top_k_categorical_accuracy: 0.9950 - learning_rate: 1.2500e-04
+Epoch 55/150
+
+Epoch 55: ReduceLROnPlateau reducing learning rate to 6.25000029685907e-05.
+
+Epoch 55: val_accuracy improved from 0.97938 to 0.98000, saving model to ./stormbreaker/best_cnn3_model_64_dense512_dense256_BN_BiGRU128_channel_1_cxl.keras
+400/400 - 188s - 471ms/step - accuracy: 0.9958 - loss: 0.0140 - top_k_categorical_accuracy: 1.0000 - val_accuracy: 0.9800 - val_loss: 0.1263 - val_top_k_categorical_accuracy: 0.9956 - learning_rate: 1.2500e-04
+Epoch 55: early stopping
+Restoring model weights from the end of the best epoch: 45.
+Training completed!
+Evaluating CNN model on test set...
+Loaded best saved model
+
+==================================================
+CNN Model Performance Results
+==================================================
+Test Loss: 0.1280
+Test Top-1 Accuracy: 0.9795 (97.95%)
+Test Top-3 Accuracy: 0.9945 (99.45%)
+Test Top-K Accuracy (Keras): 0.9950
+
+==================================================
+Detailed Classification Report
+==================================================
+                 precision    recall  f1-score   support
+
+    weather.com     1.0000    1.0000    1.0000        40
+     paypal.com     1.0000    0.9500    0.9744        40
+      globo.com     1.0000    1.0000    1.0000        40
+       sohu.com     1.0000    1.0000    1.0000        40
+   bilibili.com     1.0000    1.0000    1.0000        40
+     roblox.com     0.9756    1.0000    0.9877        40
+      yahoo.com     1.0000    0.9750    0.9873        40
+  instagram.com     0.9756    1.0000    0.9877        40
+    netflix.com     1.0000    1.0000    1.0000        40
+       imdb.com     0.9744    0.9500    0.9620        40
+       temu.com     0.9756    1.0000    0.9877        40
+ aliexpress.com     0.9756    1.0000    0.9877        40
+     github.com     1.0000    1.0000    1.0000        40
+     fandom.com     0.9512    0.9750    0.9630        40
+      twitch.tv     1.0000    1.0000    1.0000        40
+   linkedin.com     0.9524    1.0000    0.9756        40
+    spotify.com     1.0000    0.9750    0.9873        40
+       ebay.com     1.0000    0.9750    0.9873        40
+      yandex.ru     0.9756    1.0000    0.9877        40
+      canva.com     0.9302    1.0000    0.9639        40
+     reddit.com     0.9474    0.9000    0.9231        40
+ duckduckgo.com     0.9286    0.9750    0.9512        40
+xiaohongshu.com     1.0000    1.0000    1.0000        40
+    samsung.com     1.0000    1.0000    1.0000        40
+          x.com     1.0000    0.9750    0.9873        40
+    youtube.com     0.9750    0.9750    0.9750        40
+      baidu.com     1.0000    1.0000    1.0000        40
+     amazon.com     1.0000    1.0000    1.0000        40
+     google.com     1.0000    1.0000    1.0000        40
+    nytimes.com     1.0000    1.0000    1.0000        40
+      naver.com     1.0000    1.0000    1.0000        40
+    walmart.com     1.0000    0.9750    0.9873        40
+  pinterest.com     1.0000    1.0000    1.0000        40
+         vk.com     1.0000    1.0000    1.0000        40
+   facebook.com     1.0000    0.9750    0.9873        40
+     tiktok.com     1.0000    0.9750    0.9873        40
+  microsoft.com     1.0000    0.9500    0.9744        40
+        bbc.com     1.0000    1.0000    1.0000        40
+     openai.com     0.8537    0.8750    0.8642        40
+  wikipedia.org     0.9524    1.0000    0.9756        40
+       bing.com     1.0000    0.9500    0.9744        40
+    chatgpt.com     0.8684    0.8250    0.8462        40
+        cnn.com     0.8636    0.9500    0.9048        40
+      quora.com     1.0000    0.9250    0.9610        40
+   whatsapp.com     0.9302    1.0000    0.9639        40
+   leetcode.com     1.0000    1.0000    1.0000        40
+        msn.com     1.0000    1.0000    1.0000        40
+      apple.com     1.0000    0.9750    0.9873        40
+        mail.ru     1.0000    0.9750    0.9873        40
+    discord.com     1.0000    1.0000    1.0000        40
+
+       accuracy                         0.9795      2000
+      macro avg     0.9801    0.9795    0.9795      2000
+   weighted avg     0.9801    0.9795    0.9795      2000
+
+
+==================================================
+Model Statistics
+==================================================
+Total Parameters: 762,994
+Model Size: ~2.91 MB
+Number of websites classified: 50
+Total test samples: 2000
+Samples per website: 40
+
+==================================================
+Model Comparison
+==================================================
+CNN Top-1 Accuracy: 97.95%
+CNN Top-3 Accuracy: 99.45%
+Note: Compare with other models like XGBoost, SVM, etc. from your previous experiments

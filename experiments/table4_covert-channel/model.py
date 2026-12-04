@@ -7,6 +7,8 @@ from statistics import mean
 
 SCOPES = ('cross-process', 'cross-vm')
 ARCHIVED_SCOPES = (*SCOPES, 'cross-machine')
+# Devices that reviewers cannot access; summarized only from reference_data.
+ARCHIVED_DEVICES = ('fpga-cxl',)
 TRIAL_COUNTS = {'cross-process': 10, 'cross-vm': 10, 'cross-machine': 5}
 HEADER = '10' * 8
 TAIL = '1100' * 4

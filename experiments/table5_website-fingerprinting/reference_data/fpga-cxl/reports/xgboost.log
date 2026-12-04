@@ -1,0 +1,168 @@
+Processing website: weather.com
+Processing website: paypal.com
+Processing website: globo.com
+Processing website: sohu.com
+Processing website: bilibili.com
+Processing website: roblox.com
+Processing website: yahoo.com
+Processing website: instagram.com
+Processing website: netflix.com
+Processing website: imdb.com
+Processing website: temu.com
+Processing website: aliexpress.com
+Processing website: github.com
+Processing website: fandom.com
+Processing website: twitch.tv
+Processing website: linkedin.com
+Processing website: spotify.com
+Processing website: ebay.com
+Processing website: yandex.ru
+Processing website: canva.com
+Processing website: reddit.com
+Processing website: duckduckgo.com
+Processing website: xiaohongshu.com
+Processing website: samsung.com
+Processing website: x.com
+Processing website: youtube.com
+Processing website: baidu.com
+Processing website: amazon.com
+Processing website: google.com
+Processing website: nytimes.com
+Processing website: naver.com
+Processing website: walmart.com
+Processing website: pinterest.com
+Processing website: vk.com
+Processing website: facebook.com
+Processing website: tiktok.com
+Processing website: microsoft.com
+Processing website: bbc.com
+Processing website: openai.com
+Processing website: wikipedia.org
+Processing website: bing.com
+Processing website: chatgpt.com
+Processing website: cnn.com
+Processing website: quora.com
+Processing website: whatsapp.com
+Processing website: leetcode.com
+Processing website: msn.com
+Processing website: apple.com
+Processing website: mail.ru
+Processing website: discord.com
+SVM Top-1 Accuracy: 0.8505
+SVM Top-3 Accuracy: 0.9675
+                 precision    recall  f1-score   support
+
+    weather.com       0.90      0.88      0.89        42
+     paypal.com       0.85      0.91      0.88        44
+      globo.com       0.98      0.95      0.96        42
+       sohu.com       1.00      0.90      0.95        48
+   bilibili.com       1.00      0.84      0.92        32
+     roblox.com       0.98      0.98      0.98        47
+      yahoo.com       1.00      0.92      0.96        36
+  instagram.com       0.96      0.98      0.97        45
+    netflix.com       0.65      0.64      0.65        47
+       imdb.com       0.46      0.59      0.52        27
+       temu.com       0.77      0.81      0.79        42
+ aliexpress.com       0.91      1.00      0.95        39
+     github.com       0.97      1.00      0.99        37
+     fandom.com       0.73      0.88      0.80        34
+      twitch.tv       1.00      0.90      0.95        40
+   linkedin.com       0.98      0.83      0.90        58
+    spotify.com       0.95      1.00      0.98        40
+       ebay.com       1.00      0.95      0.97        40
+      yandex.ru       0.97      0.91      0.94        33
+      canva.com       1.00      0.80      0.89        30
+     reddit.com       0.34      0.67      0.45        42
+ duckduckgo.com       0.95      0.86      0.90        43
+xiaohongshu.com       0.92      0.97      0.94        35
+    samsung.com       1.00      1.00      1.00        41
+          x.com       0.98      1.00      0.99        48
+    youtube.com       1.00      1.00      1.00        35
+      baidu.com       0.97      1.00      0.99        35
+     amazon.com       0.90      0.95      0.93        40
+     google.com       0.82      0.98      0.89        43
+    nytimes.com       1.00      0.88      0.94        33
+      naver.com       0.90      0.92      0.91        39
+    walmart.com       0.92      0.96      0.94        46
+  pinterest.com       1.00      0.97      0.99        40
+         vk.com       0.59      0.63      0.61        43
+   facebook.com       0.69      0.47      0.56        43
+     tiktok.com       0.93      0.81      0.87        32
+  microsoft.com       0.94      0.94      0.94        35
+        bbc.com       1.00      0.93      0.97        46
+     openai.com       0.54      0.48      0.51        46
+  wikipedia.org       1.00      0.02      0.04        45
+       bing.com       1.00      0.95      0.97        41
+    chatgpt.com       0.48      0.51      0.49        45
+        cnn.com       0.29      0.38      0.33        39
+      quora.com       0.89      1.00      0.94        49
+   whatsapp.com       0.84      0.97      0.90        38
+   leetcode.com       1.00      1.00      1.00        45
+        msn.com       1.00      1.00      1.00        24
+      apple.com       0.75      0.83      0.79        36
+        mail.ru       1.00      0.97      0.98        33
+    discord.com       0.95      1.00      0.97        37
+
+       accuracy                           0.85      2000
+      macro avg       0.87      0.85      0.85      2000
+   weighted avg       0.87      0.85      0.85      2000
+
+                 precision    recall  f1-score   support
+
+    weather.com     0.9512    0.9286    0.9398        42
+     paypal.com     0.9302    0.9091    0.9195        44
+      globo.com     1.0000    0.9286    0.9630        42
+       sohu.com     0.9583    0.9583    0.9583        48
+   bilibili.com     0.9118    0.9688    0.9394        32
+     roblox.com     1.0000    0.9574    0.9783        47
+      yahoo.com     1.0000    0.9167    0.9565        36
+  instagram.com     0.9574    1.0000    0.9783        45
+    netflix.com     0.8333    0.8511    0.8421        47
+       imdb.com     0.6111    0.8148    0.6984        27
+       temu.com     0.8298    0.9286    0.8764        42
+ aliexpress.com     0.9286    1.0000    0.9630        39
+     github.com     1.0000    1.0000    1.0000        37
+     fandom.com     0.9167    0.9706    0.9429        34
+      twitch.tv     1.0000    0.9250    0.9610        40
+   linkedin.com     0.9825    0.9655    0.9739        58
+    spotify.com     0.9524    1.0000    0.9756        40
+       ebay.com     1.0000    0.9750    0.9873        40
+      yandex.ru     0.9688    0.9394    0.9538        33
+      canva.com     0.9355    0.9667    0.9508        30
+     reddit.com     0.6667    0.5714    0.6154        42
+ duckduckgo.com     0.9767    0.9767    0.9767        43
+xiaohongshu.com     0.9429    0.9429    0.9429        35
+    samsung.com     1.0000    1.0000    1.0000        41
+          x.com     1.0000    1.0000    1.0000        48
+    youtube.com     1.0000    1.0000    1.0000        35
+      baidu.com     1.0000    1.0000    1.0000        35
+     amazon.com     1.0000    0.9750    0.9873        40
+     google.com     0.9535    0.9535    0.9535        43
+    nytimes.com     0.9688    0.9394    0.9538        33
+      naver.com     0.9048    0.9744    0.9383        39
+    walmart.com     0.9787    1.0000    0.9892        46
+  pinterest.com     1.0000    0.9750    0.9873        40
+         vk.com     0.7907    0.7907    0.7907        43
+   facebook.com     0.7917    0.8837    0.8352        43
+     tiktok.com     0.9286    0.8125    0.8667        32
+  microsoft.com     1.0000    0.9714    0.9855        35
+        bbc.com     1.0000    1.0000    1.0000        46
+     openai.com     0.7447    0.7609    0.7527        46
+  wikipedia.org     0.6957    0.7111    0.7033        45
+       bing.com     1.0000    0.9512    0.9750        41
+    chatgpt.com     0.7073    0.6444    0.6744        45
+        cnn.com     0.5312    0.4359    0.4789        39
+      quora.com     0.9792    0.9592    0.9691        49
+   whatsapp.com     0.9500    1.0000    0.9744        38
+   leetcode.com     0.9773    0.9556    0.9663        45
+        msn.com     0.9600    1.0000    0.9796        24
+      apple.com     0.8421    0.8889    0.8649        36
+        mail.ru     0.9143    0.9697    0.9412        33
+    discord.com     1.0000    1.0000    1.0000        37
+
+       accuracy                         0.9175      2000
+      macro avg     0.9174    0.9190    0.9172      2000
+   weighted avg     0.9179    0.9175    0.9168      2000
+
+Top-1 Accuracy: 0.9175
+Top-3 Accuracy: 0.9875

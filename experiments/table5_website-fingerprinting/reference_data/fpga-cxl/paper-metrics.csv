@@ -1,0 +1,3 @@
+device,model,top1_accuracy_pct,top3_accuracy_pct,f1_weighted_pct
+FPGA-CXL,CNN+BiGRU,97.95,99.45,97.95
+FPGA-CXL,XGBoost,91.75,98.75,91.68

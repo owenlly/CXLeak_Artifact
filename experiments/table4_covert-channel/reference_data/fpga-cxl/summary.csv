@@ -1,0 +1,3 @@
+device,scope,successful_trials,attempts,bandwidth_kbps,error_rate_pct
+FPGA-CXL,cross-process,10,72,5.819307,4.726
+FPGA-CXL,cross-vm,10,19,5.888576,6.797

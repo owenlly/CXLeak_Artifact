@@ -8,7 +8,7 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
-from model import SCOPES, ARCHIVED_SCOPES, archived_attempts, archived_trials, summarize, write_csv
+from model import SCOPES, ARCHIVED_SCOPES, ARCHIVED_DEVICES, archived_attempts, archived_trials, summarize, write_csv
 from machine import DEVICES
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT.parent))
@@ -16,14 +16,14 @@ from reviewer_common import plot_output, select_results
 
 
 def is_archive(data):
-    roots = [data, *(data / device for device in (*DEVICES, 'pool-cxl'))]
+    roots = [data, *(data / device for device in (*DEVICES, *ARCHIVED_DEVICES, 'pool-cxl'))]
     return any((root / scope / 'results.log').is_file()
                for root in roots for scope in ARCHIVED_SCOPES)
 
 
 def archive_device_root(data, scope, device):
     selected = 'pool-cxl' if scope == 'cross-machine' else device
-    if data.name in (*DEVICES, 'pool-cxl'):
+    if data.name in (*DEVICES, *ARCHIVED_DEVICES, 'pool-cxl'):
         if data.name != selected:
             raise ValueError('Archived results do not match the selected device')
         return data
@@ -56,6 +56,7 @@ def draw(rows, out):
     devices = {row['device'] for row in rows}
     name = ('table4-pool-cxl' if devices == {'Pool-CXL'} else
             'table4-asic-cxl-2' if devices == {'ASIC-CXL-2'} else
+            'table4-fpga-cxl' if devices == {'FPGA-CXL'} else
             'table4-asic-cxl-1' if devices == {'ASIC-CXL-1'} else 'table4-covert-channel')
     write_csv(out / f'{name}.csv', rows)
     plt.rcParams.update({'pdf.fonttype': 42, 'font.size': 10})
@@ -79,7 +80,7 @@ def draw(rows, out):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--device', choices=tuple(DEVICES), default='asic-cxl-1')
+    parser.add_argument('--device', choices=(*DEVICES, *ARCHIVED_DEVICES), default='asic-cxl-1')
     parser.add_argument('--scope', choices=(*ARCHIVED_SCOPES, 'all'), default='all')
     parser.add_argument('--results', type=Path)
     parser.add_argument('--output', type=Path)
@@ -92,6 +93,8 @@ def main():
         parser.error('The cross-machine scope is the Pool-CXL archived case')
     if 'cross-machine' in scopes and not archive:
         parser.error('The Pool-CXL case uses archived data: add --results reference_data')
+    if args.device in ARCHIVED_DEVICES and not archive:
+        parser.error('FPGA-CXL uses archived data: add --results reference_data')
     inputs, rows = {}, []
     if args.results is None and args.scope == 'all':
         for scope in scopes:

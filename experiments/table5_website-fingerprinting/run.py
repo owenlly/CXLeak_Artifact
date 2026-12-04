@@ -1,4 +1,4 @@
-"""Evaluate the bundled ASIC-CXL classifiers on their fixed test sets."""
+"""Evaluate the bundled classifiers on their fixed test sets."""
 import argparse
 from datetime import datetime, timezone
 import importlib.metadata

@@ -53,6 +53,15 @@ class Devices(unittest.TestCase):
             self.assertEqual((round(row['bandwidth_kbps'], 2), round(row['error_rate_pct'], 2)), expected[scope])
             self.assertGreaterEqual(machine.benchmark_config('asic-cxl-2', scope)['maximum_attempts'], attempts)
 
+    def test_archived_fpga_cxl_logs_reproduce_paper(self):
+        reference = ROOT / 'reference_data/fpga-cxl'
+        # Table IV truncates these bandwidths to 5.81 and 5.88 kbps.
+        expected = {'cross-process': (5.82, 4.73), 'cross-vm': (5.89, 6.80)}
+        for scope in SCOPES:
+            row = rows_from(reference, [scope], 'fpga-cxl')[0]
+            self.assertEqual(row['device'], 'FPGA-CXL')
+            self.assertEqual((round(row['bandwidth_kbps'], 2), round(row['error_rate_pct'], 2)), expected[scope])
+
     def test_plot_rejects_saved_run_from_another_device(self):
         with tempfile.TemporaryDirectory() as directory:
             data = Path(directory)

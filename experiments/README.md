@@ -71,3 +71,5 @@ All other experiments use the default SNC2-off configuration.
 ## Archived data
 
 Paths recorded in archived logs are relative to the artifact root. Paths that begin with `cxl_contention_security/` refer to the authors' original working repository, which is not part of this artifact.
+
+The FPGA-CXL and Pool-CXL data were measured on other servers (Systems C and D in Table I of the paper), so the core and NUMA node numbers in those logs differ from the AE server's.

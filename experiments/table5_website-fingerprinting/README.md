@@ -2,7 +2,9 @@
 
 Evaluates supplied CNN+BiGRU and XGBoost models on 2,000 test traces per device.
 Full data collection takes several days, and no training GPU is provided;
-reviewers use the supplied raw data, NumPy arrays and trained models.
+reviewers use the supplied raw data, NumPy arrays and trained models. The FPGA-CXL
+traces are archived: that device cannot be provided for reviewer access, but its models
+are evaluated the same way.
 
 ## Run
 
@@ -23,14 +25,18 @@ python3 run.py --device asic-cxl-1 --scope cnn-bigru --check
 python3 run.py --device asic-cxl-1 --scope xgboost --check
 python3 run.py --device asic-cxl-2 --scope cnn-bigru --check
 python3 run.py --device asic-cxl-2 --scope xgboost --check
+python3 run.py --device fpga-cxl --scope cnn-bigru --check
+python3 run.py --device fpga-cxl --scope xgboost --check
 
 python3 run.py --device asic-cxl-1 --scope cnn-bigru  # 3–5 min
 python3 run.py --device asic-cxl-1 --scope xgboost    # 2–5 s
 python3 run.py --device asic-cxl-2 --scope cnn-bigru  # 3–5 min
 python3 run.py --device asic-cxl-2 --scope xgboost    # 2–5 s
+python3 run.py --device fpga-cxl --scope cnn-bigru    # 3–5 min
+python3 run.py --device fpga-cxl --scope xgboost      # 2–5 s
 ```
 
-No training is needed. Total including setup: about 10–15 min.
+No training is needed. Total including setup: about 15–20 min.
 
 ## Plot
 
@@ -41,6 +47,8 @@ python3 plot.py --device asic-cxl-1 --scope cnn-bigru
 python3 plot.py --device asic-cxl-1 --scope xgboost
 python3 plot.py --device asic-cxl-2 --scope cnn-bigru
 python3 plot.py --device asic-cxl-2 --scope xgboost
+python3 plot.py --device fpga-cxl --scope cnn-bigru
+python3 plot.py --device fpga-cxl --scope xgboost
 ```
 
 Archived reference predictions (1–3 s each):
@@ -50,6 +58,8 @@ python3 plot.py --device asic-cxl-1 --scope cnn-bigru --results reference_data
 python3 plot.py --device asic-cxl-1 --scope xgboost --results reference_data
 python3 plot.py --device asic-cxl-2 --scope cnn-bigru --results reference_data
 python3 plot.py --device asic-cxl-2 --scope xgboost --results reference_data
+python3 plot.py --device fpga-cxl --scope cnn-bigru --results reference_data
+python3 plot.py --device fpga-cxl --scope xgboost --results reference_data
 ```
 
 Predictions, tables and confusion matrices: `results/<run>-<timestamp>/`. Redraws: `plots/<run>-<timestamp>/`.
@@ -66,5 +76,7 @@ possible.
 | ASIC-CXL-1 | XGBoost | 55.40% | 78.50% | 55.19% |
 | ASIC-CXL-2 | CNN+BiGRU | 92.30% | 98.90% | 92.26% |
 | ASIC-CXL-2 | XGBoost | 76.45% | 93.65% | 76.42% |
+| FPGA-CXL | CNN+BiGRU | 97.95% | 99.45% | 97.95% |
+| FPGA-CXL | XGBoost | 91.75% | 98.75% | 91.68% |
 
 Compare the table and confusion matrix with the same device/model in `reference_plots/`.

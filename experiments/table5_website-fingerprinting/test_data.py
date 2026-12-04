@@ -90,15 +90,21 @@ class ASICCXL2(FixedDatasetMixin, unittest.TestCase):
     xgboost_metrics = (76.45, 93.65, 76.42)
 
 
+class FPGACXL(FixedDatasetMixin, unittest.TestCase):
+    device = 'fpga-cxl'
+    cnn_metrics = (97.95, 99.45, 97.95)
+    xgboost_metrics = (91.75, 98.75, 91.68)
+
+
 class DeviceSelection(unittest.TestCase):
     def test_devices_keep_their_original_class_order_and_models(self):
-        first, second = [class_names(device) for device in DEVICES]
-        self.assertEqual(set(first), set(second))
-        self.assertNotEqual(first, second)
-        self.assertEqual(second[0], 'weather.com')
+        orders = {device: class_names(device) for device in DEVICES}
+        self.assertEqual(len({frozenset(order) for order in orders.values()}), 1)
+        self.assertNotEqual(orders['asic-cxl-1'], orders['asic-cxl-2'])
+        self.assertEqual(orders['asic-cxl-2'][0], 'weather.com')
         for scope in ('cnn-bigru', 'xgboost'):
-            self.assertNotEqual(checkpoint_path(scope, DEVICES[0]),
-                                checkpoint_path(scope, DEVICES[1]))
+            self.assertEqual(len({checkpoint_path(scope, device) for device in DEVICES}),
+                             len(DEVICES))
 
     def test_explicit_result_from_other_device_is_rejected(self):
         with tempfile.TemporaryDirectory() as temporary:

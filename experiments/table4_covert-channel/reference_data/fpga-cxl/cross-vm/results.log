@@ -1,0 +1,896 @@
+
+===== Covert Channel Single Bit Interpreter =====
+Plot saved to covert-channel.pdf
+Binary log saved to receiver_signal_binary.log
+Plot saved to covert-channel_binary.pdf
+
+Analyzing with bit length: 1, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 2, offset: 0
+begin_index: 2682, end_index: -1
+
+Analyzing with bit length: 2, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 0
+begin_index: -1, end_index: 2446
+
+Analyzing with bit length: 3, offset: 1
+begin_index: 2682, end_index: -1
+
+Analyzing with bit length: 3, offset: 2
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 1
+begin_index: -1, end_index: 2446
+
+Analyzing with bit length: 4, offset: 2
+begin_index: 2682, end_index: -1
+
+Analyzing with bit length: 5, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 2
+begin_index: -1, end_index: 2446
+Fail - Failed to decode the message correctly.
+===== Interpreter Finished =====
+
+
+===== Covert Channel Single Bit Interpreter =====
+Plot saved to covert-channel.pdf
+Binary log saved to receiver_signal_binary.log
+Plot saved to covert-channel_binary.pdf
+
+Analyzing with bit length: 1, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 2, offset: 0
+begin_index: 2878, end_index: 5040
+Bandwidth: 6004.23 bps over 0.36 seconds
+Levenshtein Error Rate: 5.27%, Distance: 108
+
+Analyzing with bit length: 2, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 1
+begin_index: 2878, end_index: 5040
+Bandwidth: 6004.23 bps over 0.36 seconds
+Levenshtein Error Rate: 5.27%, Distance: 108
+
+Analyzing with bit length: 3, offset: 2
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 2
+begin_index: 2878, end_index: 5040
+Bandwidth: 6004.23 bps over 0.36 seconds
+Levenshtein Error Rate: 5.27%, Distance: 108
+
+Analyzing with bit length: 5, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 2
+begin_index: -1, end_index: -1
+Success - Bandwidth: 6004.23 bps, Lowest Error Rate: 5.27%, Bit Length: 2, Bit Offset: 0
+===== Interpreter Finished =====
+
+
+===== Covert Channel Single Bit Interpreter =====
+Plot saved to covert-channel.pdf
+Binary log saved to receiver_signal_binary.log
+Plot saved to covert-channel_binary.pdf
+
+Analyzing with bit length: 1, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 2, offset: 0
+begin_index: 3300, end_index: -1
+
+Analyzing with bit length: 2, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 1
+begin_index: 3300, end_index: -1
+
+Analyzing with bit length: 3, offset: 2
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 2
+begin_index: 3300, end_index: -1
+
+Analyzing with bit length: 5, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 2
+begin_index: -1, end_index: -1
+Fail - Failed to decode the message correctly.
+===== Interpreter Finished =====
+
+
+===== Covert Channel Single Bit Interpreter =====
+Plot saved to covert-channel.pdf
+Binary log saved to receiver_signal_binary.log
+Plot saved to covert-channel_binary.pdf
+
+Analyzing with bit length: 1, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 2, offset: 0
+begin_index: 3219, end_index: 5408
+Bandwidth: 5825.22 bps over 0.37 seconds
+Levenshtein Error Rate: 6.35%, Distance: 130
+
+Analyzing with bit length: 2, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 1
+begin_index: 3219, end_index: 5408
+Bandwidth: 5825.22 bps over 0.37 seconds
+Levenshtein Error Rate: 6.35%, Distance: 130
+
+Analyzing with bit length: 3, offset: 2
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 2
+begin_index: 3219, end_index: 5408
+Bandwidth: 5825.22 bps over 0.37 seconds
+Levenshtein Error Rate: 6.35%, Distance: 130
+
+Analyzing with bit length: 5, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 2
+begin_index: -1, end_index: -1
+Success - Bandwidth: 5825.22 bps, Lowest Error Rate: 6.35%, Bit Length: 2, Bit Offset: 0
+===== Interpreter Finished =====
+
+
+===== Covert Channel Single Bit Interpreter =====
+Plot saved to covert-channel.pdf
+Binary log saved to receiver_signal_binary.log
+Plot saved to covert-channel_binary.pdf
+
+Analyzing with bit length: 1, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 2, offset: 0
+begin_index: 2812, end_index: 5032
+Bandwidth: 5916.83 bps over 0.37 seconds
+Levenshtein Error Rate: 7.81%, Distance: 160
+
+Analyzing with bit length: 2, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 1
+begin_index: 2812, end_index: 5032
+Bandwidth: 5916.83 bps over 0.37 seconds
+Levenshtein Error Rate: 7.81%, Distance: 160
+
+Analyzing with bit length: 3, offset: 2
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 2
+begin_index: 2812, end_index: 5032
+Bandwidth: 5916.83 bps over 0.37 seconds
+Levenshtein Error Rate: 7.81%, Distance: 160
+
+Analyzing with bit length: 5, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 2
+begin_index: -1, end_index: -1
+Success - Bandwidth: 5916.83 bps, Lowest Error Rate: 7.81%, Bit Length: 2, Bit Offset: 0
+===== Interpreter Finished =====
+
+
+===== Covert Channel Single Bit Interpreter =====
+Plot saved to covert-channel.pdf
+Binary log saved to receiver_signal_binary.log
+Plot saved to covert-channel_binary.pdf
+
+Analyzing with bit length: 1, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 2, offset: 0
+begin_index: 3115, end_index: 5351
+Bandwidth: 5820.36 bps over 0.38 seconds
+Levenshtein Error Rate: 9.38%, Distance: 192
+
+Analyzing with bit length: 2, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 1
+begin_index: 3115, end_index: 5351
+Bandwidth: 5820.36 bps over 0.38 seconds
+Levenshtein Error Rate: 9.38%, Distance: 192
+
+Analyzing with bit length: 3, offset: 2
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 2
+begin_index: 3115, end_index: 5351
+Bandwidth: 5820.36 bps over 0.38 seconds
+Levenshtein Error Rate: 9.38%, Distance: 192
+
+Analyzing with bit length: 5, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 2
+begin_index: -1, end_index: -1
+Success - Bandwidth: 5820.36 bps, Lowest Error Rate: 9.38%, Bit Length: 2, Bit Offset: 0
+===== Interpreter Finished =====
+
+
+===== Covert Channel Single Bit Interpreter =====
+Plot saved to covert-channel.pdf
+Binary log saved to receiver_signal_binary.log
+Plot saved to covert-channel_binary.pdf
+
+Analyzing with bit length: 1, offset: 0
+begin_index: -1, end_index: 7657
+
+Analyzing with bit length: 2, offset: 0
+begin_index: 2851, end_index: -1
+
+Analyzing with bit length: 2, offset: 1
+begin_index: -1, end_index: 7657
+
+Analyzing with bit length: 3, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 1
+begin_index: 2851, end_index: -1
+
+Analyzing with bit length: 3, offset: 2
+begin_index: -1, end_index: 7657
+
+Analyzing with bit length: 4, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 2
+begin_index: 2851, end_index: -1
+
+Analyzing with bit length: 5, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 2
+begin_index: -1, end_index: -1
+Fail - Failed to decode the message correctly.
+===== Interpreter Finished =====
+
+
+===== Covert Channel Single Bit Interpreter =====
+Plot saved to covert-channel.pdf
+Binary log saved to receiver_signal_binary.log
+Plot saved to covert-channel_binary.pdf
+
+Analyzing with bit length: 1, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 2, offset: 0
+begin_index: 2685, end_index: 4897
+Bandwidth: 5919.88 bps over 0.37 seconds
+Levenshtein Error Rate: 7.23%, Distance: 148
+
+Analyzing with bit length: 2, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 1
+begin_index: 2685, end_index: 4897
+Bandwidth: 5919.88 bps over 0.37 seconds
+Levenshtein Error Rate: 7.23%, Distance: 148
+
+Analyzing with bit length: 3, offset: 2
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 2
+begin_index: 2685, end_index: 4897
+Bandwidth: 5919.88 bps over 0.37 seconds
+Levenshtein Error Rate: 7.23%, Distance: 148
+
+Analyzing with bit length: 5, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 2
+begin_index: -1, end_index: -1
+Success - Bandwidth: 5919.88 bps, Lowest Error Rate: 7.23%, Bit Length: 2, Bit Offset: 0
+===== Interpreter Finished =====
+
+
+===== Covert Channel Single Bit Interpreter =====
+Plot saved to covert-channel.pdf
+Binary log saved to receiver_signal_binary.log
+Plot saved to covert-channel_binary.pdf
+
+Analyzing with bit length: 1, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 2, offset: 0
+begin_index: 2753, end_index: -1
+
+Analyzing with bit length: 2, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 1
+begin_index: 2753, end_index: -1
+
+Analyzing with bit length: 3, offset: 2
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 2
+begin_index: 2753, end_index: -1
+
+Analyzing with bit length: 5, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 2
+begin_index: -1, end_index: -1
+Fail - Failed to decode the message correctly.
+===== Interpreter Finished =====
+
+
+===== Covert Channel Single Bit Interpreter =====
+Plot saved to covert-channel.pdf
+Binary log saved to receiver_signal_binary.log
+Plot saved to covert-channel_binary.pdf
+
+Analyzing with bit length: 1, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 2, offset: 0
+begin_index: 2899, end_index: 5072
+Bandwidth: 5931.92 bps over 0.36 seconds
+Levenshtein Error Rate: 5.42%, Distance: 111
+
+Analyzing with bit length: 2, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 1
+begin_index: 2899, end_index: 5072
+Bandwidth: 5931.92 bps over 0.36 seconds
+Levenshtein Error Rate: 5.42%, Distance: 111
+
+Analyzing with bit length: 3, offset: 2
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 2
+begin_index: 2899, end_index: 5072
+Bandwidth: 5931.92 bps over 0.36 seconds
+Levenshtein Error Rate: 5.42%, Distance: 111
+
+Analyzing with bit length: 5, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 2
+begin_index: -1, end_index: -1
+Success - Bandwidth: 5931.92 bps, Lowest Error Rate: 5.42%, Bit Length: 2, Bit Offset: 0
+===== Interpreter Finished =====
+
+
+===== Covert Channel Single Bit Interpreter =====
+Plot saved to covert-channel.pdf
+Binary log saved to receiver_signal_binary.log
+Plot saved to covert-channel_binary.pdf
+
+Analyzing with bit length: 1, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 2, offset: 0
+begin_index: 2719, end_index: -1
+
+Analyzing with bit length: 2, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 1
+begin_index: 2719, end_index: -1
+
+Analyzing with bit length: 3, offset: 2
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 2
+begin_index: 2719, end_index: -1
+
+Analyzing with bit length: 5, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 2
+begin_index: -1, end_index: -1
+Fail - Failed to decode the message correctly.
+===== Interpreter Finished =====
+
+
+===== Covert Channel Single Bit Interpreter =====
+Plot saved to covert-channel.pdf
+Binary log saved to receiver_signal_binary.log
+Plot saved to covert-channel_binary.pdf
+
+Analyzing with bit length: 1, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 2, offset: 0
+begin_index: 2863, end_index: 5089
+Bandwidth: 5971.43 bps over 0.37 seconds
+Levenshtein Error Rate: 7.91%, Distance: 162
+
+Analyzing with bit length: 2, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 1
+begin_index: 2863, end_index: 5089
+Bandwidth: 5971.43 bps over 0.37 seconds
+Levenshtein Error Rate: 7.91%, Distance: 162
+
+Analyzing with bit length: 3, offset: 2
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 2
+begin_index: 2863, end_index: 5089
+Bandwidth: 5971.43 bps over 0.37 seconds
+Levenshtein Error Rate: 7.91%, Distance: 162
+
+Analyzing with bit length: 5, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 2
+begin_index: -1, end_index: -1
+Success - Bandwidth: 5971.43 bps, Lowest Error Rate: 7.91%, Bit Length: 2, Bit Offset: 0
+===== Interpreter Finished =====
+
+
+===== Covert Channel Single Bit Interpreter =====
+Plot saved to covert-channel.pdf
+Binary log saved to receiver_signal_binary.log
+Plot saved to covert-channel_binary.pdf
+
+Analyzing with bit length: 1, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 2, offset: 0
+begin_index: 2948, end_index: -1
+
+Analyzing with bit length: 2, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 1
+begin_index: 2948, end_index: -1
+
+Analyzing with bit length: 3, offset: 2
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 2
+begin_index: 2948, end_index: -1
+
+Analyzing with bit length: 5, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 2
+begin_index: -1, end_index: -1
+Fail - Failed to decode the message correctly.
+===== Interpreter Finished =====
+
+
+===== Covert Channel Single Bit Interpreter =====
+Plot saved to covert-channel.pdf
+Binary log saved to receiver_signal_binary.log
+Plot saved to covert-channel_binary.pdf
+
+Analyzing with bit length: 1, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 2, offset: 0
+begin_index: 2629, end_index: -1
+
+Analyzing with bit length: 2, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 1
+begin_index: 2629, end_index: -1
+
+Analyzing with bit length: 3, offset: 2
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 2
+begin_index: 2629, end_index: -1
+
+Analyzing with bit length: 5, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 2
+begin_index: -1, end_index: -1
+Fail - Failed to decode the message correctly.
+===== Interpreter Finished =====
+
+
+===== Covert Channel Single Bit Interpreter =====
+Plot saved to covert-channel.pdf
+Binary log saved to receiver_signal_binary.log
+Plot saved to covert-channel_binary.pdf
+
+Analyzing with bit length: 1, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 2, offset: 0
+begin_index: 2960, end_index: -1
+
+Analyzing with bit length: 2, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 1
+begin_index: 2960, end_index: -1
+
+Analyzing with bit length: 3, offset: 2
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 2
+begin_index: 2960, end_index: -1
+
+Analyzing with bit length: 5, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 2
+begin_index: -1, end_index: -1
+Fail - Failed to decode the message correctly.
+===== Interpreter Finished =====
+
+
+===== Covert Channel Single Bit Interpreter =====
+Plot saved to covert-channel.pdf
+Binary log saved to receiver_signal_binary.log
+Plot saved to covert-channel_binary.pdf
+
+Analyzing with bit length: 1, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 2, offset: 0
+begin_index: 2793, end_index: 4966
+Bandwidth: 5639.46 bps over 0.38 seconds
+Levenshtein Error Rate: 5.66%, Distance: 116
+
+Analyzing with bit length: 2, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 1
+begin_index: 2793, end_index: 4966
+Bandwidth: 5639.46 bps over 0.38 seconds
+Levenshtein Error Rate: 5.66%, Distance: 116
+
+Analyzing with bit length: 3, offset: 2
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 2
+begin_index: 2793, end_index: 4966
+Bandwidth: 5639.46 bps over 0.38 seconds
+Levenshtein Error Rate: 5.66%, Distance: 116
+
+Analyzing with bit length: 5, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 2
+begin_index: -1, end_index: -1
+Success - Bandwidth: 5639.46 bps, Lowest Error Rate: 5.66%, Bit Length: 2, Bit Offset: 0
+===== Interpreter Finished =====
+
+
+===== Covert Channel Single Bit Interpreter =====
+Plot saved to covert-channel.pdf
+Binary log saved to receiver_signal_binary.log
+Plot saved to covert-channel_binary.pdf
+
+Analyzing with bit length: 1, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 2, offset: 0
+begin_index: 2922, end_index: 5102
+Bandwidth: 5922.23 bps over 0.37 seconds
+Levenshtein Error Rate: 6.10%, Distance: 125
+
+Analyzing with bit length: 2, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 1
+begin_index: 2922, end_index: 5102
+Bandwidth: 5922.23 bps over 0.37 seconds
+Levenshtein Error Rate: 6.10%, Distance: 125
+
+Analyzing with bit length: 3, offset: 2
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 2
+begin_index: 2922, end_index: 5102
+Bandwidth: 5922.23 bps over 0.37 seconds
+Levenshtein Error Rate: 6.10%, Distance: 125
+
+Analyzing with bit length: 5, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 2
+begin_index: -1, end_index: -1
+Success - Bandwidth: 5922.23 bps, Lowest Error Rate: 6.10%, Bit Length: 2, Bit Offset: 0
+===== Interpreter Finished =====
+
+
+===== Covert Channel Single Bit Interpreter =====
+Plot saved to covert-channel.pdf
+Binary log saved to receiver_signal_binary.log
+Plot saved to covert-channel_binary.pdf
+
+Analyzing with bit length: 1, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 2, offset: 0
+begin_index: 3175, end_index: -1
+
+Analyzing with bit length: 2, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 1
+begin_index: 3175, end_index: -1
+
+Analyzing with bit length: 3, offset: 2
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 2
+begin_index: 3175, end_index: -1
+
+Analyzing with bit length: 5, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 2
+begin_index: -1, end_index: -1
+Fail - Failed to decode the message correctly.
+===== Interpreter Finished =====
+
+
+===== Covert Channel Single Bit Interpreter =====
+Plot saved to covert-channel.pdf
+Binary log saved to receiver_signal_binary.log
+Plot saved to covert-channel_binary.pdf
+
+Analyzing with bit length: 1, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 2, offset: 0
+begin_index: 2899, end_index: 5100
+Bandwidth: 5934.20 bps over 0.37 seconds
+Levenshtein Error Rate: 6.84%, Distance: 140
+
+Analyzing with bit length: 2, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 3, offset: 1
+begin_index: 2899, end_index: 5100
+Bandwidth: 5934.20 bps over 0.37 seconds
+Levenshtein Error Rate: 6.84%, Distance: 140
+
+Analyzing with bit length: 3, offset: 2
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 4, offset: 2
+begin_index: 2899, end_index: 5100
+Bandwidth: 5934.20 bps over 0.37 seconds
+Levenshtein Error Rate: 6.84%, Distance: 140
+
+Analyzing with bit length: 5, offset: 0
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 1
+begin_index: -1, end_index: -1
+
+Analyzing with bit length: 5, offset: 2
+begin_index: -1, end_index: -1
+Success - Bandwidth: 5934.20 bps, Lowest Error Rate: 6.84%, Bit Length: 2, Bit Offset: 0
+===== Interpreter Finished =====
+

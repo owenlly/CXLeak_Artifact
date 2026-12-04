@@ -14,6 +14,8 @@ Live measurements need CXL memory devices, so reviewers get remote access to the
 | OS | Ubuntu 24.04 LTS, Linux 6.12.19 |
 | Software | GCC, make, libnuma development headers, msr-tools, Python 3, NumPy, Matplotlib |
 
+Some parts of the paper's setup cannot be provided for live testing. Pool-CXL is a third-party prototype that we cannot give access to, FPGA-CXL cannot be provided because of IP licensing restrictions, and SPEC CPU2017 cannot be redistributed. Their results are redrawn from archived measurements.
+
 On any other machine, every figure can still be redrawn from the archived measurements. That needs only Python 3, NumPy and Matplotlib:
 
 ```sh
@@ -56,7 +58,7 @@ For live runs:
 
 ## Experiments
 
-All live runs together take 7–8 hours. Entries that take only seconds redraw archived measurements. These include the Pool-CXL and SPEC CPU2017 experiments: Pool-CXL is a third-party prototype that we cannot give access to, and SPEC CPU2017 cannot be redistributed.
+All live runs together take 7–8 hours. Entries that take only seconds redraw archived measurements; these include the Pool-CXL and SPEC CPU2017 experiments. The FPGA-CXL results (Fig. 3(d) and the FPGA-CXL rows of Tables IV and V) also come from archived data.
 
 Fig. 5 and Fig. 9(a) need SNC2, a BIOS setting that cannot be changed remotely. To run them live (20–25 min more), contact the authors through HotCRP; otherwise redraw them from the archived data.
 
@@ -64,7 +66,7 @@ Fig. 5 and Fig. 9(a) need SNC2, a BIOS setting that cannot be changed remotely. 
 
 | Experiment | Estimated time |
 |---|---|
-| [Fig. 3(a–c) — Bandwidth and latency](experiments/fig3_bandwidth-latency/) | 38–40 min |
+| [Fig. 3 — Bandwidth and latency](experiments/fig3_bandwidth-latency/) | 38–40 min |
 | [Fig. 4(a,b) — Access types](experiments/fig4_access-types/) | 26–28 min |
 | [Fig. 4(c,d) — Prefetching](experiments/fig4_prefetching/) | 50 min |
 | [Fig. 5(a,b) — Cross-SNC latency](experiments/fig5_cross-snc/latency/) | 12–14 min live (SNC2); <5 s archived |
@@ -91,7 +93,7 @@ Fig. 5 and Fig. 9(a) need SNC2, a BIOS setting that cannot be changed remotely. 
 | [Table IV — Covert-channel results](experiments/table4_covert-channel/) | 15–30 min |
 | [Fig. 15 — Burst response and latency variation](experiments/fig15_burst-fluctuations/) | (a) 1–2 min; (b) 5–10 s |
 | [Fig. 16 — Website traces](experiments/fig16_website-fingerprints/) | 2–3 min |
-| [Table V — Website classification](experiments/table5_website-fingerprinting/) | 10–15 min |
+| [Table V — Website classification](experiments/table5_website-fingerprinting/) | 15–20 min |
 
 ### Mitigation
 
