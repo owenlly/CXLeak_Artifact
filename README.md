@@ -99,3 +99,7 @@ Fig. 5 and Fig. 9(a) need SNC2, a BIOS setting that cannot be changed remotely. 
 |---|---|
 | [Fig. 18 — CXLGuard bandwidth and latency](experiments/fig18_cxlguard/) | 2–2.25 h |
 | [Fig. 19 — CXLGuard with SPEC](experiments/fig19_cxlguard-spec/) | 1–3 s |
+
+## License
+
+The code, archived measurements and trained models in this repository are released under the [MIT License](LICENSE). Ramulator 2, included as a submodule, carries its own MIT license. The paper in `paper/` is not covered by this license.
