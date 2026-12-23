@@ -18,6 +18,6 @@ Reads `reference_data/` and writes `fig12-spec-snc.pdf` plus plotted CSVs to
 ## Expected results
 
 Each panel normalizes runtime to uncontended DIMM in the same SNC2 state. With SNC2 on,
-contention slows DIMM by only about 1.1× on average (1.6× with SNC2 off), while ASIC-CXL-2
-under contention remains about 4× slower than that baseline. The redrawn PDFs and
+contention slows DIMM by only about 1.09× on average (1.58× with SNC2 off), while ASIC-CXL-2
+under contention remains about 3.94–4.10× slower than that baseline. The redrawn PDFs and
 `fig12-points.csv` should match `reference_plots/` and `reference_data/`.

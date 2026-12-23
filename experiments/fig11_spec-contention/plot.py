@@ -1,4 +1,4 @@
-"""Regenerate Figure 11 from archived SPEC CPU2017 runtime measurements."""
+"""Regenerate Figure 11 from archived SPEC CPU2017 measurements with SNC2 off."""
 import argparse
 import json
 import math
@@ -81,8 +81,10 @@ def load_points(data):
 
 
 def draw(points, out):
-    plt.rcParams.update({'pdf.fonttype': 42, 'ps.fonttype': 42, 'font.size': 10})
-    fig, ax = plt.subplots(figsize=(7.8, 3.6))
+    plt.rcParams.update({'pdf.fonttype': 42, 'ps.fonttype': 42, 'font.size': 8.8,
+                         'axes.linewidth': .55, 'xtick.major.width': .55,
+                         'ytick.major.width': .55, 'savefig.pad_inches': .035})
+    fig, ax = plt.subplots(figsize=(3.8, .95))
     x = np.arange(len(BENCHMARKS))
     width = .12
     for index, (_, contention, device, label, color) in enumerate(CONFIGURATIONS):
@@ -90,23 +92,28 @@ def draw(points, out):
                   if row['device'] == device and row['contention'] == contention]
         positions = x + (index - 2.5) * width
         ax.bar(positions, values, width, label=label, color=color,
-               edgecolor='#303030', linewidth=.4)
+               edgecolor='#303030', linewidth=.35)
         for position, value in zip(positions, values):
             if value > 8:
                 ax.annotate(f'{value:.2f}', xy=(position, 7.15),
                             xytext=(position + .55, 7.15), ha='center', va='center',
-                            color='#B02425', fontsize=9,
-                            arrowprops={'arrowstyle': '->', 'color': '#B02425', 'linewidth': .7})
-    ax.set(ylabel='Normalized runtime', ylim=(0, 8), yticks=np.arange(0, 8.1, 2),
-           xticks=x, xticklabels=BENCHMARKS)
-    ax.tick_params(axis='x', labelsize=9)
-    ax.set_axisbelow(True)
-    ax.grid(axis='y', alpha=.22)
-    handles, labels = ax.get_legend_handles_labels()
-    fig.legend(handles, labels, loc='upper center', ncol=3, fontsize=9)
-    fig.tight_layout(rect=(0, 0, 1, .82))
+                            color='#B02425', fontsize=6.5,
+                            arrowprops={'arrowstyle': '->', 'color': '#B02425', 'linewidth': .55,
+                                        'shrinkA': 1.5, 'shrinkB': 1.5})
+    ax.set(ylim=(0, 8), yticks=np.arange(0, 8.1, 2), xticks=x)
+    ax.set_ylabel('Normalized Runtime', fontsize=6.7, labelpad=4)
+    ax.set_xticklabels(BENCHMARKS, rotation=12, ha='center', va='top',
+                       rotation_mode='anchor', fontsize=6.7)
+    ax.tick_params(axis='x', pad=4)
+    ax.tick_params(axis='y', labelsize=6.7, pad=1)
+    ax.grid(axis='y', alpha=.22, linewidth=.45)
+    legend = ax.legend(loc='lower center', bbox_to_anchor=(.5, 1.02), ncol=3,
+                       fontsize=5.8, framealpha=.9, columnspacing=.5, handlelength=1,
+                       handletextpad=.3, borderpad=.24, borderaxespad=.15)
+    legend.get_frame().set_edgecolor('#B0B0B0')
+    legend.get_frame().set_linewidth(.45)
     for suffix in ('pdf', 'png'):
-        fig.savefig(out / f'fig11-spec-contention.{suffix}', dpi=180, bbox_inches='tight')
+        fig.savefig(out / f'fig11-spec-contention.{suffix}', dpi=360, bbox_inches='tight')
     plt.close(fig)
 
 
@@ -126,7 +133,7 @@ def main():
         'benchmark_count': len(BENCHMARKS), 'configuration_count': len(CONFIGURATIONS),
         'points': len(points), 'matches_archived_combined': True,
         'runtime_field': 'Est. Peak Run Time',
-        'normalization': 'Same benchmark, DIMM without contention',
+        'snc2': 'off', 'normalization': 'Same benchmark, DIMM without contention',
         'live_measurement': False,
     }, indent=2) + '\n')
 

@@ -19,6 +19,6 @@ Reads `reference_data/` and writes `fig11-spec-contention.pdf` plus plotted CSVs
 
 Bars show runtime divided by the same benchmark's uncontended DIMM runtime, so 1 is the
 baseline and larger is slower. Contention slows the benchmarks far more on CXL than on
-DIMM: on average about 1.7× on DIMM, 4.4× on ASIC-CXL-2 and 7.8× on ASIC-CXL-1 in the
+DIMM: on average about 1.66× on DIMM, 4.43× on ASIC-CXL-2 and 7.78× on ASIC-CXL-1 in the
 archived data. The redrawn PDF and `fig11-points.csv` should match `reference_plots/` and
 `reference_data/`.

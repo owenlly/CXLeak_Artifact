@@ -1,11 +1,11 @@
-Benchmark,"Base # Threads","Est. Base Run Time","Est. Base Ratio","Base Selected","Base Status","Peak # Threads","Est. Peak Run Time","Est. Peak Ratio","Peak Selected","Peak Status",Description
-600.perlbench_s,,,,,NR,,,,,NR
-602.gcc_s,16,1447.31823,2.751295,1,S,16,1403.261555,2.837675,1,S,"refspeed(ref) iteration #1"
-605.mcf_s,16,2318.307723,2.036399,1,S,16,2150.079841,2.195732,1,S,"refspeed(ref) iteration #1"
-620.omnetpp_s,16,604.441728,2.698358,1,S,16,639.781607,2.549307,1,S,"refspeed(ref) iteration #1"
-623.xalancbmk_s,,,,,NR,,,,,NR
-625.x264_s,16,183.91889,9.591184,1,S,16,186.993212,9.433498,1,S,"refspeed(ref) iteration #1"
-631.deepsjeng_s,16,1292.442575,1.108753,1,S,16,1278.454459,1.120885,1,S,"refspeed(ref) iteration #1"
-641.leela_s,,,,,NR,,,,,NR
-648.exchange2_s,,,,,NR,,,,,NR
-657.xz_s,16,1531.064142,4.037715,1,S,16,1509.965764,4.094133,1,S,"refspeed(ref) iteration #1"
+Benchmark,Base # Threads,Est. Base Run Time,Est. Base Ratio,Base Selected,Base Status,Peak # Threads,Est. Peak Run Time,Est. Peak Ratio,Peak Selected,Peak Status,Description
+600.perlbench_s,,,,,NR,,,,,NR,
+602.gcc_s,16,1560.23675,2.552177,1,S,16,1454.234597,2.738210,1,S,refspeed(ref) iteration #1
+605.mcf_s,16,2304.213565,2.048855,1,S,16,2268.102505,2.081476,1,S,refspeed(ref) iteration #1
+620.omnetpp_s,16,584.772798,2.789117,1,S,16,580.234509,2.810932,1,S,refspeed(ref) iteration #1
+623.xalancbmk_s,,,,,NR,,,,,NR,
+625.x264_s,16,189.881295,9.290015,1,S,16,177.203445,9.954660,1,S,refspeed(ref) iteration #1
+631.deepsjeng_s,16,1302.184602,1.100458,1,S,16,1225.324595,1.169486,1,S,refspeed(ref) iteration #1
+641.leela_s,,,,,NR,,,,,NR,
+648.exchange2_s,,,,,NR,,,,,NR,
+657.xz_s,16,1580.02486,3.912597,1,S,16,1528.234133,4.045192,1,S,refspeed(ref) iteration #1
