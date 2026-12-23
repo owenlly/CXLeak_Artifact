@@ -6,6 +6,27 @@ reviewers use the supplied raw data, NumPy arrays and trained models. The FPGA-C
 traces are archived: that device cannot be provided for reviewer access, but its models
 are evaluated the same way.
 
+## Dataset
+
+The AE server already has the data. A fresh GitHub clone includes the trained models
+in `models/` but omits the input data. Download the files you need from
+[Zenodo](https://doi.org/10.5281/zenodo.25553999) to `~/Downloads/`.
+
+- `table5-numpy.zip` (214 MB) is required for `--check` and model evaluation.
+- `table5-raw.zip` (2.16 GB) is optional and contains the original CSV traces.
+
+From the artifact root, extract the downloaded archives into the experiment directory.
+Both ZIPs already contain `reference_data/`.
+
+```sh
+unzip -q ~/Downloads/table5-numpy.zip -d experiments/table5_website-fingerprinting
+# Optional, if you downloaded the raw traces
+unzip -q ~/Downloads/table5-raw.zip -d experiments/table5_website-fingerprinting
+```
+
+The files go under `reference_data/<device>/numpy/` and `reference_data/<device>/raw/`
+for `asic-cxl-1`, `asic-cxl-2` and `fpga-cxl`.
+
 ## Run
 
 Use Python 3.11 or 3.12. From the artifact root, create the environment once
